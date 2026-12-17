@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KMLE Daily</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="top" id="nav"></nav>
+<main class="wrap">
+  <h1 id="hello">오늘의 30문제</h1>
+  <a id="todayBtn" class="btn primary big disabled" href="#">불러오는 중…</a>
+  <p class="row" style="margin-top:10px">
+    <a id="reviewBtn" class="btn" href="quiz.html?review=due" style="display:none"></a>
+    <span class="sync" id="sync"></span>
+  </p>
+  <div class="stats">
+    <div class="stat"><b id="streak">–</b><span>연속 풀이 일수</span></div>
+    <div class="stat"><b id="solved">–</b><span>총 푼 문제</span></div>
+    <div class="stat"><b id="avg7">–</b><span>최근 7일 정답률</span></div>
+  </div>
+  <h2>풀이 달력</h2>
+  <div class="card">
+    <div class="heat" id="heat"></div>
+    <div class="legend">
+      <span>낮음</span><i style="background:var(--h1)"></i><i style="background:var(--h2)"></i><i style="background:var(--h3)"></i><i style="background:var(--h4)"></i><i style="background:var(--h5)"></i><span>높음</span>
+      <span style="margin-left:10px"><i style="background:transparent;border:1px solid var(--mute)"></i> 안 풂</span>
+    </div>
+  </div>
+  <h2>최근 기록</h2>
+  <div id="recent"></div>
+</main>
+<div class="tip" id="tip"></div>
+<script type="module">
+import { navHTML, kstToday, addDays, loadIndex, getResults, getReview, getWrongItems, syncState, esc } from './assets/app.js';
+import * as A from './assets/app.js';
+document.getElementById('nav').innerHTML = navHTML('index.html');
+
+const today = kstToday();
+const [dates, results] = await Promise.all([loadIndex(), getResults()]);
+document.getElementById('sync').textContent = A.syncState;
+const has = new Set(dates);
+
+// 오늘 버튼
+const btn = document.getElementById('todayBtn');
+if (has.has(today)) {
+  btn.classList.remove('disabled'); btn.href = `quiz.html?date=${today}`;
+  const r = results[today];
+  btn.textContent = r ? `오늘 ${r.score}/${r.total} · 다시 보기` : `오늘의 30문제 풀기 (${today})`;
+} else {
+  btn.textContent = '오늘 문제는 아직 생성 전';
+}
+
+// 복습
+const review = await getReview();
+const wrong = await getWrongItems(results, review);
+const due = wrong.filter(w => w.due).length;
+if (due) { const rb = document.getElementById('reviewBtn'); rb.style.display = ''; rb.textContent = `복습할 문제 ${due}개`; }
+
+// 요약 숫자
+let streak = 0;
+for (let d = results[today] ? today : addDays(today, -1); results[d]; d = addDays(d, -1)) streak++;
+document.getElementById('streak').textContent = streak;
+document.getElementById('solved').textContent = Object.values(results).reduce((s, r) => s + r.total, 0);
+let ok7 = 0, n7 = 0;
+for (let i = 0; i < 7; i++) { const r = results[addDays(today, -i)]; if (r) { ok7 += r.score; n7 += r.total; } }
+document.getElementById('avg7').textContent = n7 ? Math.round(ok7 / n7 * 100) + '%' : '–';
+
+// 히트맵: 53주 × 7일, 오늘이 마지막 열
+const color = p => p < 50 ? 'var(--h1)' : p < 70 ? 'var(--h2)' : p < 85 ? 'var(--h3)' : p < 95 ? 'var(--h4)' : 'var(--h5)';
+const C = 13, G = 3, W = 53;
+const dow = new Date(today + 'T00:00:00Z').getUTCDay(); // 일=0
+const start = addDays(today, -(7 * (W - 1) + dow));
+let cells = '', months = '';
+let lastMonth = '';
+for (let w = 0; w < W; w++) {
+  for (let r = 0; r < 7; r++) {
+    const d = addDays(start, w * 7 + r);
+    if (d > today) continue;
+    const res = results[d];
+    let fill = 'var(--h0)', stroke = 'none', tipTxt = `${d} · 문제 없음`;
+    if (res) { const p = Math.round(res.score / res.total * 100); fill = color(p); tipTxt = `${d} · ${res.score}/${res.total} (${p}%)`; }
+    else if (has.has(d)) { fill = 'transparent'; stroke = 'var(--mute)'; tipTxt = `${d} · 안 풂`; }
+    const link = has.has(d) ? `data-d="${d}"` : '';
+    cells += `<rect x="${24 + w * (C + G)}" y="${16 + r * (C + G)}" width="${C}" height="${C}" fill="${fill}" stroke="${stroke}" data-t="${tipTxt}" ${link} style="${link ? 'cursor:pointer' : ''}"/>`;
+  }
+  const m = addDays(start, w * 7).slice(5, 7);
+  if (m !== lastMonth) { months += `<text x="${24 + w * (C + G)}" y="10" font-size="10" fill="currentColor" opacity=".6">${+m}월</text>`; lastMonth = m; }
+}
+const days = ['', '월', '', '수', '', '금', ''].map((t, r) => `<text x="0" y="${26 + r * (C + G)}" font-size="10" fill="currentColor" opacity=".6">${t}</text>`).join('');
+const heat = document.getElementById('heat');
+heat.innerHTML = `<svg width="${24 + W * (C + G)}" height="${16 + 7 * (C + G)}">${months}${days}${cells}</svg>`;
+heat.scrollLeft = heat.scrollWidth;
+const tip = document.getElementById('tip');
+heat.addEventListener('mousemove', e => {
+  const t = e.target.dataset?.t;
+  if (!t) { tip.style.display = 'none'; return; }
+  tip.textContent = t; tip.style.display = 'block'; tip.style.left = e.clientX + 12 + 'px'; tip.style.top = e.clientY + 12 + 'px';
+});
+heat.addEventListener('mouseleave', () => tip.style.display = 'none');
+heat.addEventListener('click', e => { const d = e.target.dataset?.d; if (d) location.href = `quiz.html?date=${d}`; });
+
+// 최근 기록
+const rec = dates.slice().reverse().slice(0, 10).map(d => {
+  const r = results[d];
+  return `<tr><td><a href="quiz.html?date=${d}">${d}</a></td><td class="num">${r ? `${r.score}/${r.total}` : '<span class="mute">안 풂</span>'}</td><td class="num">${r ? Math.round(r.score / r.total * 100) + '%' : ''}</td></tr>`;
+}).join('');
+document.getElementById('recent').innerHTML = rec ? `<table class="t"><tr><th>날짜</th><th class="num">점수</th><th class="num">정답률</th></tr>${rec}</table>` : '<p class="mute">아직 문제가 없습니다.</p>';
+</script>
+</body>
+</html>

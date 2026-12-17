@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KMLE Daily · 풀이</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="top" id="nav"></nav>
+<main class="wrap" id="app"><p class="mute">불러오는 중…</p></main>
+<script type="module">
+import * as A from './assets/app.js';
+const { esc, LEVEL_LABEL, CIRCLED } = A;
+document.getElementById('nav').innerHTML = A.navHTML('quiz.html');
+const app = document.getElementById('app');
+const P = new URLSearchParams(location.search);
+const today = A.kstToday();
+
+// ── 상태 ──
+let qs = [];            // 문제 배열
+let answers = {};       // qid → 고른 번호
+let cur = 0;
+let mode = 'study';     // study | exam | review | practice | done
+let submitted = false;  // 시험 모드 제출 여부
+let progKey = null;     // 진행 중 저장 키(날짜 세트만)
+let startedAt = null, timerEnd = null, timerId = null;
+let date = null, reviewState = null, reviewDates = {};
+let summaryHTML = '';
+
+const revealed = q => mode === 'done' || submitted || ((mode === 'study' || mode === 'review' || mode === 'practice') && answers[q.id] != null);
+const saveProg = () => progKey && localStorage.setItem(progKey, JSON.stringify({ mode, answers, startedAt, timerEnd, cur }));
+
+// ── 시작 ──
+if (P.get('review')) await startReview(P.get('review'));
+else await startDate(P.get('date') || today);
+
+async function startDate(d) {
+  date = d;
+  let day;
+  try { day = await A.loadDay(d); } catch { app.innerHTML = `<h1>${d}</h1><p>이 날짜에는 문제가 없습니다.</p><a class="btn" href="index.html">홈으로</a>`; return; }
+  qs = day.questions;
+  const results = await A.getResults();
+  if (results[d]) {
+    // 이미 푼 날: 첫 풀이 기록을 그대로 보여준다
+    answers = results[d].answers || {}; mode = 'done';
+    summaryHTML = summary(day, answers, results[d]);
+    return render();
+  }
+  progKey = `kmle-progress-${d}`;
+  const prog = JSON.parse(localStorage.getItem(progKey) || 'null');
+  if (prog) { ({ mode, answers, startedAt, timerEnd, cur } = prog); startTimer(); return render(); }
+  // 모드 선택 화면
+  app.innerHTML = `<h1>${d} · 30문제</h1>
+    <p class="mute">기초 1–10 · 중간 11–20 · 괴랄 21–30</p>
+    <div class="modes">
+      <label><input type="radio" name="m" value="study" checked><b>학습 모드</b><br><span class="small mute">한 문제씩 바로 정답과 해설을 봅니다.</span></label>
+      <label><input type="radio" name="m" value="exam"><b>시험 모드</b><br><span class="small mute">다 풀고 제출해야 정답이 나옵니다.</span></label>
+    </div>
+    <p><label><input type="checkbox" id="tm" checked> 타이머 (문제당 1분, 시험 모드만)</label></p>
+    <button class="primary big" id="go">시작</button>
+    <p class="small mute">처음 끝낸 점수가 기록됩니다. 다시 풀어도 기록은 바뀌지 않습니다.</p>`;
+  document.getElementById('go').onclick = () => {
+    mode = document.querySelector('input[name=m]:checked').value;
+    startedAt = Date.now();
+    if (mode === 'exam' && document.getElementById('tm').checked) timerEnd = startedAt + qs.length * 60e3;
+    saveProg(); startTimer(); render();
+  };
+}
+
+async function startReview(kind) {
+  mode = 'review';
+  const results = await A.getResults();
+  reviewState = await A.getReview();
+  let items = await A.getWrongItems(results, reviewState);
+  items = kind === 'due' ? items.filter(w => w.due) : items.filter(w => !w.st.g);
+  const sub = P.get('subject'); if (sub) items = items.filter(w => w.q.subject === sub);
+  if (!items.length) { app.innerHTML = `<h1>복습</h1><p>지금 복습할 문제가 없습니다.</p><a class="btn" href="index.html">홈으로</a>`; return; }
+  for (let i = items.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [items[i], items[j]] = [items[j], items[i]]; }
+  qs = items.map(w => w.q); items.forEach(w => reviewDates[w.q.id] = w.date);
+  render();
+}
+
+// ── 타이머 ──
+function startTimer() {
+  if (!timerEnd || submitted) return;
+  clearInterval(timerId);
+  timerId = setInterval(() => {
+    const el = document.getElementById('timer');
+    const left = Math.max(0, Math.round((timerEnd - Date.now()) / 1000));
+    if (el) { el.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`; el.classList.toggle('low', left < 300); }
+    if (left <= 0) { clearInterval(timerId); submit(true); }
+  }, 1000);
+}
+
+// ── 그리기 ──
+function render() {
+  const q = qs[cur];
+  const head = mode === 'review' ? `복습 ${cur + 1}/${qs.length}` : `${date}`;
+  const nAns = qs.filter(x => answers[x.id] != null).length;
+  let pad = '';
+  qs.forEach((x, i) => {
+    if (mode !== 'review' && (i === 0 || x.level !== qs[i - 1].level)) pad += `<div class="lvrow"><span class="lv ${x.level}">${LEVEL_LABEL[x.level]}</span></div>`;
+    let cls = i === cur ? 'cur ' : '';
+    if (answers[x.id] != null) cls += revealed(x) ? (answers[x.id] === x.answer ? 'ok' : 'ng') : 'done';
+    else if (mode === 'done' || submitted) cls += 'ng';
+    pad += `<button class="${cls}" data-i="${i}">${i + 1}</button>`;
+  });
+  const rv = revealed(q);
+  const opts = q.options.map((o, j) => {
+    const n = j + 1; let cls = '';
+    if (answers[q.id] === n) cls = 'sel';
+    if (rv) { if (n === q.answer) cls = 'right'; else if (answers[q.id] === n) cls = 'wrong'; }
+    const df = rv && q.distractor_for && q.distractor_for[j] ? `<span class="df">→ 이 선지가 정답이 되는 경우: ${esc(q.distractor_for[j])}</span>` : '';
+    return `<li class="${cls}" data-n="${n}"><span class="n">${CIRCLED[j]}</span><span>${esc(o)}${df}</span></li>`;
+  }).join('');
+  const ex = rv ? `
+    <details class="ex" open><summary>배경지식</summary><p>${esc(q.explanation.background)}</p></details>
+    <details class="ex" open><summary>선지 분석</summary>${q.explanation.options_analysis.map(t => `<p>${esc(t)}</p>`).join('')}</details>
+    <details class="ex" open><summary>케이스 적용</summary><p>${esc(q.explanation.case_application)}</p></details>
+    <div class="src">근거: ${esc(q.source)} · ${esc(q.concept_key)}${mode === 'review' ? ` · ${reviewDates[q.id]} 출제` : ''}</div>` : '';
+  const sub = q.subsubject ? `${q.subject} · ${q.subsubject}` : q.subject;
+  const actions = [];
+  if (mode === 'exam' && !submitted) actions.push(`<button class="primary" id="submit">제출 (${nAns}/${qs.length})</button>`);
+  if ((mode === 'study') && nAns === qs.length && !submitted) actions.push(`<button class="primary" id="finish">결과 저장</button>`);
+  if (mode === 'done') actions.push(`<button id="practice">다시 풀기 (기록에 안 남음)</button>`);
+  app.innerHTML = `
+    <div class="row" style="justify-content:space-between">
+      <h1 style="margin:0">${head}</h1>
+      <span>${timerEnd && !submitted ? `⏱ <span class="timer" id="timer"></span>` : ''} <span class="mute small">${mode === 'done' ? '완료한 날' : mode === 'practice' ? '연습' : mode === 'exam' ? '시험 모드' : mode === 'review' ? '' : '학습 모드'}</span></span>
+    </div>
+    ${summaryHTML}
+    <div class="pad">${pad}</div>
+    <div class="${rv ? 'locked' : ''}">
+      <div class="qhead"><b>${cur + 1}번</b><span class="lv ${q.level}">${LEVEL_LABEL[q.level]}</span><span class="mute">${esc(sub)}</span></div>
+      <div class="stem">${esc(q.stem)}</div>
+      <ol class="opts">${opts}</ol>
+      ${ex}
+    </div>
+    <div class="nav2">
+      <button id="prev" ${cur === 0 ? 'disabled' : ''}>← 이전</button>
+      <span class="row">${actions.join('')}</span>
+      <button id="next" ${cur === qs.length - 1 ? 'disabled' : ''}>다음 →</button>
+    </div>
+    <p class="small mute" style="text-align:center">키보드: 1–5 선택 · ←/→ 이동</p>`;
+  startTimer();
+}
+
+// ── 조작 ──
+function choose(n) {
+  const q = qs[cur];
+  if (revealed(q)) return;
+  answers[q.id] = n;
+  saveProg();
+  if (mode === 'review') updateReview(q, n === q.answer);
+  render();
+  if (mode === 'study' && qs.every(x => answers[x.id] != null)) finish();
+}
+async function updateReview(q, ok) {
+  const st = reviewState[q.id] || { s: 0, last: null, g: false };
+  reviewState[q.id] = { s: (st.s || 0) + 1, last: today, g: !!(st.g || ok) };
+  reviewState = await A.saveReview({ [q.id]: reviewState[q.id] });
+}
+function go(i) { if (i >= 0 && i < qs.length) { cur = i; saveProg(); render(); scrollTo(0, 0); } }
+
+app.addEventListener('click', e => {
+  const li = e.target.closest('.opts li'); if (li) return choose(+li.dataset.n);
+  const pb = e.target.closest('.pad button'); if (pb) return go(+pb.dataset.i);
+  const id = e.target.id;
+  if (id === 'prev') go(cur - 1);
+  if (id === 'next') go(cur + 1);
+  if (id === 'submit') submit(false);
+  if (id === 'finish') finish();
+  if (id === 'practice') { mode = 'practice'; answers = {}; summaryHTML = ''; cur = 0; render(); }
+});
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT' || !qs.length || !document.querySelector('.opts')) return;
+  if (e.key >= '1' && e.key <= '5') choose(+e.key);
+  if (e.key === 'ArrowLeft') go(cur - 1);
+  if (e.key === 'ArrowRight') go(cur + 1);
+});
+
+function submit(auto) {
+  if (submitted) return;
+  const left = qs.length - qs.filter(x => answers[x.id] != null).length;
+  if (!auto && left && !confirm(`${left}문제를 안 풀었습니다. 제출할까요?`)) return;
+  submitted = true; clearInterval(timerId);
+  finish();
+}
+async function finish() {
+  if (!date || mode === 'practice' || mode === 'review') return;
+  const day = await A.loadDay(date);
+  const { score, total } = A.scoreDay(day, answers);
+  const ans = {}; for (const q of qs) if (answers[q.id] != null) ans[q.id] = answers[q.id];
+  const rec = { completed_at: new Date().toISOString(), duration_sec: Math.round((Date.now() - (startedAt || Date.now())) / 1000), answers: ans, score, total, mode };
+  await A.saveResult(date, rec);
+  localStorage.removeItem(progKey); progKey = null;
+  mode = 'done'; submitted = true;
+  summaryHTML = summary(day, answers, rec);
+  cur = 0; render(); scrollTo(0, 0);
+}
+
+function summary(day, ans, rec) {
+  const s = A.scoreDay(day, ans);
+  const tbl = (obj, order) => (order || Object.keys(obj)).filter(k => obj[k]).map(k => `<tr><td>${esc(LEVEL_LABEL[k] || k)}</td><td class="num">${obj[k].ok}/${obj[k].n}</td></tr>`).join('');
+  const wrongs = day.questions.map((q, i) => ans[q.id] === q.answer ? '' : `<button data-i="${i}" class="wj">${i + 1}</button>`).join(' ');
+  const min = rec.duration_sec ? ` · ${Math.round(rec.duration_sec / 60)}분` : '';
+  return `<div class="card" style="margin:12px 0">
+    <div style="font-size:22px;font-weight:800">${s.score} / ${s.total} <span class="mute" style="font-size:15px">(${Math.round(s.score / s.total * 100)}%${min})</span></div>
+    <div class="row" style="align-items:flex-start;gap:24px;margin-top:8px">
+      <table class="t" style="width:auto"><tr><th>난도</th><th class="num">정답</th></tr>${tbl(s.by.level, A.LEVELS)}</table>
+      <table class="t" style="width:auto"><tr><th>과목</th><th class="num">정답</th></tr>${tbl(s.by.subject)}</table>
+    </div>
+    ${wrongs.trim() ? `<p class="small" style="margin:10px 0 0">틀린 문제: <span class="row" style="display:inline-flex;gap:4px">${wrongs}</span></p>` : '<p>전부 맞혔습니다.</p>'}
+  </div>`;
+}
+app.addEventListener('click', e => { const b = e.target.closest('.wj'); if (b) go(+b.dataset.i); });
+</script>
+</body>
+</html>

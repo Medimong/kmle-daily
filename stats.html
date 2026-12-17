@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KMLE Daily · 통계</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<nav class="top" id="nav"></nav>
+<main class="wrap">
+  <h1>통계</h1>
+  <p class="sync" id="sync"></p>
+  <div id="empty" class="mute" style="display:none">아직 푼 날이 없습니다.</div>
+  <div id="body">
+    <h2>날짜별 정답률</h2>
+    <div class="card"><canvas id="trend" height="220"></canvas></div>
+    <h2>난도별 정답률</h2>
+    <div class="card" id="lvTable"></div>
+    <h2>과목별 정답률</h2>
+    <div class="card"><canvas id="subj"></canvas></div>
+    <h2>유형별 정답률</h2>
+    <div class="card" id="typeTable"></div>
+    <h2>가장 많이 틀린 과목 Top 5</h2>
+    <div class="card" id="top5"></div>
+  </div>
+</main>
+<script type="module">
+import * as A from './assets/app.js';
+document.getElementById('nav').innerHTML = A.navHTML('stats.html');
+const results = await A.getResults();
+document.getElementById('sync').textContent = A.syncState;
+const dates = Object.keys(results).sort();
+if (!dates.length) { document.getElementById('empty').style.display = ''; document.getElementById('body').style.display = 'none'; }
+else draw();
+
+async function draw() {
+  const css = getComputedStyle(document.documentElement);
+  const fg = css.getPropertyValue('--fg').trim(), mute = css.getPropertyValue('--mute').trim(), acc = css.getPropertyValue('--acc').trim(), line = css.getPropertyValue('--line').trim(), bad = css.getPropertyValue('--bad').trim();
+  Chart.defaults.color = mute; Chart.defaults.borderColor = line; Chart.defaults.font.family = 'Pretendard Variable, Pretendard, system-ui';
+  const agg = { level: {}, subject: {}, type: {} };
+  const pct = [];
+  for (const d of dates) {
+    const r = results[d];
+    pct.push(Math.round(r.score / r.total * 100));
+    let day; try { day = await A.loadDay(d); } catch { continue; }
+    const s = A.scoreDay(day, r.answers || {});
+    for (const k of Object.keys(agg)) for (const [name, v] of Object.entries(s.by[k])) {
+      agg[k][name] = agg[k][name] || { ok: 0, n: 0 }; agg[k][name].ok += v.ok; agg[k][name].n += v.n;
+    }
+  }
+  const ma = pct.map((_, i) => { const w = pct.slice(Math.max(0, i - 6), i + 1); return Math.round(w.reduce((a, b) => a + b, 0) / w.length); });
+  new Chart(document.getElementById('trend'), {
+    type: 'line',
+    data: { labels: dates.map(d => d.slice(5)), datasets: [
+      { label: '정답률', data: pct, borderColor: mute, backgroundColor: mute, pointRadius: 3, borderWidth: 1 },
+      { label: '7일 이동평균', data: ma, borderColor: acc, backgroundColor: acc, pointRadius: 0, borderWidth: 3, tension: .3 },
+    ] },
+    options: { scales: { y: { min: 0, max: 100, ticks: { callback: v => v + '%' } } }, plugins: { tooltip: { callbacks: { label: c => `${c.dataset.label} ${c.raw}%` } } } },
+  });
+  const P = v => Math.round(v.ok / v.n * 100);
+  const table = (obj, order, label) => `<table class="t"><tr><th>${label}</th><th class="num">정답/문항</th><th class="num">정답률</th></tr>` +
+    (order || Object.keys(obj).sort((a, b) => P(obj[a]) - P(obj[b]))).filter(k => obj[k]).map(k => `<tr><td>${A.esc(A.LEVEL_LABEL[k] || k)}</td><td class="num">${obj[k].ok}/${obj[k].n}</td><td class="num">${P(obj[k])}%</td></tr>`).join('') + '</table>';
+  document.getElementById('lvTable').innerHTML = table(agg.level, A.LEVELS, '난도');
+  const TYPE = { diagnosis: '진단', next_step: '다음 단계', first_line_tx: '1차 치료', mechanism: '기전', complication: '합병증', contraindication: '금기', lab_interpretation: '검사 해석', red_flag: '놓치면 안 되는 질환', prevention_law: '예방·법규' };
+  const typeAgg = Object.fromEntries(Object.entries(agg.type).map(([k, v]) => [TYPE[k] || k, v]));
+  document.getElementById('typeTable').innerHTML = table(typeAgg, null, '유형');
+  const subs = Object.keys(agg.subject).sort((a, b) => P(agg.subject[a]) - P(agg.subject[b]));
+  const cv = document.getElementById('subj'); cv.height = 40 + subs.length * 26;
+  new Chart(cv, {
+    type: 'bar',
+    data: { labels: subs, datasets: [{ data: subs.map(s => P(agg.subject[s])), backgroundColor: acc, borderRadius: 4, barThickness: 16 }] },
+    options: { indexAxis: 'y', maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `${c.raw}% (${agg.subject[subs[c.dataIndex]].ok}/${agg.subject[subs[c.dataIndex]].n})` } } }, scales: { x: { min: 0, max: 100, ticks: { callback: v => v + '%' } }, y: { ticks: { color: fg } } } },
+  });
+  const wrongN = Object.entries(agg.subject).map(([k, v]) => [k, v.n - v.ok, v.n]).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  document.getElementById('top5').innerHTML = `<table class="t"><tr><th>과목</th><th class="num">틀린 수</th><th class="num">푼 수</th></tr>${wrongN.map(([k, w, n]) => `<tr><td>${A.esc(k)}</td><td class="num" style="color:${bad}">${w}</td><td class="num">${n}</td></tr>`).join('')}</table>`;
+}
+</script>
+</body>
+</html>

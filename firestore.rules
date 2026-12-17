@@ -1,0 +1,31 @@
+rules_version = '2';
+// KMLE Daily: 기훈 한 명의 풀이 기록만 저장한다. 비번 없는 사이트라 형식을 엄격히 검사한다.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    // 날짜별 첫 풀이 기록. 한 번 쓰면 고치거나 지울 수 없다.
+    match /results/{date} {
+      allow read: if true;
+      allow create: if date.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && request.resource.data.keys().hasOnly(['completed_at', 'duration_sec', 'answers', 'score', 'total', 'mode'])
+        && request.resource.data.answers is map
+        && request.resource.data.answers.size() <= 40
+        && request.resource.data.score is int
+        && request.resource.data.total is int;
+      allow update, delete: if false;
+    }
+    // 오답 복습 상태. 항목 수가 줄어드는 쓰기(옛 탭의 덮어쓰기 등)는 막는다.
+    match /review/{who} {
+      function ok() {
+        return who == 'gihun'
+          && request.resource.data.keys().hasOnly(['w', 'at'])
+          && request.resource.data.w is map
+          && request.resource.data.w.size() < 20000;
+      }
+      allow read: if who == 'gihun';
+      allow create: if ok();
+      allow update: if ok() && request.resource.data.w.size() >= resource.data.w.size();
+      allow delete: if false;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

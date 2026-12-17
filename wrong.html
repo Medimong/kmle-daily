@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KMLE Daily · 오답노트</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="top" id="nav"></nav>
+<main class="wrap">
+  <h1>오답노트</h1>
+  <p class="sync" id="sync"></p>
+  <div class="row">
+    <select id="fSub"><option value="">전체 과목</option></select>
+    <select id="fDate"><option value="">전체 날짜</option></select>
+    <label class="small"><input type="checkbox" id="fGrad"> 졸업한 문제도 보기</label>
+  </div>
+  <p class="row" style="margin-top:12px">
+    <a class="btn primary" id="retry" href="quiz.html?review=all">다시 풀기</a>
+    <a class="btn" id="dueBtn" href="quiz.html?review=due"></a>
+  </p>
+  <p class="small mute">틀린 날부터 1·3·7·14일 뒤에 홈에 복습 알림이 뜹니다. 다시 풀어서 맞히면 졸업합니다.</p>
+  <ul class="wl" id="list"></ul>
+</main>
+<script type="module">
+import * as A from './assets/app.js';
+document.getElementById('nav').innerHTML = A.navHTML('wrong.html');
+const results = await A.getResults();
+document.getElementById('sync').textContent = A.syncState;
+const review = await A.getReview();
+const items = await A.getWrongItems(results, review);
+const due = items.filter(w => w.due).length;
+const dueBtn = document.getElementById('dueBtn');
+dueBtn.textContent = `오늘 복습 ${due}개`; if (!due) dueBtn.classList.add('disabled');
+
+const fSub = document.getElementById('fSub'), fDate = document.getElementById('fDate'), fGrad = document.getElementById('fGrad');
+[...new Set(items.map(w => w.q.subject))].sort().forEach(s => fSub.add(new Option(s, s)));
+[...new Set(items.map(w => w.date))].sort().reverse().forEach(d => fDate.add(new Option(d, d)));
+
+function draw() {
+  const list = items.filter(w => (!fSub.value || w.q.subject === fSub.value) && (!fDate.value || w.date === fDate.value) && (fGrad.checked || !w.st.g));
+  document.getElementById('retry').href = `quiz.html?review=all${fSub.value ? '&subject=' + encodeURIComponent(fSub.value) : ''}`;
+  document.getElementById('list').innerHTML = list.length ? list.map(w => {
+    const q = w.q;
+    const sub = q.subsubject ? `${q.subject} · ${q.subsubject}` : q.subject;
+    return `<li class="${w.st.g ? 'grad' : ''}">
+      <div class="qhead"><span class="lv ${q.level}">${A.LEVEL_LABEL[q.level]}</span><span class="mute">${A.esc(sub)}</span>
+        <a href="quiz.html?date=${w.date}" class="small">${w.date} ${q.id.slice(-2)}번</a>
+        ${w.st.g ? '<span class="tag">졸업</span>' : w.due ? '<span class="tag" style="color:var(--bad)">복습할 때</span>' : `<span class="tag">복습 ${w.st.s || 0}회</span>`}</div>
+      <details><summary class="small">${A.esc(q.stem.slice(0, 90))}…</summary>
+        <div class="stem" style="font-size:15px;margin-top:6px">${A.esc(q.stem)}</div>
+        <ol class="opts">${q.options.map((o, j) => `<li class="${j + 1 === q.answer ? 'right' : j + 1 === w.picked ? 'wrong' : ''}"><span class="n">${A.CIRCLED[j]}</span><span>${A.esc(o)}</span></li>`).join('')}</ol>
+        <p class="small">${A.esc(q.explanation.case_application)}</p>
+      </details></li>`;
+  }).join('') : '<li class="mute">해당하는 오답이 없습니다.</li>';
+}
+[fSub, fDate, fGrad].forEach(el => el.onchange = draw);
+draw();
+</script>
+</body>
+</html>

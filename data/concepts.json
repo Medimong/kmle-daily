@@ -1,0 +1,255 @@
+{
+ "updated": "2026-12-18",
+ "concepts": {
+  "anaphylaxis.first_line_tx": {
+   "date": "seed",
+   "id": null,
+   "subject": "응급의학"
+  },
+  "cpr.compression_rate_depth": {
+   "date": "seed",
+   "id": null,
+   "subject": "응급의학"
+  },
+  "hyperkalemia.ecg_change_first_tx": {
+   "date": "seed",
+   "id": null,
+   "subject": "내과"
+  },
+  "hypoglycemia.unconscious_iv_tx": {
+   "date": "seed",
+   "id": null,
+   "subject": "내과"
+  },
+  "tension_pneumothorax.next_step": {
+   "date": "seed",
+   "id": null,
+   "subject": "외과"
+  },
+  "ischemic_stroke.ivt_time_window": {
+   "date": "seed",
+   "id": null,
+   "subject": "신경과"
+  },
+  "hyponatremia.overcorrection_complication": {
+   "date": "seed",
+   "id": null,
+   "subject": "내과"
+  },
+  "dka.potassium_before_insulin": {
+   "date": "seed",
+   "id": null,
+   "subject": "내과"
+  },
+  "ectopic_pregnancy.hcg_first": {
+   "date": "seed",
+   "id": null,
+   "subject": "산부인과"
+  },
+  "stemi.door_to_balloon": {
+   "date": "seed",
+   "id": null,
+   "subject": "내과"
+  },
+  "cap.most_common_pathogen": {
+   "date": "seed",
+   "id": null,
+   "subject": "내과"
+  },
+  "acei.cough_mechanism": {
+   "date": "seed",
+   "id": null,
+   "subject": "내과"
+  },
+  "acetaminophen_overdose.antidote": {
+   "date": "seed",
+   "id": null,
+   "subject": "응급의학"
+  },
+  "opioid_overdose.antidote": {
+   "date": "seed",
+   "id": null,
+   "subject": "응급의학"
+  },
+  "gcs.intubation_threshold": {
+   "date": "seed",
+   "id": null,
+   "subject": "응급의학"
+  },
+  "neonatal_fever.full_workup": {
+   "date": "seed",
+   "id": null,
+   "subject": "소아청소년과"
+  },
+  "bacterial_meningitis.antibiotics_before_ct": {
+   "date": "seed",
+   "id": null,
+   "subject": "내과"
+  },
+  "aortic_dissection.no_thrombolysis": {
+   "date": "seed",
+   "id": null,
+   "subject": "내과"
+  },
+  "cauda_equina.emergent_mri": {
+   "date": "seed",
+   "id": null,
+   "subject": "정형외과"
+  },
+  "pregnancy_htn.acei_contraindicated": {
+   "date": "seed",
+   "id": null,
+   "subject": "산부인과"
+  },
+  "infectious_disease_act.class1_immediate_report": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-01",
+   "subject": "보건의약관계법규"
+  },
+  "sensitivity.two_by_two_calculation": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-02",
+   "subject": "예방의학"
+  },
+  "hypothyroidism.first_line_tx": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-03",
+   "subject": "내과"
+  },
+  "aki.prerenal_fena": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-04",
+   "subject": "내과"
+  },
+  "iron_deficiency_anemia.diagnosis": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-05",
+   "subject": "내과"
+  },
+  "perforated_peptic_ulcer.surgery": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-06",
+   "subject": "외과"
+  },
+  "febrile_seizure.simple_management": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-07",
+   "subject": "소아청소년과"
+  },
+  "pph.uterine_atony_first_tx": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-08",
+   "subject": "산부인과"
+  },
+  "mdd.first_line_tx": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-09",
+   "subject": "정신건강의학과"
+  },
+  "informed_refusal.competent_adult_transfusion": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-10",
+   "subject": "의료윤리"
+  },
+  "medical_records.retention_period": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-11",
+   "subject": "보건의약관계법규"
+  },
+  "relative_risk.cohort_calculation": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-12",
+   "subject": "예방의학"
+  },
+  "screening.lead_time_bias": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-13",
+   "subject": "예방의학"
+  },
+  "adrenal_crisis.first_tx": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-14",
+   "subject": "내과"
+  },
+  "membranous_nephropathy.anti_pla2r": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-15",
+   "subject": "내과"
+  },
+  "ttp.plasma_exchange": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-16",
+   "subject": "내과"
+  },
+  "acute_cholecystitis.early_laparoscopic_cholecystectomy": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-17",
+   "subject": "외과"
+  },
+  "kawasaki_disease.ivig_tx": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-18",
+   "subject": "소아청소년과"
+  },
+  "preeclampsia_severe.magnesium_seizure_prophylaxis": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-19",
+   "subject": "산부인과"
+  },
+  "nms.diagnosis": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-20",
+   "subject": "정신건강의학과"
+  },
+  "occupational_neuropathy.n_hexane": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-21",
+   "subject": "예방의학"
+  },
+  "herd_immunity.coverage_with_vaccine_efficacy": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-22",
+   "subject": "예방의학"
+  },
+  "primary_aldosteronism.adrenal_vein_sampling": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-23",
+   "subject": "내과"
+  },
+  "amiodarone_thyrotoxicosis.type2_steroid": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-24",
+   "subject": "내과"
+  },
+  "gitelman_syndrome.diagnosis": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-25",
+   "subject": "내과"
+  },
+  "apl_differentiation_syndrome.dexamethasone": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-26",
+   "subject": "내과"
+  },
+  "nonocclusive_mesenteric_ischemia.intraarterial_papaverine": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-27",
+   "subject": "외과"
+  },
+  "cah_21_hydroxylase.salt_wasting_male": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-28",
+   "subject": "소아청소년과"
+  },
+  "ttts.fetoscopic_laser": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-29",
+   "subject": "산부인과"
+  },
+  "lateral_medullary_syndrome.localization": {
+   "date": "2026-12-18",
+   "id": "2026-12-18-30",
+   "subject": "신경과"
+  }
+ }
+}
