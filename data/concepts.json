@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -400,6 +400,156 @@
    "date": "2026-12-19",
    "id": "2026-12-19-30",
    "subject": "피부과"
+  },
+  "emergency_medical_act.refusal_prohibition": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-01",
+   "subject": "보건의약관계법규"
+  },
+  "lead_poisoning.occupational_diagnosis": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-02",
+   "subject": "예방의학"
+  },
+  "truth_telling.family_request_nondisclosure": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-03",
+   "subject": "의료윤리"
+  },
+  "asthma_exacerbation.inhaled_saba_first": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-04",
+   "subject": "내과"
+  },
+  "methimazole_agranulocytosis.stop_drug_cbc": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-05",
+   "subject": "내과"
+  },
+  "rhabdomyolysis.aggressive_isotonic_fluid": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-06",
+   "subject": "내과"
+  },
+  "acute_appendicitis.diagnosis": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-07",
+   "subject": "외과"
+  },
+  "bronchiolitis.supportive_care": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-08",
+   "subject": "소아청소년과"
+  },
+  "gestational_diabetes.screening_24_28wk": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-09",
+   "subject": "산부인과"
+  },
+  "panic_disorder.ssri_first_line": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-10",
+   "subject": "정신건강의학과"
+  },
+  "infectious_disease_act.class2_24h_report": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-11",
+   "subject": "보건의약관계법규"
+  },
+  "nnt.absolute_risk_reduction_calculation": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-12",
+   "subject": "예방의학"
+  },
+  "hbv_needlestick.unvaccinated_hbig_vaccine": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-13",
+   "subject": "예방의학"
+  },
+  "sarcoidosis.lofgren_syndrome": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-14",
+   "subject": "내과"
+  },
+  "pheochromocytoma.beta_blocker_before_alpha": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-15",
+   "subject": "내과"
+  },
+  "type4_rta.hyporeninemic_hypoaldosteronism": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-16",
+   "subject": "내과"
+  },
+  "breast_mass.core_needle_biopsy": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-17",
+   "subject": "외과"
+  },
+  "psgn.low_c3_aso": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-18",
+   "subject": "소아청소년과"
+  },
+  "pcos.letrozole_ovulation_induction": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-19",
+   "subject": "산부인과"
+  },
+  "serotonin_syndrome.hunter_criteria": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-20",
+   "subject": "정신건강의학과"
+  },
+  "effect_modification.stratum_specific_rr": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-21",
+   "subject": "예방의학"
+  },
+  "worker_health_exam.d1_occupational_finding": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-22",
+   "subject": "예방의학"
+  },
+  "parapneumonic_effusion.ph_below_7_2_drainage": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-23",
+   "subject": "내과"
+  },
+  "idiopathic_pulmonary_fibrosis.corticosteroid_maintenance_harm": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-24",
+   "subject": "내과"
+  },
+  "familial_hypocalciuric_hypercalcemia.casr_mechanism": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-25",
+   "subject": "내과"
+  },
+  "atheroembolic_renal_disease.post_catheterization": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-26",
+   "subject": "내과"
+  },
+  "burn_resuscitation.parkland_delayed_start_rate": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-27",
+   "subject": "외과"
+  },
+  "pyloric_stenosis.correct_alkalosis_before_pyloromyotomy": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-28",
+   "subject": "소아청소년과"
+  },
+  "acute_fatty_liver_of_pregnancy.diagnosis": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-29",
+   "subject": "산부인과"
+  },
+  "slipped_capital_femoral_epiphysis.in_situ_fixation": {
+   "date": "2026-12-20",
+   "id": "2026-12-20-30",
+   "subject": "정형외과"
   }
  }
 }
