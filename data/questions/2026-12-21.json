@@ -140,7 +140,7 @@
    "type": "first_line_tx",
    "level": "basic",
    "format": "case",
-   "stem": "28세 여자가 40분 전 갑자기 시작된 두근거림으로 응급실에 왔다. 흉통이나 호흡곤란은 없고 의식은 명료하다. 혈압 118/76 mmHg, 맥박 186회/분, 규칙적이다. 심전도에서 QRS 폭이 좁은 규칙적인 빈맥이 있고 P파는 보이지 않는다. 가장 먼저 시도할 처치는?",
+   "stem": "28세 여자가 40분 전 갑자기 시작된 두근거림으로 응급실에 왔다. 흉통이나 호흡곤란은 없고 의식은 명료하다. 혈압 118/76 mmHg, 맥박 186회/분, 규칙적이다. 심전도는 다음과 같다(그림 1). 가장 먼저 시도할 처치는?",
    "options": [
     "변형 Valsalva 수기",
     "Adenosine 6 mg 급속 정맥 주사",
@@ -165,13 +165,22 @@
      "④ Amiodarone은 심실빈맥이나 구조적 심질환 환자의 빈맥에 쓴다. 안정한 PSVT의 첫 치료가 아니다.",
      "⑤ Verapamil·diltiazem은 adenosine이 실패하거나 금기일 때 쓴다. 저혈압과 심부전에서는 피한다."
     ],
-    "case_application": "젊은 여자, 갑작스러운 시작, 규칙적인 좁은 QRS 빈맥, P파가 보이지 않음. 전형적인 PSVT다. 혈압과 의식이 정상이라 안정하다. 안정한 PSVT는 미주신경 수기부터 한다."
+    "case_application": "젊은 여자, 갑작스러운 시작이다. 그림 1의 심전도에서 QRS 폭이 3칸(0.12초) 미만으로 좁고, R-R 간격이 일정한 분당 약 190회의 빈맥이다. QRS 앞에 뚜렷한 P파가 없다. 동빈맥이라면 각 QRS 앞에 P파가 보여야 하고, 심방세동이라면 R-R 간격이 불규칙하다. 전형적인 PSVT다. 혈압과 의식이 정상이라 안정하다. 안정한 PSVT는 미주신경 수기부터 한다."
    },
    "source": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia (Brugada J, Eur Heart J 2020); Appelboam A. REVERT trial, Lancet 2015",
    "confidence": "high",
    "tags": [
     "순환기",
     "부정맥"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-21-04-1.jpg",
+     "finding": "12유도 심전도: 분당 약 190회의 규칙적인 좁은 QRS 빈맥, P파가 뚜렷하지 않음 — 발작성 심실상성 빈맥",
+     "credit": "Michael Rosengarten, McGill University (CardioNetworks ECGpedia, Wikimedia Commons)",
+     "license": "CC BY-SA 3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:E345_(CardioNetworks_ECGpedia).jpg"
+    }
    ]
   },
   {
@@ -571,7 +580,7 @@
    "type": "first_line_tx",
    "level": "intermediate",
    "format": "case",
-   "stem": "34세 남자가 2일 전부터 생긴 흉통으로 왔다. 1주 전 감기를 앓았다. 통증은 날카롭고 누우면 심해지며 앞으로 숙이면 줄어든다. 체온 37.6°C, 혈압 124/78 mmHg, 맥박 96회/분이다. 흉골 왼쪽 가장자리에서 긁는 듯한 소리가 들린다. 심전도에서 대부분의 유도에 오목한 ST 분절 상승과 PR 분절 하강이 있고 aVR에서는 PR 분절이 올라가 있다. 고감도 troponin은 정상이다. 심장초음파에서 소량의 심낭삼출이 있고 좌심실 기능은 정상이다. 가장 적절한 치료는?",
+   "stem": "34세 남자가 2일 전부터 생긴 흉통으로 왔다. 1주 전 감기를 앓았다. 통증은 날카롭고 누우면 심해지며 앞으로 숙이면 줄어든다. 체온 37.6°C, 혈압 124/78 mmHg, 맥박 96회/분이다. 흉골 왼쪽 가장자리에서 긁는 듯한 소리가 들린다. 심전도는 다음과 같다(그림 1). 고감도 troponin은 정상이다. 심장초음파에서 소량의 심낭삼출이 있고 좌심실 기능은 정상이다. 가장 적절한 치료는?",
    "options": [
     "응급 관상동맥조영술",
     "초음파 유도 심낭천자",
@@ -596,13 +605,22 @@
      "④ 스테로이드를 처음부터 쓰면 재발이 늘어난다. NSAID·colchicine이 금기이거나 실패했을 때, 자가면역 원인일 때 저용량으로 colchicine과 함께 쓴다.",
      "⑤ 항응고제는 심낭 안 출혈을 일으켜 압전으로 이어질 수 있다. 다른 적응증이 없으면 피한다."
     ],
-    "case_application": "바이러스 감염 뒤 자세에 따라 변하는 흉통, 심막마찰음, 광범위 ST 상승과 PR 하강, 소량 삼출. 급성 심낭염이다. Troponin이 정상이라 심근 침범이 없고 고위험 소견도 없다. NSAID와 colchicine으로 외래 치료한다."
+    "case_application": "바이러스 감염 뒤 자세에 따라 변하는 흉통, 심막마찰음, 소량 삼출이 있다. 그림 1의 심전도에서 I, II, aVF와 V2–V6에 걸쳐 ST 분절이 오목하게(위로 패인 모양) 올라가 있다. aVR에서만 반대로 내려가 있다. ST 상승이 한 관상동맥 영역에 국한되지 않고, 다른 유도에 거울상 ST 하강도 없다. 심근경색이 아니라 심장 표면 전체의 염증, 즉 심낭염의 모양이다. 급성 심낭염이다. Troponin이 정상이라 심근 침범이 없고 고위험 소견도 없다. NSAID와 colchicine으로 외래 치료한다."
    },
    "source": "2025 ESC Guidelines for the management of myocarditis and pericarditis (Eur Heart J 2025); Imazio M et al. ICAP trial, N Engl J Med 2013",
    "confidence": "high",
    "tags": [
     "순환기",
     "심낭"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-21-14-1.jpg",
+     "finding": "12유도 심전도: 여러 유도에 걸친 오목한 ST 상승, aVR ST 하강, 거울상 변화 없음 — 급성 심낭염",
+     "credit": "James Heilman, MD (Wikimedia Commons)",
+     "license": "CC BY-SA 3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:PericarditisECG.JPG"
+    }
    ]
   },
   {
@@ -614,7 +632,7 @@
    "type": "contraindication",
    "level": "intermediate",
    "format": "case",
-   "stem": "63세 남자가 1시간 전 시작된 쥐어짜는 흉통으로 응급실에 왔다. 혈압 98/62 mmHg, 맥박 58회/분이다. 경정맥이 확장되어 있고 폐는 깨끗하다. 심전도에서 II, III, aVF 유도에 ST 분절 상승이 있고 III의 상승폭이 II보다 크다. 우측 흉부 유도 V4R에서 ST 분절이 1 mm 올라가 있다. 일차 경피적 관상동맥중재술을 준비하고 있다. 이 환자에게 피해야 할 약물은?",
+   "stem": "63세 남자가 1시간 전 시작된 쥐어짜는 흉통으로 응급실에 왔다. 혈압 98/62 mmHg, 맥박 72회/분이다. 경정맥이 확장되어 있고 폐는 깨끗하다. 우측 흉부 유도(V4R)와 후벽 유도(V7, V8)를 함께 찍은 심전도는 다음과 같다(그림 1). 일차 경피적 관상동맥중재술을 준비하고 있다. 이 환자에게 피해야 할 약물은?",
    "options": [
     "Nitroglycerin 설하 투여",
     "Aspirin 300 mg 씹어 복용",
@@ -639,13 +657,22 @@
      "④ Ticagrelor 부하는 일차 중재술 전 aspirin과 함께 쓰는 이중 항혈소판 치료다.",
      "⑤ Heparin은 일차 중재술 때 쓰는 항응고제다. 우심실 경색이라고 피할 이유가 없다."
     ],
-    "case_application": "하벽 STEMI(II, III, aVF)에서 III > II는 우관상동맥 병변을 시사한다. 저혈압, 경정맥 확장, 깨끗한 폐는 우심실 경색의 세 징후다. V4R ST 상승으로 확인된다. 전부하를 떨어뜨리는 nitroglycerin은 피하고 수액으로 전부하를 유지한다."
+    "case_application": "그림 1의 심전도에서 II, III, aVF의 ST 분절이 올라가 있고, aVL에서는 거울상으로 내려가 있다. 하벽 STEMI다. ST 상승폭이 III에서 II보다 크다. III > II는 우관상동맥 병변을 시사한다. 저혈압, 경정맥 확장, 깨끗한 폐는 우심실 경색의 세 징후다. 오른쪽 맨 윗줄 V4R에서도 ST 분절이 기준선보다 올라가 있어 우심실 경색이 확인된다. 전부하를 떨어뜨리는 nitroglycerin은 피하고 수액으로 전부하를 유지한다."
    },
    "source": "O'Gara PT et al. 2013 ACCF/AHA Guideline for the Management of ST-Elevation Myocardial Infarction (Circulation 2013); Harrison's Principles of Internal Medicine 21st ed (2022)",
    "confidence": "high",
    "tags": [
     "순환기",
     "심근경색"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-21-15-1.jpg",
+     "finding": "심전도(V4R·V7·V8 포함): II, III, aVF ST 상승(III > II), aVL 거울상 ST 하강, V4R ST 상승 — 우심실 침범을 동반한 하벽 STEMI",
+     "credit": "Andrewmeyerson (Wikimedia Commons)",
+     "license": "CC BY-SA 4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:ST_Segment_Elevation_Myocardial_Infarction_Unlabeled.jpg"
+    }
    ]
   },
   {
@@ -1006,7 +1033,7 @@
    "type": "mechanism",
    "level": "hard",
    "format": "case",
-   "stem": "42세 남자가 8개월 동안 서서히 심해지는 운동 시 호흡곤란과 마른기침으로 왔다. 20갑년 흡연자이다. 발열, 관절통, 체중 감소는 없다. 새를 키우거나 곰팡이에 노출된 적은 없다. 실내 공기에서 산소포화도 91%이다. 혈액 호산구는 정상이다. 흉부 CT에서 양쪽 폐에 간유리 음영과 소엽간 중격 비후가 겹쳐 보이고(crazy-paving), 정상 폐와 경계가 지도처럼 뚜렷하다. 폐기능검사에서 폐확산능이 예측치의 48%이다. 기관지폐포세척액은 우윳빛으로 탁하다. 세포는 적고 periodic acid–Schiff(PAS) 염색에 양성인 무형 물질과 거품 모양 대식세포가 있다. 배양은 음성이다. 심장초음파는 정상이다. 이 질환의 병태생리로 옳은 것은?",
+   "stem": "42세 남자가 8개월 동안 서서히 심해지는 운동 시 호흡곤란과 마른기침으로 왔다. 20갑년 흡연자이다. 발열, 관절통, 체중 감소는 없다. 새를 키우거나 곰팡이에 노출된 적은 없다. 실내 공기에서 산소포화도 91%이다. 혈액 호산구는 정상이다. 흉부 CT 사진은 다음과 같다(그림 1). 폐기능검사에서 폐확산능이 예측치의 48%이다. 기관지폐포세척액은 우윳빛으로 탁하다. 세포는 적고 periodic acid–Schiff(PAS) 염색에 양성인 무형 물질과 거품 모양 대식세포가 있다. 배양은 음성이다. 심장초음파는 정상이다. 이 질환의 병태생리로 옳은 것은?",
    "options": [
     "폐모세혈관 정수압 상승으로 혈장이 폐포로 샘",
     "Surfactant protein B 유전자 결손",
@@ -1031,7 +1058,7 @@
      "④ 정답. 자가면역 PAP의 기전이다. 혈청 항GM-CSF 항체로 확인한다.",
      "⑤ 만성 호산구성 폐렴은 혈액과 세척액에 호산구가 많다. CT에서 말초 경화가 특징이다."
     ],
-    "case_application": "서서히 진행하는 호흡곤란, crazy-paving과 지도 모양 경계, 폐확산능 저하가 있다. 결정적 단서는 우윳빛 세척액, PAS 양성 무형 물질, 거품 대식세포다. 폐포단백증이다. 성인에서 흔한 자가면역형은 항GM-CSF 자가항체가 원인이다. 심장, 감염, 항원 노출, 호산구 원인은 각각 배제되었다."
+    "case_application": "서서히 진행하는 호흡곤란과 폐확산능 저하가 있다. 그림 1의 CT에서 양쪽 폐에 뿌연 간유리 음영이 깔리고, 그 위에 소엽간 중격이 두꺼워진 가는 선이 다각형 그물을 만든다. 깨진 포장석 같다 하여 crazy-paving이라 부른다. 오른쪽 아래 뒤쪽처럼 정상 폐가 남은 곳과 경계가 지도처럼 뚜렷하다. 결정적 단서는 우윳빛 세척액, PAS 양성 무형 물질, 거품 대식세포다. 폐포단백증이다. 성인에서 흔한 자가면역형은 항GM-CSF 자가항체가 원인이다. 심장, 감염, 항원 노출, 호산구 원인은 각각 배제되었다."
    },
    "source": "Trapnell BC et al. Pulmonary alveolar proteinosis. Nat Rev Dis Primers 2019; Trapnell BC et al. Inhaled molgramostim therapy in autoimmune pulmonary alveolar proteinosis (IMPALA). N Engl J Med 2020",
    "confidence": "high",
@@ -1039,6 +1066,15 @@
     "호흡기",
     "간질성폐질환",
     "추론"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-21-24-1.jpg",
+     "finding": "흉부 CT: 간유리 음영 위에 소엽간 중격 비후가 겹친 crazy-paving, 정상 폐와 지도 모양 경계",
+     "credit": "Rajanshu Verma, Mamoun Abdoh (Wikimedia Commons)",
+     "license": "CC BY 4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Crazy_paving_pattern_on_chest_CT_scan.jpg"
+    }
    ]
   },
   {
