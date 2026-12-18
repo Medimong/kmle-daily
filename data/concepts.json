@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -1000,6 +1000,156 @@
    "date": "2026-12-23",
    "id": "2026-12-23-30",
    "subject": "산부인과"
+  },
+  "medical_advertising.treatment_testimonial_ban": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-01",
+   "subject": "보건의약관계법규"
+  },
+  "medical_error.disclosure_apology": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-02",
+   "subject": "의료윤리"
+  },
+  "quality_assessment.donabedian_process_indicator": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-03",
+   "subject": "의료관리"
+  },
+  "massive_hemoptysis.bleeding_side_down": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-04",
+   "subject": "내과"
+  },
+  "hepatic_encephalopathy.lactulose_first_line": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-05",
+   "subject": "내과"
+  },
+  "influenza.high_risk_oseltamivir_beyond_48h": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-06",
+   "subject": "내과"
+  },
+  "inguinal_hernia.strangulation_emergency_surgery": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-07",
+   "subject": "외과"
+  },
+  "neonatal_jaundice.first_24h_pathologic": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-08",
+   "subject": "소아청소년과"
+  },
+  "postpartum_endometritis.clindamycin_gentamicin": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-09",
+   "subject": "산부인과"
+  },
+  "wernicke_encephalopathy.thiamine_before_glucose": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-10",
+   "subject": "정신건강의학과"
+  },
+  "varicella.postexposure_vaccine_5days": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-11",
+   "subject": "예방의학"
+  },
+  "cadmium.tubular_proteinuria_osteomalacia": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-12",
+   "subject": "예방의학"
+  },
+  "abpa.diagnosis_central_bronchiectasis": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-13",
+   "subject": "내과"
+  },
+  "hypersensitivity_pneumonitis.bird_exposure_diagnosis": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-14",
+   "subject": "내과"
+  },
+  "achalasia.high_resolution_manometry": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-15",
+   "subject": "내과"
+  },
+  "vivax_malaria.chloroquine_primaquine": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-16",
+   "subject": "내과"
+  },
+  "acute_mesenteric_ischemia.ct_angiography": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-17",
+   "subject": "외과"
+  },
+  "hirschsprung_disease.rectal_suction_biopsy": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-18",
+   "subject": "소아청소년과"
+  },
+  "intrahepatic_cholestasis_of_pregnancy.bile_acid_diagnosis": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-19",
+   "subject": "산부인과"
+  },
+  "tca_overdose.sodium_bicarbonate_wide_qrs": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-20",
+   "subject": "응급의학"
+  },
+  "medical_institution_establishment.one_person_one_clinic": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-21",
+   "subject": "보건의약관계법규"
+  },
+  "ecological_fallacy.group_to_individual_inference": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-22",
+   "subject": "예방의학"
+  },
+  "likelihood_ratio.posttest_probability_calculation": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-23",
+   "subject": "예방의학"
+  },
+  "pleural_effusion.diuretic_pseudoexudate_albumin_gradient": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-24",
+   "subject": "내과"
+  },
+  "autoimmune_pancreatitis.type1_steroid_first_line": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-25",
+   "subject": "내과"
+  },
+  "strongyloidiasis.steroid_hyperinfection_diagnosis": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-26",
+   "subject": "내과"
+  },
+  "abdominal_compartment_syndrome.decompressive_laparotomy": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-27",
+   "subject": "외과"
+  },
+  "tetralogy_of_fallot.hypercyanotic_spell_phenylephrine": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-28",
+   "subject": "소아청소년과"
+  },
+  "androgen_insensitivity_syndrome.complete_diagnosis": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-29",
+   "subject": "산부인과"
+  },
+  "catatonia.lorazepam_first_line": {
+   "date": "2026-12-24",
+   "id": "2026-12-24-30",
+   "subject": "정신건강의학과"
   }
  }
 }
