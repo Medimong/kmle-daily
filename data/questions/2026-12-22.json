@@ -312,7 +312,7 @@
    "type": "first_line_tx",
    "level": "basic",
    "format": "case",
-   "stem": "2세 남아가 이틀 전부터 열이 나고 양쪽 귀를 잡아당기며 보채서 병원에 왔다. 체온 39.3°C이다. 왼쪽 고막 사진은 다음과 같다(그림 1). 오른쪽 고막도 같은 모양이다. 약물 알레르기는 없다. 최근 30일 안에 항생제를 먹은 적이 없고 결막염은 없다. 가장 적절한 치료는?",
+   "stem": "2세 남아가 이틀 전부터 열이 나고 양쪽 귀를 잡아당기며 보채서 병원에 왔다. 체온 39.3°C이다. 왼쪽 고막 사진은 다음과 같다(그림 1). 양쪽 고막 모두 바깥으로 불룩하게 튀어나와 있다. 약물 알레르기는 없다. 최근 30일 안에 항생제를 먹은 적이 없고 결막염은 없다. 가장 적절한 치료는?",
    "options": [
     "해열진통제만 쓰며 48–72시간 관찰",
     "Amoxicillin-clavulanate 90 mg/kg/일",
@@ -337,7 +337,7 @@
      "④ Cefdinir 같은 2·3세대 cephalosporin은 즉시형이 아닌 penicillin 알레르기가 있을 때 쓴다. 이 아이는 알레르기가 없다.",
      "⑤ 정답. 고용량 amoxicillin이 1차 치료다. 하루 두 번 나누어 먹인다. 48–72시간 안에 나아지지 않으면 다시 진찰한다."
     ],
-    "case_application": "그림 1에서 고막이 전체로 붉고, 정상 고막에서 보이는 추골 손잡이와 빛 반사가 사라졌다. 고막 뒤쪽이 바깥으로 둥글게 부풀어 있다. 고막 뒤 중이에 고름이 차서 밀어낸 것이다. 고막이 불룩하니 급성 중이염이다. 39.3°C라 중증이고 양측이다. 따라서 관찰 대신 바로 항생제를 쓴다. 최근 항생제 복용, 결막염, 알레르기가 모두 없으니 넓은 범위 약을 쓸 이유가 없다. 고용량 amoxicillin으로 시작한다."
+    "case_application": "그림 1에서 고막이 전체로 붉고, 정상 고막에서 보이는 추골 손잡이와 원뿔 모양 빛 반사가 사라졌다. 대신 둥글게 부푼 표면에 빛이 여기저기 번들거린다. 진찰 소견대로 양쪽 고막이 바깥으로 불룩하다. 고막 뒤 중이에 고름이 차서 밀어낸 것이다. 고막이 불룩하니 급성 중이염이다. 39.3°C라 중증이고 양측이다. 따라서 관찰 대신 바로 항생제를 쓴다. 최근 항생제 복용, 결막염, 알레르기가 모두 없으니 넓은 범위 약을 쓸 이유가 없다. 고용량 amoxicillin으로 시작한다."
    },
    "source": "AAP Clinical Practice Guideline: The Diagnosis and Management of Acute Otitis Media (Lieberthal AS et al., Pediatrics 2013); Nelson Textbook of Pediatrics 22nd ed (2024)",
    "confidence": "high",
@@ -348,10 +348,10 @@
    "images": [
     {
      "file": "img/2026-12-22-08-1.jpg",
-     "finding": "이경 사진: 고막이 붉고 바깥으로 불룩하며 추골 손잡이·빛 반사 등 정상 구조가 보이지 않음 — 급성 중이염",
+     "finding": "이경 사진: 고막이 붉고 추골 손잡이·원뿔 모양 빛 반사가 사라졌으며 부푼 표면에 빛이 번들거림 — 급성 중이염",
      "credit": "B. Welleschik (Wikimedia Commons)",
      "license": "CC BY-SA 3.0",
-     "source_url": "https://commons.wikimedia.org/wiki/File:Otitis_media_entdifferenziert1.jpg"
+     "source_url": "https://commons.wikimedia.org/wiki/File:Otitis_media_entdifferenziert2.jpg"
     }
    ]
   },

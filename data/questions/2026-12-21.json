@@ -605,7 +605,7 @@
      "④ 스테로이드를 처음부터 쓰면 재발이 늘어난다. NSAID·colchicine이 금기이거나 실패했을 때, 자가면역 원인일 때 저용량으로 colchicine과 함께 쓴다.",
      "⑤ 항응고제는 심낭 안 출혈을 일으켜 압전으로 이어질 수 있다. 다른 적응증이 없으면 피한다."
     ],
-    "case_application": "바이러스 감염 뒤 자세에 따라 변하는 흉통, 심막마찰음, 소량 삼출이 있다. 그림 1의 심전도에서 I, II, aVF와 V2–V6에 걸쳐 ST 분절이 오목하게(위로 패인 모양) 올라가 있다. aVR에서만 반대로 내려가 있다. ST 상승이 한 관상동맥 영역에 국한되지 않고, 다른 유도에 거울상 ST 하강도 없다. 심근경색이 아니라 심장 표면 전체의 염증, 즉 심낭염의 모양이다. 급성 심낭염이다. Troponin이 정상이라 심근 침범이 없고 고위험 소견도 없다. NSAID와 colchicine으로 외래 치료한다."
+    "case_application": "바이러스 감염 뒤 자세에 따라 변하는 흉통, 심막마찰음, 소량 삼출이 있다. 그림 1의 심전도에서 V2–V6를 중심으로 ST 분절이 오목하게(위로 패인 모양) 올라가 있고, 사지 유도(I, II)의 상승은 경미하다. aVR에서는 ST가 약하게 내려가 있다. ST 상승이 한 관상동맥 영역에 국한되지 않고, 다른 유도에 거울상 ST 하강도 없다. 심근경색이 아니라 심장 표면 전체의 염증, 즉 심낭염의 모양이다. 급성 심낭염이다. Troponin이 정상이라 심근 침범이 없고 고위험 소견도 없다. NSAID와 colchicine으로 외래 치료한다."
    },
    "source": "2025 ESC Guidelines for the management of myocarditis and pericarditis (Eur Heart J 2025); Imazio M et al. ICAP trial, N Engl J Med 2013",
    "confidence": "high",
@@ -616,7 +616,7 @@
    "images": [
     {
      "file": "img/2026-12-21-14-1.jpg",
-     "finding": "12유도 심전도: 여러 유도에 걸친 오목한 ST 상승, aVR ST 하강, 거울상 변화 없음 — 급성 심낭염",
+     "finding": "12유도 심전도: V2–V6 위주의 오목한 ST 상승, 사지 유도는 경미한 상승, aVR 약한 ST 하강, 거울상 ST 하강 없음 — 급성 심낭염",
      "credit": "James Heilman, MD (Wikimedia Commons)",
      "license": "CC BY-SA 3.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:PericarditisECG.JPG"
@@ -657,7 +657,7 @@
      "④ Ticagrelor 부하는 일차 중재술 전 aspirin과 함께 쓰는 이중 항혈소판 치료다.",
      "⑤ Heparin은 일차 중재술 때 쓰는 항응고제다. 우심실 경색이라고 피할 이유가 없다."
     ],
-    "case_application": "그림 1의 심전도에서 II, III, aVF의 ST 분절이 올라가 있고, aVL에서는 거울상으로 내려가 있다. 하벽 STEMI다. ST 상승폭이 III에서 II보다 크다. III > II는 우관상동맥 병변을 시사한다. 저혈압, 경정맥 확장, 깨끗한 폐는 우심실 경색의 세 징후다. 오른쪽 맨 윗줄 V4R에서도 ST 분절이 기준선보다 올라가 있어 우심실 경색이 확인된다. 전부하를 떨어뜨리는 nitroglycerin은 피하고 수액으로 전부하를 유지한다."
+    "case_application": "그림 1의 심전도에서 II, III, aVF의 ST 분절이 올라가 있고, aVL에서는 거울상으로 내려가 있다. 하벽 STEMI다. 중간중간 넓고 모양이 다른 QRS는 심실조기수축(PVC)이므로 ST 판독에서 제외하고 정상 박동으로 판단한다. ST 상승폭이 III에서 II보다 크다. III > II는 우관상동맥 병변을 시사한다. 저혈압, 경정맥 확장, 깨끗한 폐는 우심실 경색의 세 징후다. 오른쪽 맨 윗줄 V4R에서도 ST 분절이 기준선보다 올라가 있어 우심실 경색이 확인된다. 전부하를 떨어뜨리는 nitroglycerin은 피하고 수액으로 전부하를 유지한다."
    },
    "source": "O'Gara PT et al. 2013 ACCF/AHA Guideline for the Management of ST-Elevation Myocardial Infarction (Circulation 2013); Harrison's Principles of Internal Medicine 21st ed (2022)",
    "confidence": "high",
