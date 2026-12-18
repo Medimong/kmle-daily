@@ -54,7 +54,7 @@
    "type": "diagnosis",
    "level": "basic",
    "format": "case",
-   "stem": "42세 남자가 3개월 전부터 배가 쥐어짜듯 아프고 변비가 생겨서 병원에 왔다. 15년째 자동차 축전지 재생 공장에서 일한다. 오른손목을 위로 들어 올리지 못한다(wrist drop). 혈색소 10.2 g/dL이고 말초혈액 도말에서 적혈구에 호염기성 반점(basophilic stippling)이 보인다. 잇몸 가장자리에 푸르스름한 선이 있다. 원인 물질로 가장 가능성이 높은 것은?",
+   "stem": "42세 남자가 3개월 전부터 배가 쥐어짜듯 아프고 변비가 생겨서 병원에 왔다. 15년째 자동차 축전지 재생 공장에서 일한다. 오른손목을 위로 들어 올리지 못한다(wrist drop). 혈색소 10.2 g/dL이고 말초혈액 도말은 다음과 같다(그림 1). 잇몸 가장자리에 푸르스름한 선이 있다. 원인 물질로 가장 가능성이 높은 것은?",
    "options": [
     "납",
     "수은",
@@ -79,7 +79,7 @@
      "④ 벤젠은 골수를 억제해 재생불량빈혈과 급성 골수성 백혈병을 만든다. 말초 운동신경병증과 복통은 벤젠의 특징이 아니다.",
      "⑤ 망간은 기저핵을 손상해 파킨슨증(manganism)과 정신 증상을 만든다. 빈혈과 손목처짐은 특징이 아니다."
     ],
-    "case_application": "축전지 재생 공장이라는 노출 경로가 가장 먼저 납을 가리킨다. 빈혈과 호염기성 반점은 헴 합성 억제, 손목처짐은 운동신경병증, 복통·변비는 납 산통이다. 다섯 단서가 한 물질로 모인다."
+    "case_application": "축전지 재생 공장이라는 노출 경로가 가장 먼저 납을 가리킨다. 그림 1의 도말에서 일부 적혈구 안에 푸른 점이 고르게 흩뿌려져 있다. 호염기성 반점(basophilic stippling)이다. 납이 pyrimidine 5'-nucleotidase를 막아 리보솜 RNA가 분해되지 않고 뭉친 것이다. 빈혈과 호염기성 반점은 헴 합성 억제, 손목처짐은 운동신경병증, 복통·변비는 납 산통이다. 다섯 단서가 한 물질로 모인다."
    },
    "source": "ATSDR Toxicological Profile for Lead (2020); CDC/ATSDR Case Studies in Environmental Medicine: Lead Toxicity",
    "confidence": "high",
@@ -87,6 +87,15 @@
     "예방의학",
     "산업보건",
     "중금속"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-20-02-1.jpg",
+     "finding": "말초혈액 도말: 적혈구 안에 푸른 점이 흩뿌려진 호염기성 반점(basophilic stippling)",
+     "credit": "Prof. Erhabor Osaro (Wikimedia Commons)",
+     "license": "CC BY-SA 4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Basophilic_stippling_2.jpg"
+    }
    ]
   },
   {
@@ -580,7 +589,7 @@
    "type": "diagnosis",
    "level": "intermediate",
    "format": "case",
-   "stem": "32세 여자가 2주 전부터 양쪽 발목이 붓고 아프며 정강이에 붉고 누르면 아픈 결절이 생겨 병원에 왔다. 체온 37.8°C다. 체중 감소와 야간 발한은 없다. 기침은 가볍다. 흉부 X선에서 양측 폐문 림프절이 대칭적으로 커져 있고 폐 실질은 깨끗하다. 혈청 Ca 10.3 mg/dL, 인터페론감마 분비검사(IGRA) 음성이다. 가장 가능성이 높은 진단은?",
+   "stem": "32세 여자가 2주 전부터 양쪽 발목이 붓고 아프며 정강이에 붉고 누르면 아픈 결절이 생겨 병원에 왔다. 체온 37.8°C다. 체중 감소와 야간 발한은 없다. 기침은 가볍다. 흉부 X선 사진은 다음과 같다(그림 1). 혈청 Ca 10.3 mg/dL, 인터페론감마 분비검사(IGRA) 음성이다. 가장 가능성이 높은 진단은?",
    "options": [
     "폐결핵",
     "Hodgkin 림프종",
@@ -605,7 +614,7 @@
      "④ 과민성 폐렴은 항원 노출 뒤 폐 실질에 간유리음영과 작은 결절이 생긴다. 폐문 림프절 비대와 결절홍반은 특징이 아니다.",
      "⑤ 정답. 양측 폐문 림프절 비대 + 결절홍반 + 발목 관절염 + 열이 Löfgren 증후군이다. 예후가 좋아 대개 NSAID로 경과를 본다."
     ],
-    "case_application": "젊은 여성, 결절홍반, 발목 관절염, 대칭적 양측 폐문 림프절 비대가 세 축이다. B 증상이 없고 IGRA 음성이라 림프종과 결핵 가능성이 낮다. 칼슘이 경계 수준으로 높은 것도 육아종이 비타민 D를 활성화하는 유육종증과 맞는다."
+    "case_application": "젊은 여성, 결절홍반, 발목 관절염, 그림 1의 양측 폐문 림프절 비대가 세 축이다. X선에서 양쪽 폐문이 둥글고 울퉁불퉁하게 커져 있다. 폐 실질에는 침윤, 공동, 결절이 없고 흉수도 없다. 이것이 Löfgren 증후군의 양측 폐문 림프절 비대다. B 증상이 없고 IGRA 음성이라 림프종과 결핵 가능성이 낮다. 칼슘이 경계 수준으로 높은 것도 육아종이 비타민 D를 활성화하는 유육종증과 맞는다."
    },
    "source": "ATS Clinical Practice Guideline: Diagnosis and Detection of Sarcoidosis (Crouser, Am J Respir Crit Care Med 2020)",
    "confidence": "high",
@@ -613,6 +622,15 @@
     "호흡기",
     "육아종",
     "류마티스"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-20-14-1.jpg",
+     "finding": "흉부 X선: 양측 폐문 림프절 비대, 폐 실질은 깨끗함",
+     "credit": "James Heilman, MD (Wikimedia Commons)",
+     "license": "CC BY-SA 4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Hilar_Adenopathy_from_Sarcoidosis.jpg"
+    }
    ]
   },
   {
@@ -1020,7 +1038,7 @@
    "type": "contraindication",
    "level": "hard",
    "format": "case",
-   "stem": "67세 남자가 2년 전부터 서서히 숨이 차고 마른기침을 해서 병원에 왔다. 30갑년 흡연 후 10년 전에 끊었다. 손가락 곤봉증이 있고 양측 폐 아래쪽에서 벨크로 같은 수포음이 들린다. 고해상도 CT에서 폐 아래쪽 흉막 밑에 벌집 모양과 견인성 기관지확장증이 보이고 간유리음영은 거의 없다. 항핵항체, 류마티스 인자, 근염 관련 항체는 음성이다. 직업·환경 노출과 약물 복용은 없다. 강제폐활량 62%, 폐확산능 45%(예측치 대비)다. 이 환자에게 피해야 할 치료는?",
+   "stem": "67세 남자가 2년 전부터 서서히 숨이 차고 마른기침을 해서 병원에 왔다. 30갑년 흡연 후 10년 전에 끊었다. 손가락 곤봉증이 있고 양측 폐 아래쪽에서 벨크로 같은 수포음이 들린다. 폐 아래쪽 고해상도 CT 사진은 다음과 같다(그림 1). 항핵항체, 류마티스 인자, 근염 관련 항체는 음성이다. 직업·환경 노출과 약물 복용은 없다. 강제폐활량 62%, 폐확산능 45%(예측치 대비)다. 이 환자에게 피해야 할 치료는?",
    "options": [
     "Nintedanib 경구 장기 투여",
     "Pirfenidone 경구 장기 투여",
@@ -1045,7 +1063,7 @@
      "④ 폐확산능이 떨어진 진행성 섬유화 환자는 일찍 이식 평가에 의뢰한다. 평가 대기와 준비에 시간이 걸리기 때문이다.",
      "⑤ 정답(피해야 할 것). 스테로이드는 섬유화를 늦추지 못하고 감염, 당뇨, 골다공증만 늘린다. 2011 지침은 스테로이드 단독 유지를, 2015 지침은 PANTHER-IPF 결과에 따라 스테로이드 기반 병용을 쓰지 말라고 강하게 권고했다. 급성 악화에서 스테로이드를 쓰는 경우는 있지만, 안정기 유지 치료로 쓰지 않는다."
     ],
-    "case_application": "하엽 흉막하 벌집 모양과 견인성 기관지확장증은 UIP(통상형 간질성 폐렴) 양상이다. 결합조직병, 노출, 약물이 배제되어 특발성 폐섬유증이다. 이 병은 염증이 아니라 섬유화 질환이다. 스테로이드 유지 치료는 이득 없이 해만 남긴다."
+    "case_application": "그림 1의 하엽 CT에서 흉막 바로 밑에 벽이 두꺼운 작은 공기 주머니가 여러 겹으로 쌓여 있다. 벌집 모양(honeycombing)이다. 섬유화된 폐가 기관지를 잡아당겨 넓힌 견인성 기관지확장증도 보인다. 간유리음영은 거의 없다. 흉막하·하엽 우세 벌집 모양과 견인성 기관지확장증은 UIP(통상형 간질성 폐렴) 양상이다. 결합조직병, 노출, 약물이 배제되어 특발성 폐섬유증이다. 이 병은 염증이 아니라 섬유화 질환이다. 스테로이드 유지 치료는 이득 없이 해만 남긴다."
    },
    "source": "ATS/ERS/JRS/ALAT IPF Guideline (Raghu, Am J Respir Crit Care Med 2011) 및 Treatment Update (2015); Raghu G et al., Am J Respir Crit Care Med 2022;205:e18; PANTHER-IPF (N Engl J Med 2012)",
    "confidence": "high",
@@ -1053,6 +1071,15 @@
     "호흡기",
     "간질성폐질환",
     "금기"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-20-24-1.jpg",
+     "finding": "고해상도 CT(하엽): 흉막하 벌집 모양과 견인성 기관지확장증, 간유리음영 적음 — UIP 양상",
+     "credit": "Yale Rosen (Wikimedia Commons)",
+     "license": "CC BY-SA 2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:CT_scan_in_usual_interstitial_pneumonia_(UIP).jpg"
+    }
    ]
   },
   {
