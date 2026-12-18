@@ -226,7 +226,7 @@
    "type": "next_step",
    "level": "basic",
    "format": "case",
-   "stem": "52세 남자가 2시간 전 갑자기 시작된 칼로 찌르는 듯한 상복부 통증으로 응급실에 왔다. 무릎 통증으로 한 달째 진통소염제를 먹고 있다. 혈압 128/80 mmHg, 맥박 112회/분, 체온 37.8°C이다. 복부 전체가 판자처럼 단단하고 반발 압통이 있다. 선 자세 흉부 X선에서 양쪽 횡격막 아래에 공기가 보인다. 수액과 항생제, PPI 정맥 투여를 시작했다. 가장 적절한 다음 단계는?",
+   "stem": "52세 남자가 2시간 전 갑자기 시작된 칼로 찌르는 듯한 상복부 통증으로 응급실에 왔다. 무릎 통증으로 한 달째 진통소염제를 먹고 있다. 혈압 128/80 mmHg, 맥박 112회/분, 체온 37.8°C이다. 복부 전체가 판자처럼 단단하고 반발 압통이 있다. 선 자세 흉부 X선 사진은 다음과 같다(그림 1). 수액과 항생제, PPI 정맥 투여를 시작했다. 가장 적절한 다음 단계는?",
    "options": [
     "응급 내시경으로 궤양 지혈술 시행",
     "비위관 흡인과 PPI 정맥 투여로 관찰",
@@ -251,13 +251,22 @@
      "④ 경피적 배액은 이미 생긴 국소 농양을 빼는 방법이다. 구멍을 막지는 못한다.",
      "⑤ 제균 치료는 수술 뒤 재발을 막기 위해 한다. 지금 응급 상황을 해결하지 못한다."
     ],
-    "case_application": "갑작스러운 상복부 통증, NSAID 복용, 판상 경직과 반발 압통(범발성 복막염), 횡격막 아래 유리 공기가 모였다. 궤양 천공이다. 빈맥과 미열은 복막염이 진행 중이라는 신호다. 소생 처치(수액, 항생제, PPI)를 시작했으니 다음은 응급 수술이다."
+    "case_application": "갑작스러운 상복부 통증, NSAID 복용, 판상 경직과 반발 압통(범발성 복막염)이 있다. 그림 1의 선 자세 흉부 X선에서 오른쪽 횡격막이 가는 흰 선으로만 보이고, 그 바로 아래와 간 윗면 사이에 초승달 모양의 검은 공기 띠가 있다. 횡격막 위아래가 모두 공기라 횡격막이 얇은 선으로 드러난 것이다. 복강 안 유리 공기(pneumoperitoneum)다. 궤양 천공이다. 빈맥과 미열은 복막염이 진행 중이라는 신호다. 소생 처치(수액, 항생제, PPI)를 시작했으니 다음은 응급 수술이다."
    },
    "source": "WSES Guidelines on Perforated and Bleeding Peptic Ulcer (Tarasconi, World J Emerg Surg 2020)",
    "confidence": "high",
    "tags": [
     "외과",
     "응급"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-18-06-1.jpg",
+     "finding": "선 자세 흉부 X선: 오른쪽 횡격막 아래 초승달 모양 유리 공기(pneumoperitoneum)",
+     "credit": "Bill Rhodes (Wikimedia Commons)",
+     "license": "CC BY 2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pneumoperitoneum_chest_X-ray.jpg"
+    }
    ]
   },
   {
@@ -655,7 +664,7 @@
    "type": "first_line_tx",
    "level": "intermediate",
    "format": "case",
-   "stem": "35세 여자가 3일 전부터 두통이 있고 말이 어눌해져 응급실에 왔다. 체온 37.9°C, 혈압 138/84 mmHg이다. 다리에 점상 출혈이 있다. 혈색소 7.8 g/dL, 혈소판 12,000/µL, 백혈구 8,200/µL이다. LDH 1,450 U/L, 간접 빌리루빈 2.8 mg/dL, haptoglobin은 측정 범위 미만이다. 말초혈액 도말에서 분열 적혈구(schistocyte)가 많다. PT, aPTT, fibrinogen은 정상이다. 직접 항글로불린 검사는 음성이다. 혈청 크레아티닌 1.3 mg/dL이다. 가장 적절한 치료는?",
+   "stem": "35세 여자가 3일 전부터 두통이 있고 말이 어눌해져 응급실에 왔다. 체온 37.9°C, 혈압 138/84 mmHg이다. 다리에 점상 출혈이 있다. 혈색소 7.8 g/dL, 혈소판 12,000/µL, 백혈구 8,200/µL이다. LDH 1,450 U/L, 간접 빌리루빈 2.8 mg/dL, haptoglobin은 측정 범위 미만이다. 말초혈액 도말은 다음과 같다(그림 1). PT, aPTT, fibrinogen은 정상이다. 직접 항글로불린 검사는 음성이다. 혈청 크레아티닌 1.3 mg/dL이다. 가장 적절한 치료는?",
    "options": [
     "치료적 혈장교환술 시행",
     "혈소판 농축액 수혈",
@@ -680,13 +689,22 @@
      "④ Eculizumab은 보체를 막는 약이다. 보체 조절 이상으로 생기는 비정형 용혈요독증후군(aHUS)에 쓴다. aHUS는 신부전이 두드러지고 ADAMTS13 활성이 보존된다.",
      "⑤ Argatroban은 HIT 치료제다. Heparin 투여 병력이 없다."
     ],
-    "case_application": "분열 적혈구를 동반한 미세혈관병성 용혈(LDH 상승, haptoglobin 감소, 간접 빌리루빈 상승, DAT 음성)과 심한 혈소판감소가 있다. 발열과 신경 증상(두통, 구음장애)도 있다. 응고 검사가 정상이라 DIC가 아니다. 크레아티닌은 약간만 올랐다. 신부전이 두드러지지 않아 aHUS보다 TTP다. PLASMIC score도 높다. 바로 혈장교환술을 시작한다."
+    "case_application": "그림 1의 도말에서 둥근 적혈구 사이에 모서리가 뾰족한 조각, 투구 모양(helmet cell), 한쪽이 잘려 나간 적혈구가 여럿 보인다. 작은 혈관 안 혈전에 부딪혀 찢긴 분열 적혈구(schistocyte)다. 분열 적혈구를 동반한 미세혈관병성 용혈(LDH 상승, haptoglobin 감소, 간접 빌리루빈 상승, DAT 음성)과 심한 혈소판감소가 있다. 발열과 신경 증상(두통, 구음장애)도 있다. 응고 검사가 정상이라 DIC가 아니다. 크레아티닌은 약간만 올랐다. 신부전이 두드러지지 않아 aHUS보다 TTP다. PLASMIC score도 높다. 바로 혈장교환술을 시작한다."
    },
    "source": "ISTH Guideline for Treatment of Thrombotic Thrombocytopenic Purpura (Zheng, J Thromb Haemost 2020)",
    "confidence": "high",
    "tags": [
     "혈액",
     "응급"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-18-16-1.jpg",
+     "finding": "말초혈액 도말: 분열 적혈구(schistocyte, 투구 모양·조각 적혈구) 다수",
+     "credit": "Paulo Henrique Orlandi Mourao (Wikimedia Commons)",
+     "license": "CC BY-SA 3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Schizocyte_smear_2009-12-22.JPG"
+    }
    ]
   },
   {
