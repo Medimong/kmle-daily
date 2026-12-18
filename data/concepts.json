@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -849,6 +849,156 @@
   "antiphospholipid_syndrome.prophylactic_heparin_aspirin": {
    "date": "2026-12-22",
    "id": "2026-12-22-30",
+   "subject": "산부인과"
+  },
+  "medical_certificate.direct_examination_required": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-01",
+   "subject": "보건의약관계법규"
+  },
+  "odds_ratio.case_control_calculation": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-02",
+   "subject": "예방의학"
+  },
+  "staphylococcal_food_poisoning.short_incubation": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-03",
+   "subject": "예방의학"
+  },
+  "febrile_neutropenia.empirical_antipseudomonal": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-04",
+   "subject": "내과"
+  },
+  "chronic_spontaneous_urticaria.second_gen_antihistamine": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-05",
+   "subject": "내과"
+  },
+  "atrial_fibrillation.cha2ds2_vasc_anticoagulation": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-06",
+   "subject": "내과"
+  },
+  "ruptured_aaa.unstable_direct_to_or": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-07",
+   "subject": "외과"
+  },
+  "foreign_body_aspiration.rigid_bronchoscopy": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-08",
+   "subject": "소아청소년과"
+  },
+  "preterm_labor.antenatal_corticosteroid": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-09",
+   "subject": "산부인과"
+  },
+  "acute_dystonia.anticholinergic": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-10",
+   "subject": "정신건강의학과"
+  },
+  "decision_making_capacity.assessment_before_refusal": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-11",
+   "subject": "의료윤리"
+  },
+  "type_ii_error.underpowered_study": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-12",
+   "subject": "예방의학"
+  },
+  "heparin_induced_thrombocytopenia.stop_heparin_argatroban": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-13",
+   "subject": "내과"
+  },
+  "aerd.nsaid_asthma_nasal_polyp": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-14",
+   "subject": "내과"
+  },
+  "hypertensive_emergency.map_reduction_25pct": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-15",
+   "subject": "내과"
+  },
+  "acute_limb_ischemia.heparin_emergency_embolectomy": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-16",
+   "subject": "외과"
+  },
+  "neuroblastoma.urine_vma_hva": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-17",
+   "subject": "소아청소년과"
+  },
+  "ascus.hpv_positive_colposcopy": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-18",
+   "subject": "산부인과"
+  },
+  "schizophreniform_disorder.duration_1_to_6_months": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-19",
+   "subject": "정신건강의학과"
+  },
+  "bppv.posterior_canal_epley": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-20",
+   "subject": "이비인후과"
+  },
+  "involuntary_admission.guardian_two_psychiatrists": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-21",
+   "subject": "보건의약관계법규"
+  },
+  "vinyl_chloride.hepatic_angiosarcoma": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-22",
+   "subject": "예방의학"
+  },
+  "health_insurance_fee_contract.failed_negotiation_hipc": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-23",
+   "subject": "의료관리"
+  },
+  "pnh.flow_cytometry_cd55_cd59": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-24",
+   "subject": "내과"
+  },
+  "tumor_lysis_syndrome.rasburicase_g6pd_contraindication": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-25",
+   "subject": "내과"
+  },
+  "hereditary_angioedema.c1_inhibitor_acute_attack": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-26",
+   "subject": "내과"
+  },
+  "constrictive_pericarditis.annulus_reversus_respiratory_variation": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-27",
+   "subject": "내과"
+  },
+  "acute_colonic_pseudo_obstruction.neostigmine": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-28",
+   "subject": "외과"
+  },
+  "vitamin_k_deficiency_bleeding.late_onset": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-29",
+   "subject": "소아청소년과"
+  },
+  "sheehan_syndrome.glucocorticoid_before_levothyroxine": {
+   "date": "2026-12-23",
+   "id": "2026-12-23-30",
    "subject": "산부인과"
   }
  }
