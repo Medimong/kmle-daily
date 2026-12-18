@@ -75,3 +75,6 @@ table.t td.num,table.t th.num{text-align:right;font-variant-numeric:tabular-nums
 select{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
 canvas{max-width:100%}
 @media (max-width:560px){.stem{font-size:16px}.stats b{font-size:20px}.pad button{font-size:12px}}
+.qimg{margin:12px 0;text-align:center}
+.qimg img{max-width:100%;max-height:70vh;border-radius:8px;border:1px solid var(--line);background:#fff}
+.qimg figcaption{font-size:13px;margin-top:4px;text-align:left}

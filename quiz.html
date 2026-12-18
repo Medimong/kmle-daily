@@ -134,6 +134,7 @@ function render() {
     <div class="${rv ? 'locked' : ''}">
       <div class="qhead"><b>${cur + 1}번</b><span class="lv ${q.level}">${LEVEL_LABEL[q.level]}</span><span class="mute">${esc(sub)}</span></div>
       <div class="stem">${esc(q.stem)}</div>
+      ${figs(q, rv)}
       <ol class="opts">${opts}</ol>
       ${ex}
     </div>
@@ -144,6 +145,15 @@ function render() {
     </div>
     <p class="small mute" style="text-align:center">키보드: 1–5 선택 · ←/→ 이동</p>`;
   startTimer();
+}
+
+// 그림: 정답 공개 전에는 출처 링크(원본 파일명에 진단명이 있을 수 있음)를 숨긴다
+function figs(q, rv) {
+  return (q.images || []).map((im, j) => `<figure class="qimg">
+    <a href="${esc(im.file)}" target="_blank" rel="noopener"><img src="${esc(im.file)}" alt="그림 ${j + 1}" loading="lazy"></a>
+    <figcaption>${rv ? `<b>그림 ${j + 1}</b> ${esc(im.finding)}<br><span class="mute">출처: ${esc(im.credit)} · ${esc(im.license)} · <a href="${esc(im.source_url)}" target="_blank" rel="noopener">원본</a></span>`
+      : `그림 ${j + 1} <span class="mute">(누르면 크게 · 출처는 해설에 표시)</span>`}</figcaption>
+  </figure>`).join('');
 }
 
 // ── 조작 ──

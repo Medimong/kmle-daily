@@ -45,6 +45,18 @@ qs.forEach((q, i) => {
     if (j + 1 === q.answer) { if (d !== null) err(q, `distractor_for[${j}]는 정답 칸이라 null`); }
     else if (!d || typeof d !== 'string' || d.length < 4) err(q, `distractor_for[${j}] 비어 있음`);
   });
+  // 그림: 파일이 있고, 이름이 중립적이고, 출처·라이선스·소견이 적혀 있어야 한다
+  if (q.images !== undefined) {
+    if (!Array.isArray(q.images) || !q.images.length) err(q, 'images는 비어 있지 않은 배열');
+    else q.images.forEach((im, j) => {
+      const want = `img/${q.id}-${j + 1}.jpg`;
+      if (im.file !== want) err(q, `images[${j}].file은 ${want}`);
+      else if (!fs.existsSync(path.join(root, im.file))) err(q, `${im.file} 파일 없음`);
+      for (const k of ['credit', 'source_url', 'finding']) if (!im[k] || typeof im[k] !== 'string') err(q, `images[${j}].${k} 없음`);
+      if (!/^(CC0|Public domain|CC BY(-SA|-NC|-NC-SA)? [1-4]\.\d)$/.test(im.license || '')) err(q, `images[${j}].license '${im.license}' (허용: CC0, Public domain, CC BY[-SA|-NC|-NC-SA] x.y)`);
+    });
+    if (!/그림/.test(q.stem)) err(q, "그림이 있으면 본문에서 '그림'을 가리켜야 함");
+  }
   const ex = q.explanation || {};
   if (!ex.background || ex.background.length < 80) err(q, 'explanation.background 너무 짧음');
   if (!Array.isArray(ex.options_analysis) || ex.options_analysis.length !== 5) err(q, 'options_analysis는 5개');
@@ -110,7 +122,7 @@ const ty = count('type');
 for (const [k, n] of Object.entries(ty)) if (n > 9) warns.push(`type ${k}가 ${n}개로 몰림`);
 
 const summary = `level ${JSON.stringify(lv)} · area ${JSON.stringify(ar)} · 정답위치 ${JSON.stringify(pos)} · 정답=최장선지 ${longest}`;
-console.log(summary);
+console.log(summary + ` · 그림 문항 ${qs.filter(q => q.images).length}`);
 warns.forEach(w => console.log('경고:', w));
 if (errors.length) { console.log(`\n실패 ${errors.length}건`); errors.forEach(e => console.log(' -', e)); process.exit(1); }
 console.log(`\n${date} 통과`);

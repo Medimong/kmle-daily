@@ -29,6 +29,13 @@ GitHub Pages로 배포한다(https://medimong.github.io/kmle-daily/). 문제는 
 - 모든 문제에 source(가이드라인·교과서 이름 + 연도/판)와 confidence. high가 아니면 버리고 새로 만든다.
 - 국내 지침과 해외 지침이 다르면 국내 지침을 따르고 해설에 차이를 쓴다.
 
+## 그림 (2026-12-19 추가)
+- 심전도·흉부 X선·CT·피부 사진·도말처럼 보고 판단하는 소견이 핵심 단서면, 말로 쓰지 말고 실제 그림을 넣는다(말로 쓰면 소견이 곧 정답 힌트가 된다).
+- 허용 라이선스: CC0, Public domain, CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA. Wikimedia Commons, Radiopaedia, LITFL ECG Library, PMC 오픈액세스 그림. 라이선스를 직접 확인하지 못하면 쓰지 않는다.
+- python3 -I scripts/fetch-image.py <URL> <문항 id> <번호> [--crop ...] → img/<id>-<n>.jpg. 그림을 직접 열어 소견이 보이는지, 진단명 글자·환자 정보가 없는지 확인한다.
+- 문항에 images: [{file, finding, credit, license, source_url}]를 넣고 본문에 '그림'을 쓴다. 출처 링크는 정답 공개 뒤에만 보인다.
+- 이미 올라간 문항은 options와 answer를 바꾸지 않는다(풀이 기록 보존). 본문과 해설만 고친다.
+
 ## 자주 하는 실수 (첫 세트 검토에서 나온 것)
 - distractor_for 칸 순서가 options 순서와 어긋남. 쓴 뒤 선지와 한 칸씩 맞춰 본다(null은 정답 칸에만).
 - 오답을 설명하면서 그 물질·질환의 다른 특징을 빠뜨려 학생이 "X는 Y와 무관하다"고 잘못 배우게 함. 감별 근거는 겹치지 않는 단서(노출 경로, 시간 순서 등)로 쓴다.

@@ -50,6 +50,7 @@ function draw() {
         ${w.st.g ? '<span class="tag">졸업</span>' : w.due ? '<span class="tag" style="color:var(--bad)">복습할 때</span>' : `<span class="tag">복습 ${w.st.s || 0}회</span>`}</div>
       <details><summary class="small">${A.esc(q.stem.slice(0, 90))}…</summary>
         <div class="stem" style="font-size:15px;margin-top:6px">${A.esc(q.stem)}</div>
+        ${(q.images || []).map((im, j) => `<figure class="qimg"><a href="${A.esc(im.file)}" target="_blank"><img src="${A.esc(im.file)}" alt="그림 ${j + 1}" loading="lazy"></a><figcaption><b>그림 ${j + 1}</b> ${A.esc(im.finding)}<br><span class="mute">출처: ${A.esc(im.credit)} · ${A.esc(im.license)} · <a href="${A.esc(im.source_url)}" target="_blank">원본</a></span></figcaption></figure>`).join('')}
         <ol class="opts">${q.options.map((o, j) => `<li class="${j + 1 === q.answer ? 'right' : j + 1 === w.picked ? 'wrong' : ''}"><span class="n">${A.CIRCLED[j]}</span><span>${A.esc(o)}</span></li>`).join('')}</ol>
         <p class="small">${A.esc(q.explanation.case_application)}</p>
       </details></li>`;
