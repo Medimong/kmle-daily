@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -550,6 +550,156 @@
    "date": "2026-12-20",
    "id": "2026-12-20-30",
    "subject": "정형외과"
+  },
+  "unlicensed_practice.medical_student_exception": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-01",
+   "subject": "보건의약관계법규"
+  },
+  "case_control_study.rare_disease_design": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-02",
+   "subject": "예방의학"
+  },
+  "silicosis.tuberculosis_risk": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-03",
+   "subject": "예방의학"
+  },
+  "psvt.vagal_maneuver_first": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-04",
+   "subject": "내과"
+  },
+  "copd_exacerbation.niv_hypercapnia": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-05",
+   "subject": "내과"
+  },
+  "primary_syphilis.benzathine_penicillin": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-06",
+   "subject": "내과"
+  },
+  "adhesive_sbo.conservative_ng_decompression": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-07",
+   "subject": "외과"
+  },
+  "acute_gastroenteritis.oral_rehydration_solution": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-08",
+   "subject": "소아청소년과"
+  },
+  "placental_abruption.diagnosis": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-09",
+   "subject": "산부인과"
+  },
+  "delirium.diagnosis_fluctuating_attention": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-10",
+   "subject": "정신건강의학과"
+  },
+  "medical_records_access.family_needs_patient_consent": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-11",
+   "subject": "보건의약관계법규"
+  },
+  "attributable_risk.exposed_fraction": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-12",
+   "subject": "예방의학"
+  },
+  "double_effect.palliative_opioid_dyspnea": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-13",
+   "subject": "의료윤리"
+  },
+  "acute_pericarditis.nsaid_colchicine": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-14",
+   "subject": "내과"
+  },
+  "right_ventricular_infarction.nitrate_avoid": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-15",
+   "subject": "내과"
+  },
+  "pulmonary_embolism.high_risk_thrombolysis": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-16",
+   "subject": "내과"
+  },
+  "tuberculosis_treatment.ethambutol_optic_neuropathy": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-17",
+   "subject": "내과"
+  },
+  "acute_cholangitis.ercp_biliary_drainage": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-18",
+   "subject": "외과"
+  },
+  "iga_vasculitis.nephritis_biopsy_indication": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-19",
+   "subject": "소아청소년과"
+  },
+  "rh_alloimmunization.anti_d_28wk": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-20",
+   "subject": "산부인과"
+  },
+  "secondary_attack_rate.coprimary_exclusion": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-21",
+   "subject": "예방의학"
+  },
+  "kappa.interrater_agreement_calculation": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-22",
+   "subject": "예방의학"
+  },
+  "attr_cardiac_amyloidosis.tc_pyp_scintigraphy": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-23",
+   "subject": "내과"
+  },
+  "pulmonary_alveolar_proteinosis.anti_gm_csf_mechanism": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-24",
+   "subject": "내과"
+  },
+  "vibrio_vulnificus.ceftriaxone_doxycycline": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-25",
+   "subject": "내과"
+  },
+  "hungry_bone_syndrome.post_parathyroidectomy": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-26",
+   "subject": "외과"
+  },
+  "stec_hus.avoid_antibiotics": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-27",
+   "subject": "소아청소년과"
+  },
+  "granulosa_cell_tumor.inhibin_marker": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-28",
+   "subject": "산부인과"
+  },
+  "clozapine.myocarditis_early": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-29",
+   "subject": "정신건강의학과"
+  },
+  "testicular_germ_cell_tumor.afp_excludes_pure_seminoma": {
+   "date": "2026-12-21",
+   "id": "2026-12-21-30",
+   "subject": "비뇨의학과"
   }
  }
 }
