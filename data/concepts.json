@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -250,6 +250,156 @@
    "date": "2026-12-18",
    "id": "2026-12-18-30",
    "subject": "신경과"
+  },
+  "suspicious_death.medical_act_police_report": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-01",
+   "subject": "보건의약관계법규"
+  },
+  "noise_induced_hearing_loss.4khz_dip": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-02",
+   "subject": "예방의학"
+  },
+  "prevalence.incidence_duration_relation": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-03",
+   "subject": "예방의학"
+  },
+  "cardiac_tamponade.pericardiocentesis": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-04",
+   "subject": "내과"
+  },
+  "acute_variceal_bleeding.vasoactive_terlipressin": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-05",
+   "subject": "내과"
+  },
+  "scrub_typhus.doxycycline": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-06",
+   "subject": "내과"
+  },
+  "blunt_abdominal_trauma.unstable_fast_positive_laparotomy": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-07",
+   "subject": "외과"
+  },
+  "croup.mild_oral_dexamethasone": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-08",
+   "subject": "소아청소년과"
+  },
+  "placenta_previa.ultrasound_no_digital_exam": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-09",
+   "subject": "산부인과"
+  },
+  "alcohol_withdrawal.benzodiazepine": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-10",
+   "subject": "정신건강의학과"
+  },
+  "death_certificate.medical_act_48h_rule": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-11",
+   "subject": "보건의약관계법규"
+  },
+  "hiv_confidentiality.partner_disclosure_persuasion": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-12",
+   "subject": "의료윤리"
+  },
+  "measles.postexposure_mmr_72h": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-13",
+   "subject": "예방의학"
+  },
+  "hypertrophic_cardiomyopathy.valsalva_murmur": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-14",
+   "subject": "내과"
+  },
+  "preexcited_atrial_fibrillation.procainamide": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-15",
+   "subject": "내과"
+  },
+  "primary_biliary_cholangitis.udca": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-16",
+   "subject": "내과"
+  },
+  "clostridioides_difficile_infection.severe_oral_vancomycin": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-17",
+   "subject": "내과"
+  },
+  "sigmoid_volvulus.endoscopic_detorsion": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-18",
+   "subject": "외과"
+  },
+  "intussusception.air_enema_reduction": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-19",
+   "subject": "소아청소년과"
+  },
+  "adnexal_torsion.laparoscopic_detorsion": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-20",
+   "subject": "산부인과"
+  },
+  "matched_case_control.discordant_pair_odds_ratio": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-21",
+   "subject": "예방의학"
+  },
+  "drg_payment.seven_disease_groups": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-22",
+   "subject": "의료관리"
+  },
+  "low_flow_low_gradient_aortic_stenosis.dobutamine_stress_echo": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-23",
+   "subject": "내과"
+  },
+  "secondary_bacterial_peritonitis.runyon_criteria_ct": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-24",
+   "subject": "내과"
+  },
+  "streptococcus_gallolyticus_endocarditis.colonoscopy": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-25",
+   "subject": "내과"
+  },
+  "infected_pancreatic_necrosis.antibiotics_delayed_intervention": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-26",
+   "subject": "외과"
+  },
+  "biliary_atresia.diagnosis_triangular_cord": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-27",
+   "subject": "소아청소년과"
+  },
+  "gestational_trophoblastic_neoplasia.low_risk_methotrexate": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-28",
+   "subject": "산부인과"
+  },
+  "lithium_toxicity.hemodialysis_extrip": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-29",
+   "subject": "정신건강의학과"
+  },
+  "dress_syndrome.diagnosis": {
+   "date": "2026-12-19",
+   "id": "2026-12-19-30",
+   "subject": "피부과"
   }
  }
 }
