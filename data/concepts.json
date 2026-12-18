@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -700,6 +700,156 @@
    "date": "2026-12-21",
    "id": "2026-12-21-30",
    "subject": "비뇨의학과"
+  },
+  "surgical_consent.surgeon_change_written_notice": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-01",
+   "subject": "보건의약관계법규"
+  },
+  "prevention_levels.screening_secondary": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-02",
+   "subject": "예방의학"
+  },
+  "benzene.aplastic_anemia_occupational": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-03",
+   "subject": "예방의학"
+  },
+  "acute_pancreatitis.lipase_diagnosis": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-04",
+   "subject": "내과"
+  },
+  "type2_diabetes.metformin_first_line": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-05",
+   "subject": "내과"
+  },
+  "adpkd.diagnosis_family_history": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-06",
+   "subject": "내과"
+  },
+  "perianal_abscess.incision_drainage": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-07",
+   "subject": "외과"
+  },
+  "acute_otitis_media.high_dose_amoxicillin": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-08",
+   "subject": "소아청소년과"
+  },
+  "bacterial_vaginosis.amsel_criteria": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-09",
+   "subject": "산부인과"
+  },
+  "adhd.methylphenidate_first_line": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-10",
+   "subject": "정신건강의학과"
+  },
+  "positive_predictive_value.prevalence_dependence": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-11",
+   "subject": "예방의학"
+  },
+  "parental_refusal.child_transfusion_best_interest": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-12",
+   "subject": "의료윤리"
+  },
+  "wilson_disease.ceruloplasmin_urine_copper": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-13",
+   "subject": "내과"
+  },
+  "prolactinoma.cabergoline_macroadenoma": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-14",
+   "subject": "내과"
+  },
+  "nephrogenic_diabetes_insipidus.lithium_desmopressin_test": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-15",
+   "subject": "내과"
+  },
+  "gallstone_ileus.rigler_triad": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-16",
+   "subject": "외과"
+  },
+  "minimal_change_disease.child_empirical_steroid": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-17",
+   "subject": "소아청소년과"
+  },
+  "postmenopausal_bleeding.endometrial_thickness_biopsy": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-18",
+   "subject": "산부인과"
+  },
+  "refeeding_syndrome.hypophosphatemia": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-19",
+   "subject": "정신건강의학과"
+  },
+  "acute_angle_closure.laser_peripheral_iridotomy": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-20",
+   "subject": "안과"
+  },
+  "life_sustaining_treatment.family_two_consistent_statements": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-21",
+   "subject": "보건의약관계법규"
+  },
+  "healthy_worker_effect.smr_underestimate": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-22",
+   "subject": "예방의학"
+  },
+  "relative_value_scale.three_components": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-23",
+   "subject": "의료관리"
+  },
+  "hepatorenal_syndrome.terlipressin_albumin": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-24",
+   "subject": "내과"
+  },
+  "zollinger_ellison_syndrome.secretin_stimulation": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-25",
+   "subject": "내과"
+  },
+  "men2a.metanephrine_before_thyroidectomy": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-26",
+   "subject": "내과"
+  },
+  "anti_gbm_disease.dialysis_dependent_full_crescents": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-27",
+   "subject": "내과"
+  },
+  "boerhaave_syndrome.water_soluble_esophagram": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-28",
+   "subject": "외과"
+  },
+  "congenital_hypothyroidism.high_dose_levothyroxine_immediate": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-29",
+   "subject": "소아청소년과"
+  },
+  "antiphospholipid_syndrome.prophylactic_heparin_aspirin": {
+   "date": "2026-12-22",
+   "id": "2026-12-22-30",
+   "subject": "산부인과"
   }
  }
 }
