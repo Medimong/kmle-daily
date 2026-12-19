@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -1600,6 +1600,156 @@
    "date": "2026-12-27",
    "id": "2026-12-27-30",
    "subject": "정형외과"
+  },
+  "emergency_medical_consent.incapacitated_companion_explanation": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-01",
+   "subject": "보건의약관계법규"
+  },
+  "recall_bias.case_control_maternal_exposure": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-02",
+   "subject": "예방의학"
+  },
+  "fee_for_service.supplier_induced_demand": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-03",
+   "subject": "예방의학"
+  },
+  "torsades_de_pointes.iv_magnesium": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-04",
+   "subject": "내과"
+  },
+  "pancoast_tumor.horner_brachial_plexus": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-05",
+   "subject": "내과"
+  },
+  "herpes_zoster.oral_antiviral_within_72h": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-06",
+   "subject": "내과"
+  },
+  "internal_hemorrhoids.grade_ii_rubber_band_ligation": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-07",
+   "subject": "외과"
+  },
+  "transposition_of_great_arteries.prostaglandin_e1": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-08",
+   "subject": "소아청소년과"
+  },
+  "trichomoniasis.metronidazole_7day_partner": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-09",
+   "subject": "산부인과"
+  },
+  "postpartum_blues.self_limited_within_2_weeks": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-10",
+   "subject": "정신건강의학과"
+  },
+  "unfair_economic_benefit.sample_exception": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-11",
+   "subject": "보건의약관계법규"
+  },
+  "live_vaccine_pregnancy.rubella_seronegative_postpartum_mmr": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-12",
+   "subject": "예방의학"
+  },
+  "impaired_physician.prevent_operating_report_supervisor": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-13",
+   "subject": "의료윤리"
+  },
+  "digoxin_toxicity.digoxin_specific_fab": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-14",
+   "subject": "내과"
+  },
+  "wellens_syndrome.invasive_angiography_avoid_stress_test": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-15",
+   "subject": "내과"
+  },
+  "alpha1_antitrypsin_deficiency.serum_level": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-16",
+   "subject": "내과"
+  },
+  "hfrs.hantaan_hypotensive_oliguric_phase": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-17",
+   "subject": "내과"
+  },
+  "massive_hemothorax.initial_1500ml_thoracotomy": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-18",
+   "subject": "외과"
+  },
+  "necrotizing_enterocolitis.pneumatosis_bowel_rest_antibiotics": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-19",
+   "subject": "소아청소년과"
+  },
+  "asherman_syndrome.outflow_tract_amenorrhea": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-20",
+   "subject": "산부인과"
+  },
+  "age_standardization.indirect_smr_calculation": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-21",
+   "subject": "예방의학"
+  },
+  "trichloroethylene.hypersensitivity_urinary_trichloroacetic_acid": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-22",
+   "subject": "예방의학"
+  },
+  "papillary_muscle_rupture.inferior_mi_acute_mr": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-23",
+   "subject": "내과"
+  },
+  "ards.prone_positioning_pf_below_150": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-24",
+   "subject": "내과"
+  },
+  "pneumocystis_pneumonia.adjunctive_steroid_pao2_below_70": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-25",
+   "subject": "내과"
+  },
+  "carotid_stenosis.symptomatic_cea_within_2_weeks": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-26",
+   "subject": "외과"
+  },
+  "septic_arthritis_hip.kocher_criteria_emergent_aspiration": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-27",
+   "subject": "소아청소년과"
+  },
+  "pprom.latency_antibiotics_avoid_amoxicillin_clavulanate": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-28",
+   "subject": "산부인과"
+  },
+  "acute_stress_disorder.duration_3_days_to_1_month": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-29",
+   "subject": "정신건강의학과"
+  },
+  "obstructive_pyelonephritis.urgent_decompression": {
+   "date": "2026-12-28",
+   "id": "2026-12-28-30",
+   "subject": "비뇨의학과"
   }
  }
 }
