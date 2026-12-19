@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -1750,6 +1750,156 @@
    "date": "2026-12-28",
    "id": "2026-12-28-30",
    "subject": "비뇨의학과"
+  },
+  "blood_management_act.blood_sale_prohibition": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-01",
+   "subject": "보건의약관계법규"
+  },
+  "transmission_based_precautions.airborne_tb_n95": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-02",
+   "subject": "예방의학"
+  },
+  "anova.three_group_mean_comparison": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-03",
+   "subject": "예방의학"
+  },
+  "hepatocellular_carcinoma.surveillance_ultrasound_afp_6months": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-04",
+   "subject": "내과"
+  },
+  "thyroid_nodule.k_tirads_high_suspicion_fna": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-05",
+   "subject": "내과"
+  },
+  "metabolic_alkalosis.vomiting_chloride_responsive_saline": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-06",
+   "subject": "내과"
+  },
+  "rectal_cancer.pelvic_mri_local_staging": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-07",
+   "subject": "외과"
+  },
+  "roseola_infantum.rash_after_defervescence": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-08",
+   "subject": "소아청소년과"
+  },
+  "primary_dysmenorrhea.nsaid_first_line": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-09",
+   "subject": "산부인과"
+  },
+  "generalized_anxiety_disorder.duration_6_months": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-10",
+   "subject": "정신건강의학과"
+  },
+  "aids_prevention_act.diagnosis_24h_report_health_center": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-11",
+   "subject": "보건의약관계법규"
+  },
+  "scarce_resource_allocation.short_term_survival_priority": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-12",
+   "subject": "의료윤리"
+  },
+  "hospital_indicators.bed_occupancy_rate_calculation": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-13",
+   "subject": "예방의학"
+  },
+  "masld.fib4_intermediate_transient_elastography": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-14",
+   "subject": "내과"
+  },
+  "insulinoma.endogenous_hyperinsulinism_lab_pattern": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-15",
+   "subject": "내과"
+  },
+  "distal_rta.sjogren_high_urine_ph_nephrocalcinosis": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-16",
+   "subject": "내과"
+  },
+  "breast_cancer.cn0_sentinel_lymph_node_biopsy": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-17",
+   "subject": "외과"
+  },
+  "duodenal_atresia.double_bubble_preop_echocardiography": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-18",
+   "subject": "소아청소년과"
+  },
+  "pelvic_inflammatory_disease.outpatient_ceftriaxone_doxycycline_metronidazole": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-19",
+   "subject": "산부인과"
+  },
+  "illness_anxiety_disorder.minimal_somatic_symptoms": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-20",
+   "subject": "정신건강의학과"
+  },
+  "parallel_testing.combined_sensitivity_specificity_calculation": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-21",
+   "subject": "예방의학"
+  },
+  "carbon_disulfide.viscose_rayon_vascular_neuropathy": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-22",
+   "subject": "예방의학"
+  },
+  "acute_severe_ulcerative_colitis.day3_steroid_failure_infliximab": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-23",
+   "subject": "내과"
+  },
+  "gastric_malt_lymphoma.h_pylori_eradication_first": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-24",
+   "subject": "내과"
+  },
+  "thyroid_storm.thionamide_before_iodine": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-25",
+   "subject": "내과"
+  },
+  "fabry_disease.female_gla_genetic_testing": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-26",
+   "subject": "내과"
+  },
+  "late_dumping_syndrome.reactive_hyperinsulinemic_hypoglycemia": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-27",
+   "subject": "외과"
+  },
+  "central_precocious_puberty.gnrh_stimulation_test": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-28",
+   "subject": "소아청소년과"
+  },
+  "uterine_inversion.immediate_manual_replacement_placenta_attached": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-29",
+   "subject": "산부인과"
+  },
+  "central_retinal_vein_occlusion.macular_edema_anti_vegf": {
+   "date": "2026-12-29",
+   "id": "2026-12-29-30",
+   "subject": "안과"
   }
  }
 }
