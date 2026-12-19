@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -1450,6 +1450,156 @@
    "date": "2026-12-26",
    "id": "2026-12-26-30",
    "subject": "정신건강의학과"
+  },
+  "infectious_disease_act.class4_sentinel_7day_report": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-01",
+   "subject": "보건의약관계법규"
+  },
+  "pertussis.tdap_every_pregnancy_27_36wk": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-02",
+   "subject": "예방의학"
+  },
+  "randomization.unknown_confounder_balance": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-03",
+   "subject": "예방의학"
+  },
+  "spontaneous_pneumothorax.chest_xray_diagnosis": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-04",
+   "subject": "내과"
+  },
+  "postmenopausal_osteoporosis.bisphosphonate_first_line": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-05",
+   "subject": "내과"
+  },
+  "hyperkalemia.iv_calcium_ecg_changes": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-06",
+   "subject": "내과"
+  },
+  "abdominal_aortic_aneurysm.elective_repair_5_5cm_men": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-07",
+   "subject": "외과"
+  },
+  "meckel_diverticulum.painless_massive_rectal_bleeding": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-08",
+   "subject": "소아청소년과"
+  },
+  "group_b_streptococcus.intrapartum_penicillin_g": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-09",
+   "subject": "산부인과"
+  },
+  "chronic_insomnia.cbti_first_line": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-10",
+   "subject": "정신건강의학과"
+  },
+  "emergency_admission.police_doctor_consent_3days": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-11",
+   "subject": "보건의약관계법규"
+  },
+  "chi_square_test.two_independent_proportions": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-12",
+   "subject": "예방의학"
+  },
+  "primary_care.continuity_attribute": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-13",
+   "subject": "의료관리"
+  },
+  "copd.postbronchodilator_ratio_diagnosis": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-14",
+   "subject": "내과"
+  },
+  "obstructive_sleep_apnea.cpap_first_line": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-15",
+   "subject": "내과"
+  },
+  "diabetic_ketoacidosis.hold_insulin_until_potassium_3_5": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-16",
+   "subject": "내과"
+  },
+  "iga_nephropathy.synpharyngitic_gross_hematuria": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-17",
+   "subject": "내과"
+  },
+  "splenic_injury.stable_contrast_blush_angioembolization": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-18",
+   "subject": "외과"
+  },
+  "neonatal_respiratory_distress_syndrome.surfactant": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-19",
+   "subject": "소아청소년과"
+  },
+  "breech_presentation.external_cephalic_version_37wk": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-20",
+   "subject": "산부인과"
+  },
+  "hexavalent_chromium.lung_cancer_nasal_septal_perforation": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-21",
+   "subject": "예방의학"
+  },
+  "pediatric_research.child_dissent_nontherapeutic": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-22",
+   "subject": "의료윤리"
+  },
+  "nontuberculous_mycobacteria.mac_12_months_after_culture_conversion": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-23",
+   "subject": "내과"
+  },
+  "primary_hyperparathyroidism.distal_radius_osteoporosis_surgery": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-24",
+   "subject": "내과"
+  },
+  "hyponatremia.overcorrection_relowering_desmopressin": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-25",
+   "subject": "내과"
+  },
+  "early_gastric_cancer.noncurative_esd_lvi_gastrectomy": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-26",
+   "subject": "외과"
+  },
+  "congenital_cmv.symptomatic_valganciclovir_6_months": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-27",
+   "subject": "소아청소년과"
+  },
+  "ectopic_pregnancy.mtx_day4_7_less_than_15pct_repeat": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-28",
+   "subject": "산부인과"
+  },
+  "alcohol_use_disorder.acamprosate_in_cirrhosis": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-29",
+   "subject": "정신건강의학과"
+  },
+  "intertrochanteric_fracture.unstable_cephalomedullary_nail": {
+   "date": "2026-12-27",
+   "id": "2026-12-27-30",
+   "subject": "정형외과"
   }
  }
 }
