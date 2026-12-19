@@ -44,6 +44,7 @@ qs.forEach((q, i) => {
   else df.forEach((d, j) => {
     if (j + 1 === q.answer) { if (d !== null) err(q, `distractor_for[${j}]는 정답 칸이라 null`); }
     else if (!d || typeof d !== 'string' || d.length < 4) err(q, `distractor_for[${j}] 비어 있음`);
+    else if (/(정답이 되는 (상황|경우)(는|이)? 없|해당 없음|없다\)?$)/.test(d)) err(q, `distractor_for[${j}]는 이 선지가 정답이 되는 실제 상황이어야 함: '${d}'`);
   });
   // 그림: 파일이 있고, 이름이 중립적이고, 출처·라이선스·소견이 적혀 있어야 한다
   if (q.images !== undefined) {
