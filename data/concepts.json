@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -2350,6 +2350,156 @@
    "date": "2027-01-01",
    "id": "2027-01-01-30",
    "subject": "신경과"
+  },
+  "medical_record_correction.preserve_original_and_amended": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-01",
+   "subject": "보건의약관계법규"
+  },
+  "norovirus_outbreak.chlorine_environmental_disinfection": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-02",
+   "subject": "예방의학"
+  },
+  "nonbeneficial_treatment_request.explain_and_decline_antibiotics": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-03",
+   "subject": "의료윤리"
+  },
+  "ventricular_tachycardia.unstable_synchronized_cardioversion": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-04",
+   "subject": "내과"
+  },
+  "gilbert_syndrome.fasting_unconjugated_hyperbilirubinemia": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-05",
+   "subject": "내과"
+  },
+  "infectious_mononucleosis.heterophile_antibody_test": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-06",
+   "subject": "내과"
+  },
+  "thromboangiitis_obliterans.complete_tobacco_cessation": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-07",
+   "subject": "외과"
+  },
+  "wilms_tumor.diagnosis_renal_mass_not_crossing_midline": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-08",
+   "subject": "소아청소년과"
+  },
+  "mature_cystic_teratoma.laparoscopic_ovarian_cystectomy": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-09",
+   "subject": "산부인과"
+  },
+  "specific_phobia.exposure_based_cbt": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-10",
+   "subject": "정신건강의학과"
+  },
+  "mann_whitney_u_test.skewed_two_independent_groups": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-11",
+   "subject": "예방의학"
+  },
+  "asbestos.malignant_pleural_mesothelioma": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-12",
+   "subject": "예방의학"
+  },
+  "atrial_flutter.cavotricuspid_isthmus_ablation": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-13",
+   "subject": "내과"
+  },
+  "takotsubo_syndrome.apical_ballooning_normal_coronaries": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-14",
+   "subject": "내과"
+  },
+  "primary_sclerosing_cholangitis.mrcp_in_ulcerative_colitis": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-15",
+   "subject": "내과"
+  },
+  "acute_hiv_infection.hiv_rna_when_antigen_antibody_negative": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-16",
+   "subject": "내과"
+  },
+  "mammary_paget_disease.nipple_skin_biopsy": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-17",
+   "subject": "외과"
+  },
+  "coarctation_of_aorta.rib_notching_chest_xray": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-18",
+   "subject": "소아청소년과"
+  },
+  "kallmann_syndrome.anosmia_hypogonadotropic_amenorrhea": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-19",
+   "subject": "산부인과"
+  },
+  "bullous_pemphigoid.linear_igg_c3_basement_membrane": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-20",
+   "subject": "피부과"
+  },
+  "electronic_medical_record.access_log_on_viewing": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-21",
+   "subject": "보건의약관계법규"
+  },
+  "berkson_bias.hospital_based_case_control": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-22",
+   "subject": "예방의학"
+  },
+  "roemer_law.bed_supply_induced_utilization": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-23",
+   "subject": "의료관리"
+  },
+  "congenital_long_qt_syndrome.lqt1_nonselective_beta_blocker": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-24",
+   "subject": "내과"
+  },
+  "microscopic_colitis.budesonide_induction": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-25",
+   "subject": "내과"
+  },
+  "candidemia.two_weeks_after_blood_culture_clearance": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-26",
+   "subject": "내과"
+  },
+  "hepatocellular_adenoma.male_resection_regardless_of_size": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-27",
+   "subject": "외과"
+  },
+  "ornithine_transcarbamylase_deficiency.high_orotic_acid_low_citrulline": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-28",
+   "subject": "소아청소년과"
+  },
+  "twin_pregnancy.monochorionic_diamniotic_delivery_timing": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-29",
+   "subject": "산부인과"
+  },
+  "factitious_disorder.exogenous_insulin_low_c_peptide": {
+   "date": "2027-01-02",
+   "id": "2027-01-02-30",
+   "subject": "정신건강의학과"
   }
  }
 }
