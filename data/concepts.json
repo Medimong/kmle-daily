@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -2200,6 +2200,156 @@
    "date": "2026-12-31",
    "id": "2026-12-31-30",
    "subject": "정신건강의학과"
+  },
+  "patient_inducement.copayment_waiver_prior_approval": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-01",
+   "subject": "보건의약관계법규"
+  },
+  "carbapenem_resistant_enterobacterales.contact_precautions": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-02",
+   "subject": "예방의학"
+  },
+  "mcnemar_test.paired_binary_before_after": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-03",
+   "subject": "예방의학"
+  },
+  "graves_disease.tsh_receptor_antibody_mechanism": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-04",
+   "subject": "내과"
+  },
+  "hypokalemia.ecg_u_wave_st_depression": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-05",
+   "subject": "내과"
+  },
+  "chronic_myeloid_leukemia.tki_first_line": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-06",
+   "subject": "내과"
+  },
+  "thyroglossal_duct_cyst.sistrunk_procedure": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-07",
+   "subject": "외과"
+  },
+  "hand_foot_mouth_disease.enterovirus_diagnosis": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-08",
+   "subject": "소아청소년과"
+  },
+  "intraamniotic_infection.ampicillin_gentamicin": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-09",
+   "subject": "산부인과"
+  },
+  "borderline_personality_disorder.dialectical_behavior_therapy": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-10",
+   "subject": "정신건강의학과"
+  },
+  "operating_room_cctv.footage_access_all_consent": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-11",
+   "subject": "보건의약관계법규"
+  },
+  "mercury_vapor.erethism_urine_mercury": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-12",
+   "subject": "예방의학"
+  },
+  "authorship.icmje_criteria_acknowledgment": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-13",
+   "subject": "의료윤리"
+  },
+  "acromegaly.igf1_screening": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-14",
+   "subject": "내과"
+  },
+  "pituitary_apoplexy.hydrocortisone_first": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-15",
+   "subject": "내과"
+  },
+  "contrast_associated_aki.isotonic_saline_prophylaxis": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-16",
+   "subject": "내과"
+  },
+  "hereditary_spherocytosis.dat_negative_spherocytes": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-17",
+   "subject": "내과"
+  },
+  "gallbladder_polyp.cholecystectomy_10mm": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-18",
+   "subject": "외과"
+  },
+  "rotavirus_vaccine.intussusception_history_contraindication": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-19",
+   "subject": "소아청소년과"
+  },
+  "mullerian_agenesis.normal_breast_absent_uterus": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-20",
+   "subject": "산부인과"
+  },
+  "immortal_time_bias.ever_user_cohort_misclassification": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-21",
+   "subject": "예방의학"
+  },
+  "andersen_behavioral_model.enabling_factor_inequity": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-22",
+   "subject": "의료관리"
+  },
+  "pseudohypoparathyroidism.type1a_pth_resistance": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-23",
+   "subject": "내과"
+  },
+  "fanconi_syndrome.tenofovir_disoproxil_switch": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-24",
+   "subject": "내과"
+  },
+  "waldenstrom_macroglobulinemia.hyperviscosity_plasmapheresis": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-25",
+   "subject": "내과"
+  },
+  "pancreatic_cancer.borderline_resectable_neoadjuvant": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-26",
+   "subject": "외과"
+  },
+  "congenital_diaphragmatic_hernia.delayed_repair_after_stabilization": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-27",
+   "subject": "소아청소년과"
+  },
+  "fetal_heart_rate.category_iii_expedited_delivery": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-28",
+   "subject": "산부인과"
+  },
+  "functional_neurological_symptom_disorder.hoover_sign_positive": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-29",
+   "subject": "정신건강의학과"
+  },
+  "cerebral_venous_thrombosis.anticoagulation_despite_hemorrhage": {
+   "date": "2027-01-01",
+   "id": "2027-01-01-30",
+   "subject": "신경과"
   }
  }
 }
