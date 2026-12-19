@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -1149,6 +1149,156 @@
   "catatonia.lorazepam_first_line": {
    "date": "2026-12-24",
    "id": "2026-12-24-30",
+   "subject": "정신건강의학과"
+  },
+  "medical_license.three_year_report": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-01",
+   "subject": "보건의약관계법규"
+  },
+  "capitation.undertreatment_incentive": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-02",
+   "subject": "의료관리"
+  },
+  "rabies.category3_rig_vaccine": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-03",
+   "subject": "예방의학"
+  },
+  "hhs.isotonic_saline_first": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-04",
+   "subject": "내과"
+  },
+  "ckd_anemia.iron_before_esa": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-05",
+   "subject": "내과"
+  },
+  "vitamin_b12_deficiency.hypersegmented_neutrophil": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-06",
+   "subject": "내과"
+  },
+  "anal_fissure.conservative_first": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-07",
+   "subject": "외과"
+  },
+  "scarlet_fever.amoxicillin_10days": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-08",
+   "subject": "소아청소년과"
+  },
+  "shoulder_dystocia.mcroberts_suprapubic": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-09",
+   "subject": "산부인과"
+  },
+  "ocd.ssri_erp_first_line": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-10",
+   "subject": "정신건강의학과"
+  },
+  "prescription.proxy_receipt_conditions": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-11",
+   "subject": "보건의약관계법규"
+  },
+  "retrospective_cohort.historical_records_design": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-12",
+   "subject": "예방의학"
+  },
+  "intention_to_treat.analysis_preserves_randomization": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-13",
+   "subject": "예방의학"
+  },
+  "subacute_thyroiditis.no_antithyroid_drug": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-14",
+   "subject": "내과"
+  },
+  "adrenal_incidentaloma.1mg_dst_all": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-15",
+   "subject": "내과"
+  },
+  "ethylene_glycol.fomepizole_oxalate_crystals": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-16",
+   "subject": "내과"
+  },
+  "multiple_myeloma.spep_ife_flc_workup": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-17",
+   "subject": "내과"
+  },
+  "diverticulitis.abscess_percutaneous_drainage": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-18",
+   "subject": "외과"
+  },
+  "febrile_uti_infant.renal_bladder_ultrasound": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-19",
+   "subject": "소아청소년과"
+  },
+  "idiopathic_intracranial_hypertension.acetazolamide_weight_loss": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-20",
+   "subject": "신경과"
+  },
+  "placebo_controlled_trial.proven_intervention_exists": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-21",
+   "subject": "의료윤리"
+  },
+  "manganese.welder_parkinsonism_pallidal_t1": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-22",
+   "subject": "예방의학"
+  },
+  "cushing_disease.bipss_mri_negative": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-23",
+   "subject": "내과"
+  },
+  "scleroderma_renal_crisis.ace_inhibitor": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-24",
+   "subject": "내과"
+  },
+  "polycythemia_vera.hydroxyurea_high_risk": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-25",
+   "subject": "내과"
+  },
+  "phyllodes_tumor.wide_excision_no_axillary": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-26",
+   "subject": "외과"
+  },
+  "x_linked_hypophosphatemia.high_fgf23_lab_pattern": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-27",
+   "subject": "소아청소년과"
+  },
+  "cervical_insufficiency.history_indicated_cerclage": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-28",
+   "subject": "산부인과"
+  },
+  "placenta_accreta_spectrum.planned_delivery_34_35wk": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-29",
+   "subject": "산부인과"
+  },
+  "tardive_dyskinesia.vmat2_inhibitor_mechanism": {
+   "date": "2026-12-25",
+   "id": "2026-12-25-30",
    "subject": "정신건강의학과"
   }
  }
