@@ -1,0 +1,1378 @@
+{
+ "date": "2026-12-30",
+ "version": 1,
+ "questions": [
+  {
+   "id": "2026-12-30-01",
+   "area": "의료법규",
+   "subject": "보건의약관계법규",
+   "subsubject": "의료법",
+   "concept_key": "emergency_transfer.medical_record_copy_without_delay",
+   "type": "prevention_law",
+   "level": "basic",
+   "format": "case",
+   "stem": "의원에서 일하는 의사가 교통사고로 의식이 없는 응급환자를 응급처치한 뒤 종합병원 응급실로 이송하기로 했다. 보호자와는 아직 연락이 닿지 않는다. 의료법상 이 환자의 진료기록 처리로 옳은 것은?",
+   "options": [
+    "보호자의 동의를 받은 뒤 진료기록 사본을 보낸다",
+    "내원 당시 작성된 진료기록 사본을 지체 없이 함께 보낸다",
+    "받는 병원이 송부를 요청할 때까지 사본을 보관한다",
+    "환자가 의식을 되찾아 전송을 요청하면 그때 보낸다",
+    "진료기록 원본을 관할 보건소장에게 넘긴다"
+   ],
+   "answer": 2,
+   "distractor_for": [
+    "의식이 있는 비응급 환자의 진료기록을 다른 의료기관이 요청해 올 때(제21조의2 제1항 본문)",
+    null,
+    "이송하지 않은 환자의 진료기록에 대해 다른 의료기관이 확인·송부를 요청해 와서 응하는 경우(제21조의2 제1항)",
+    "환자가 다른 의료기관으로 전원하면서 본인 기록의 전송을 직접 요청한 경우(제21조의3)",
+    "의료기관을 폐업하거나 휴업 신고할 때(제40조의2)"
+   ],
+   "explanation": {
+    "background": "진료기록은 환자의 비밀이다. 그래서 의료법은 원칙적으로 환자나 보호자의 동의가 있을 때만 다른 의료기관에 기록을 보내게 한다(제21조의2 제1항 본문). 하지만 응급 상황에서는 동의를 기다리다 치료가 늦어진다. 그래서 두 가지 예외가 있다. 첫째, 다른 의료기관이 요청했는데 환자가 의식이 없거나 응급환자이거나 보호자가 없으면 동의 없이 보낼 수 있다(제1항 단서). 둘째, 의료인이 응급환자를 다른 의료기관으로 이송할 때는 요청이 없어도 내원 당시 작성된 진료기록 사본 등을 지체 없이 함께 보내야 한다(제2항). 두 번째는 \"할 수 있다\"가 아니라 \"해야 한다\"는 의무다. 받는 병원이 처음 상태와 이미 한 처치를 알아야 같은 검사를 반복하지 않고 바로 치료를 이어 갈 수 있기 때문이다.",
+    "options_analysis": [
+     "① 동의가 필요한 것은 의식이 있는 비응급 환자의 기록을 다른 병원이 요청할 때다. 의식 없는 응급환자를 이송할 때는 동의를 기다리지 않는다.",
+     "② 정답. 제21조의2 제2항은 응급환자를 이송할 때 내원 당시 작성된 진료기록 사본 등을 지체 없이 이송하도록 정한다. 요청이나 동의를 조건으로 하지 않는다.",
+     "③ 요청을 받고 응하는 것은 제1항의 구조다. 응급 이송에서는 요청이 오기 전에 먼저 보내야 한다.",
+     "④ 제21조의3은 환자가 전원할 때 본인이 기록 전송을 요청할 권리를 정한다. 의식 없는 응급환자에게 이 요청을 기다리면 이송 병원이 정보 없이 치료하게 된다.",
+     "⑤ 원본을 보건소장에게 넘기는 것은 의료기관이 폐업·휴업할 때의 규정(제40조의2)이다. 이송할 때는 원본은 남기고 사본을 보낸다."
+    ],
+    "case_application": "환자는 의식이 없는 응급환자이고, 의사가 직접 다른 의료기관으로 이송하는 상황이다. 이때는 제21조의2 제2항이 적용된다. 보호자 연락 여부와 상관없이 내원 당시 기록의 사본을 지체 없이 함께 보내야 한다."
+   },
+   "source": "의료법 제21조의2, 제21조의3, 제40조의2 (국가법령정보센터 현행, 2026-12 확인)",
+   "confidence": "high",
+   "tags": [
+    "의료법",
+    "진료기록",
+    "응급이송"
+   ]
+  },
+  {
+   "id": "2026-12-30-02",
+   "area": "의학총론",
+   "subject": "예방의학",
+   "subsubject": "보건통계",
+   "concept_key": "logistic_regression.binary_outcome_adjusted_odds_ratio",
+   "type": "lab_interpretation",
+   "level": "basic",
+   "format": "knowledge",
+   "stem": "연구자가 성인 2,000명의 단면조사 자료로 흡연 여부가 고혈압 유무(있음/없음)와 관련되는지 보려 한다. 나이, 성별, 체질량지수의 영향을 함께 보정한 교차비(odds ratio)를 구하려 한다. 가장 적절한 분석 방법은?",
+   "options": [
+    "다중 선형 회귀분석",
+    "피어슨 상관분석",
+    "카이제곱 검정",
+    "다중 로지스틱 회귀분석",
+    "Cox 비례위험 회귀분석"
+   ],
+   "answer": 4,
+   "distractor_for": [
+    "결과 변수가 수축기혈압 수치처럼 연속형이고 여러 변수를 함께 보정할 때",
+    "두 연속 변수(예: 체질량지수와 수축기혈압)의 직선 관계 강도를 볼 때",
+    "보정 없이 흡연 여부와 고혈압 여부라는 두 범주형 변수의 연관만 볼 때",
+    null,
+    "추적 기간이 서로 다른 코호트에서 사건이 생길 때까지의 시간을 고려해 위험비를 구할 때"
+   ],
+   "explanation": {
+    "background": "분석 방법은 결과 변수의 모양으로 먼저 고른다. 결과가 혈압 수치처럼 연속형이면 선형 회귀, 있다/없다 두 가지 중 하나면 로지스틱 회귀, \"언제 생겼는가\"까지 따지면 생존분석(Cox 회귀)이다. 로지스틱 회귀는 결과가 생길 오즈(odds)의 로그값을 여러 설명 변수의 합으로 나타낸다. 그래서 각 변수의 계수를 지수로 바꾸면 그 변수의 교차비가 된다. 여러 변수를 한 모형에 넣으면 다른 변수의 영향을 고정한 상태의 교차비, 즉 보정 교차비(adjusted OR)를 얻는다. 카이제곱 검정도 두 범주형 변수의 연관을 보지만 나이·성별 같은 교란변수를 동시에 보정하지 못한다.",
+    "options_analysis": [
+     "① 결과가 연속형일 때 쓴다. 고혈압 유무처럼 두 값만 갖는 결과에 쓰면 예측값이 0–1 범위를 벗어난다.",
+     "② 두 연속 변수가 얼마나 직선으로 함께 움직이는지 본다. 범주형 결과의 교차비를 주지 않고 보정도 하지 못한다.",
+     "③ 흡연과 고혈압의 연관을 볼 수는 있다. 하지만 나이·성별·체질량지수를 동시에 보정하지 못한다.",
+     "④ 정답. 결과가 이분형이고 여러 교란변수를 함께 넣어 보정 교차비를 구한다.",
+     "⑤ 추적 코호트에서 사건 발생까지의 시간을 분석해 위험비(hazard ratio)를 준다. 시간 정보가 없는 단면조사에는 맞지 않는다."
+    ],
+    "case_application": "결과 변수는 고혈압 있음/없음의 이분형이다. 구하려는 값은 교차비이고 나이·성별·체질량지수를 함께 보정해야 한다. 단면조사라 시간 정보가 없다. 이 세 조건을 모두 만족하는 방법은 다중 로지스틱 회귀분석이다."
+   },
+   "source": "대한예방의학회. 예방의학과 공중보건학 제4판 (2021), 보건통계; Gordis Epidemiology 6th ed (2019)",
+   "confidence": "high",
+   "tags": [
+    "통계",
+    "회귀분석",
+    "교차비"
+   ]
+  },
+  {
+   "id": "2026-12-30-03",
+   "area": "의학총론",
+   "subject": "예방의학",
+   "subsubject": "감염병관리",
+   "concept_key": "perinatal_hepatitis_b.hbig_vaccine_within_12h",
+   "type": "prevention_law",
+   "level": "basic",
+   "format": "case",
+   "stem": "임신 중 검사에서 HBsAg 양성, HBeAg 양성인 산모가 만삭에 3.2 kg의 건강한 남아를 질식분만했다. 신생아에게 할 조치로 가장 적절한 것은?",
+   "options": [
+    "출생 후 12시간 이내 HBIG와 B형간염 백신 1차 접종",
+    "출생 후 12시간 이내 B형간염 백신 1차 접종만 시행",
+    "출생 후 12시간 이내 백신, 산모 검사 양성이면 7일 이내 HBIG",
+    "생후 9~15개월에 HBsAg과 anti-HBs 검사",
+    "생후 1개월과 6개월에 B형간염 백신 2·3차 접종"
+   ],
+   "answer": 1,
+   "distractor_for": [
+    null,
+    "HBsAg 음성 산모에게서 태어난 신생아의 출생 시 1차 접종",
+    "분만 때 산모의 HBsAg 결과를 모르는 경우(출생 직후 백신, 산모 재검이 양성이면 늦어도 7일 이내 HBIG)",
+    "HBsAg 양성 산모의 아기가 HBIG와 기초접종 3회를 모두 마친 뒤 면역 획득과 감염 여부를 확인할 때",
+    "출생 시 HBIG와 1차 접종을 마친 아기의 이어지는 기초접종 일정"
+   ],
+   "explanation": {
+    "background": "B형간염 바이러스는 분만 과정에서 엄마의 혈액·체액을 통해 아기에게 옮는다. 아기가 감염되면 면역이 덜 자라 90% 가까이 만성 보유자가 된다. 산모가 HBeAg 양성이면 바이러스가 많아 위험이 더 크다. 예방은 두 가지를 동시에 쓴다. HBIG(B형간염 면역글로불린)는 이미 만들어진 항체를 넣어 들어온 바이러스를 바로 묶는다(수동면역). 백신은 아기 몸이 스스로 항체를 만들게 한다(능동면역). 항체가 생기기까지 시간이 걸리므로 HBIG가 그 사이를 메운다. 국내 B형간염 주산기감염 예방사업은 HBsAg 양성 산모의 신생아에게 출생 후 12시간 이내 HBIG와 백신 1차 접종을 서로 다른 부위에 하도록 한다. 이후 1개월, 6개월에 2·3차 접종을 하고, 접종을 마친 뒤 생후 9~15개월에 HBsAg과 anti-HBs를 검사한다.",
+    "options_analysis": [
+     "① 정답. 산모가 HBsAg 양성이므로 출생 후 12시간 이내 HBIG와 백신을 서로 다른 부위에 함께 준다.",
+     "② 산모가 HBsAg 음성이면 HBIG 없이 백신만 맞힌다. 양성 산모의 아기에게 백신만 주면 항체가 생기기 전 감염을 막지 못한다.",
+     "③ 산모 상태를 모를 때 쓰는 방식이다. 이 산모는 이미 양성임을 알고 있으므로 HBIG를 미루지 않는다.",
+     "④ 3회 접종을 마친 뒤 하는 접종 후 검사다. 출생 직후 할 조치가 아니다.",
+     "⑤ 출생 시 처치 다음에 이어지는 기초접종 일정이다. 출생 직후의 HBIG와 1차 접종을 건너뛰면 안 된다."
+    ],
+    "case_application": "산모는 HBsAg과 HBeAg이 모두 양성이다. 주산기감염 위험이 가장 큰 경우다. 아기는 만삭 정상 체중이라 기본 일정을 따른다. 출생 후 12시간 이내 HBIG와 백신 1차 접종을 서로 다른 부위에 시행한다."
+   },
+   "source": "질병관리청 B형간염 주산기감염 예방사업 안내 (현행, 2026-12 확인); Schillie S et al. Prevention of Hepatitis B Virus Infection in the United States: ACIP Recommendations (MMWR 2018)",
+   "confidence": "high",
+   "tags": [
+    "감염병관리",
+    "B형간염",
+    "수직감염"
+   ]
+  },
+  {
+   "id": "2026-12-30-04",
+   "area": "의학각론",
+   "subject": "내과",
+   "subsubject": "혈액종양",
+   "concept_key": "immune_thrombocytopenia.adult_corticosteroid_first_line",
+   "type": "first_line_tx",
+   "level": "basic",
+   "format": "case",
+   "stem": "32세 여자가 3일 전부터 양쪽 다리에 작은 붉은 점이 생기고 잇몸에서 피가 나서 왔다. 2주 전 감기를 앓았다. 혈압 118/72 mmHg, 맥박 80회/분. 신경학적 이상은 없고 비장은 만져지지 않는다. 혈색소 13.2 g/dL, 백혈구 6,800/µL(백분율 정상), 혈소판 8,000/µL. 말초혈액 도말에서 혈소판 수만 적고 분열적혈구는 없다. PT·aPTT 정상, HIV·HCV 항체 음성, 임신반응 음성이다. 가장 적절한 1차 치료는?",
+   "options": [
+    "혈소판 수혈",
+    "Eltrombopag",
+    "Prednisone",
+    "비장절제술",
+    "혈장교환술"
+   ],
+   "answer": 3,
+   "distractor_for": [
+    "두개내출혈처럼 생명을 위협하는 출혈이 있는 ITP(IVIG·스테로이드와 함께)",
+    "스테로이드에 반응하지 않거나 의존적인 지속성·만성 ITP의 2차 치료",
+    null,
+    "여러 2차 약제에 실패한 12개월 이상 지속 ITP",
+    "분열적혈구·용혈·신경 증상이 함께 있는 혈전성 혈소판감소성 자반증(TTP)"
+   ],
+   "explanation": {
+    "background": "면역혈소판감소증(immune thrombocytopenia, ITP)은 몸이 자기 혈소판에 항체를 만들어 비장에서 혈소판을 부수는 병이다. 골수에서 혈소판 생산도 함께 억제된다. 혈소판 수만 줄고 적혈구·백혈구는 정상이며, 다른 원인(약물, HIV·HCV, 임신, TTP, 백혈병)을 배제해서 진단한다. 성인 ITP는 혈소판이 30,000/µL 미만이거나 출혈이 있으면 치료한다. 1차 치료는 corticosteroid다. 스테로이드는 대식세포가 항체 붙은 혈소판을 잡아먹는 것을 줄이고 항체 생성을 억제한다. 빨리 올려야 하면 IVIG를 더한다. 수혈한 혈소판도 같은 항체에 금방 부서지므로 혈소판 수혈은 생명을 위협하는 출혈일 때만 쓴다.",
+    "options_analysis": [
+     "① 수혈한 혈소판도 자가항체에 곧 파괴된다. 두개내출혈 같은 생명을 위협하는 출혈에서만 IVIG·스테로이드와 함께 쓴다.",
+     "② 혈소판 생성을 늘리는 TPO 수용체 작용제다. 스테로이드에 반응하지 않거나 끊으면 재발하는 경우의 2차 치료다.",
+     "③ 정답. 혈소판 30,000/µL 미만이고 점막 출혈이 있는 성인 ITP의 1차 치료는 corticosteroid다.",
+     "④ 항체 붙은 혈소판을 부수는 비장을 없애는 치료다. 진단 뒤 12개월 넘게 지속되고 약물 치료에 실패했을 때 고려한다.",
+     "⑤ TTP의 치료다. TTP는 분열적혈구와 용혈, 신경 증상이 함께 있다. 이 환자는 도말에서 분열적혈구가 없고 혈색소가 정상이다."
+    ],
+    "case_application": "감기 뒤 생긴 점상출혈과 잇몸 출혈, 혈소판 8,000/µL, 다른 혈구는 정상이다. 도말에서 분열적혈구가 없고 응고검사, HIV·HCV, 임신반응이 정상이라 이차 원인이 배제된다. 새로 진단된 성인 ITP이고 혈소판이 30,000/µL 미만에 출혈이 있으므로 corticosteroid로 치료를 시작한다. 생명을 위협하는 출혈이 없어 혈소판 수혈은 하지 않는다."
+   },
+   "source": "Neunert C et al. American Society of Hematology 2019 guidelines for immune thrombocytopenia (Blood Adv 2019); Provan D et al. Updated international consensus report on the investigation and management of primary immune thrombocytopenia (Blood Adv 2019)",
+   "confidence": "high",
+   "tags": [
+    "혈액",
+    "혈소판감소",
+    "ITP"
+   ]
+  },
+  {
+   "id": "2026-12-30-05",
+   "area": "의학각론",
+   "subject": "내과",
+   "subsubject": "알레르기",
+   "concept_key": "allergic_rhinitis.intranasal_corticosteroid_first_line",
+   "type": "first_line_tx",
+   "level": "basic",
+   "format": "case",
+   "stem": "26세 남자가 2년 전부터 1년 내내 코막힘, 맑은 콧물, 재채기가 있어 왔다. 증상은 일주일에 5일 넘게 있고 코가 막혀 잠을 자주 깬다. 집먼지진드기 피부단자시험이 양성이다. 천식 증상은 없다. 비내시경에서 하비갑개가 창백하게 부어 있고 비용종은 없다. 1차 치료로 가장 적절한 것은?",
+   "options": [
+    "경구 2세대 항히스타민제",
+    "경구 prednisolone 단기 투여",
+    "비강 분무 oxymetazoline",
+    "피하 알레르겐 면역요법",
+    "비강 분무 corticosteroid"
+   ],
+   "answer": 5,
+   "distractor_for": [
+    "증상이 가볍고 간헐적이며 재채기·콧물이 주된 알레르기비염",
+    "국소 치료로도 조절되지 않는 매우 심한 증상을 며칠간 눌러야 할 때",
+    "비내시경 전 점막 수축이나 3일 이내의 짧은 코막힘 완화",
+    "약물치료를 충분히 해도 조절되지 않거나 약을 줄이고 싶은 IgE 매개 알레르기비염",
+    null
+   ],
+   "explanation": {
+    "background": "알레르기비염(allergic rhinitis)은 집먼지진드기 같은 항원에 IgE가 반응해 코점막에서 비만세포가 히스타민과 류코트리엔을 내보내는 병이다. 히스타민은 재채기·가려움·콧물을 만들고, 이어지는 후기 염증은 점막을 붓게 해 코막힘을 만든다. 증상이 오래가고 잠·일상에 지장이 있으면 중등도–중증 지속성으로 본다. 이때 1차 약은 비강 분무 corticosteroid다. 점막의 염증세포와 사이토카인을 줄여 재채기·콧물뿐 아니라 코막힘까지 가장 잘 줄인다. 효과는 며칠에 걸쳐 나타나므로 매일 꾸준히 뿌린다. 경구 항히스타민제는 코막힘에는 약하다. 비강 충혈제거제는 오래 쓰면 반동성 비염을 만든다.",
+    "options_analysis": [
+     "① 재채기·콧물·가려움에 빠르게 듣지만 코막힘에는 약하다. 가볍고 간헐적인 비염에 적당하다.",
+     "② 전신 부작용이 커서 매일 쓰는 약이 아니다. 국소 치료로 안 되는 매우 심한 증상에만 며칠 짧게 쓴다.",
+     "③ 혈관을 수축시켜 코막힘을 바로 줄인다. 3–5일 넘게 쓰면 반동성 코막힘(약물성 비염)이 생긴다.",
+     "④ 원인 항원을 조금씩 늘려 주사해 면역관용을 만든다. 약물로 조절되지 않거나 약을 줄이고 싶을 때 시작하고, 첫 치료로 고르지 않는다.",
+     "⑤ 정답. 코막힘이 두드러진 중등도–중증 지속성 알레르기비염의 1차 치료다. 재채기·콧물·코막힘을 모두 줄인다."
+    ],
+    "case_application": "증상이 1년 내내 주 5일 넘게 있고 코막힘으로 잠을 깬다. 중등도–중증 지속성 알레르기비염이다. 진드기 피부시험 양성과 창백한 하비갑개가 알레르기성임을 뒷받침한다. 코막힘이 주된 불편이므로 경구 항히스타민제보다 비강 분무 corticosteroid가 1차 치료다."
+   },
+   "source": "Bousquet J et al. Next-generation ARIA care pathways for rhinitis and asthma (J Allergy Clin Immunol 2020); Dykewicz MS et al. Rhinitis 2020: A practice parameter update (J Allergy Clin Immunol 2020)",
+   "confidence": "high",
+   "tags": [
+    "알레르기",
+    "비염",
+    "비강스테로이드"
+   ]
+  },
+  {
+   "id": "2026-12-30-06",
+   "area": "의학각론",
+   "subject": "내과",
+   "subsubject": "순환기",
+   "concept_key": "ventricular_fibrillation.immediate_defibrillation",
+   "type": "next_step",
+   "level": "basic",
+   "format": "case",
+   "stem": "58세 남자가 응급실 대기 중 갑자기 쓰러졌다. 반응이 없고 정상 호흡이 없으며 경동맥 맥박이 만져지지 않는다. 즉시 가슴압박을 시작하고 제세동기 패드를 붙였다. 모니터 리듬은 다음과 같다(그림 1). 가장 먼저 할 처치는?",
+   "options": [
+    "비동기 제세동",
+    "동기화 심율동전환",
+    "Epinephrine 1 mg 정맥주사",
+    "Amiodarone 300 mg 정맥주사",
+    "Atropine 1 mg 정맥주사"
+   ],
+   "answer": 1,
+   "distractor_for": [
+    null,
+    "맥박은 있으나 저혈압·의식저하가 있는 불안정 단형 심실빈맥이나 빈맥성 심방세동",
+    "무수축이나 무맥성 전기활동(PEA)처럼 제세동이 필요 없는 심정지 리듬",
+    "제세동을 3번 해도 지속되는 심실세동·무맥성 심실빈맥",
+    "맥박이 있는 증상성 서맥"
+   ],
+   "explanation": {
+    "background": "심실세동(ventricular fibrillation)은 심실 근육이 제각각 떨기만 해서 피를 전혀 짜내지 못하는 상태다. 심전도에서는 QRS파를 알아볼 수 없는 불규칙한 파형이 이어진다. 치료는 큰 전류를 한꺼번에 흘려 모든 심근을 동시에 탈분극시키는 제세동이다. 그러면 동결절이 다시 리듬을 잡을 기회가 생긴다. 1분이 늦을 때마다 생존율이 떨어지므로 가슴압박을 하다가 제세동기가 준비되면 바로 전기충격을 준다. 심실세동에는 맞출 QRS가 없어서 비동기로 쏜다. 약물(epinephrine, amiodarone)은 제세동을 반복해도 리듬이 돌아오지 않을 때 더한다.",
+    "options_analysis": [
+     "① 정답. 무맥성 심정지에서 리듬이 심실세동이면 바로 비동기 제세동을 하고 곧바로 가슴압박을 2분 이어 간다.",
+     "② QRS에 맞춰 쏘는 방식이다. 맥박이 있는 불안정 빈맥에 쓴다. 심실세동에는 맞출 QRS가 없어 충격이 늦어진다.",
+     "③ 무수축·PEA에서는 가능한 한 빨리 준다. 심실세동에서는 첫 제세동이 먼저이고, 대개 두 번째 충격 뒤에 준다.",
+     "④ 제세동을 반복해도 지속되는 심실세동에 쓰는 항부정맥제다. 첫 처치가 아니다.",
+     "⑤ 맥박이 있는 증상성 서맥의 1차 약이다. 심정지 리듬에는 쓰지 않는다."
+    ],
+    "case_application": "갑자기 쓰러졌고 반응·정상 호흡·맥박이 없다. 심정지다. 그림에서 QRS·T파를 구별할 수 없는 빠르고 불규칙한 파형이 진폭을 바꿔 가며 이어진다. 심실세동이다. 제세동이 필요한 리듬이므로 약보다 먼저 비동기 제세동을 한다."
+   },
+   "source": "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult Advanced Life Support (Circulation 2025)",
+   "confidence": "high",
+   "tags": [
+    "순환기",
+    "심정지",
+    "심전도"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-30-06-1.jpg",
+     "finding": "QRS·T파를 구별할 수 없는 빠르고 불규칙한 파형이 진폭을 바꿔 가며 이어진다(굵은 심실세동).",
+     "credit": "Antoine Ayer, ECG Quiz (Wikimedia Commons)",
+     "license": "CC BY-SA 4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ventricular_fibrillation_(from_ecg-quiz.com).jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-07",
+   "area": "의학각론",
+   "subject": "외과",
+   "subsubject": "외상",
+   "concept_key": "pelvic_fracture.unstable_pelvic_binder",
+   "type": "next_step",
+   "level": "basic",
+   "format": "case",
+   "stem": "42세 남자가 오토바이 사고로 실려 왔다. 기도는 열려 있고 양쪽 호흡음은 정상이다. 혈압 78/50 mmHg, 맥박 132회/분이고 피부가 차고 축축하다. 결정질 용액 1 L를 주었으나 혈압이 오르지 않았다. FAST에서 복강과 심낭에 액체가 없다. 흉부 X선은 정상이다. 골반 X선에서 치골결합이 넓게 벌어지고 오른쪽 천장관절이 벌어져 있다. 수혈을 시작하면서 가장 먼저 할 처치는?",
+   "options": [
+    "응급 개복술",
+    "복부 조영증강 CT",
+    "흉관 삽입",
+    "골반 결찰대 적용",
+    "골반 내고정술"
+   ],
+   "answer": 4,
+   "distractor_for": [
+    "FAST에서 복강 내 액체가 보이고 혈역학적으로 불안정한 복부 둔상",
+    "혈역학적으로 안정된 둔상 환자의 복부·골반 손상 평가",
+    "한쪽 호흡음이 줄고 흉부 X선에서 혈흉·기흉이 보이는 외상 환자",
+    null,
+    "혈역학적으로 안정된 뒤 불안정 골반환 골절의 확정 치료"
+   ],
+   "explanation": {
+    "background": "골반은 고리 모양의 뼈다. 앞쪽 치골결합과 뒤쪽 천장관절이 함께 벌어지면 책이 펼쳐지듯 골반이 열린다(open-book 손상). 골반 안 공간이 커지면 뒤쪽 정맥총과 골절면에서 나는 피가 고일 자리가 늘어나 대량 출혈이 생긴다. 외상 초기 평가(ATLS)에서 순환을 볼 때 출혈 부위는 흉강, 복강, 골반·후복막, 긴 뼈, 외부 다섯 곳이다. 흉부 X선과 FAST가 음성인데 쇼크가 지속되면 골반을 의심한다. 첫 처치는 대퇴골 대전자 높이에 골반 결찰대(pelvic binder)를 둘러 골반 부피를 줄이고 골절면을 맞대는 것이다. 그래도 불안정하면 혈관색전술이나 복막전 거즈 충전술로 넘어간다.",
+    "options_analysis": [
+     "① FAST에서 복강 내 출혈이 보이는 불안정 환자에게 한다. 이 환자는 FAST가 음성이다. 골반 출혈에 개복하면 후복막 혈종의 압박이 풀려 출혈이 늘 수 있다.",
+     "② 혈역학적으로 불안정한 환자를 CT실로 보내면 안 된다. 안정된 환자의 손상 평가에 쓴다.",
+     "③ 혈흉·기흉의 처치다. 이 환자는 호흡음과 흉부 X선이 정상이다.",
+     "④ 정답. 불안정 골반환 골절로 쇼크가 있으면 즉시 골반 결찰대로 골반 부피를 줄인다. 수혈과 함께 하고, 그다음 색전술이나 충전술을 결정한다.",
+     "⑤ 확정 치료다. 쇼크 상태에서 시간이 걸리는 내고정술을 먼저 하지 않는다."
+    ],
+    "case_application": "쇼크가 결정질 용액에 반응하지 않는다. 흉부 X선과 FAST가 음성이라 흉강·복강 출혈은 가능성이 낮다. 골반 X선에서 치골결합과 천장관절이 함께 벌어진 불안정 골반환 골절이 있다. 출혈 원인은 골반이다. 수혈과 함께 골반 결찰대를 먼저 적용한다."
+   },
+   "source": "American College of Surgeons. ATLS Advanced Trauma Life Support Student Course Manual 11th ed (2025); Coccolini F et al. Pelvic trauma: WSES classification and guidelines (World J Emerg Surg 2017)",
+   "confidence": "high",
+   "tags": [
+    "외상",
+    "골반골절",
+    "쇼크"
+   ]
+  },
+  {
+   "id": "2026-12-30-08",
+   "area": "의학각론",
+   "subject": "소아청소년과",
+   "subsubject": "호흡기",
+   "concept_key": "mycoplasma_pneumonia.child_macrolide_first_line",
+   "type": "first_line_tx",
+   "level": "basic",
+   "format": "case",
+   "stem": "7세 남아가 6일째 열과 심한 마른기침이 있어 왔다. 같은 반에 비슷한 증상의 친구가 여럿 있다. 체온 38.6°C, 호흡 26회/분, 산소포화도 96%(실내 공기). 오른쪽 아래 폐에서 수포음이 들린다. 흉부 X선에서 오른쪽 하엽에 침윤이 있고 흉수는 없다. 백혈구 8,900/µL, CRP 2.1 mg/dL. Mycoplasma pneumoniae PCR이 양성이다. 아직 항생제를 쓰지 않았다. 가장 적절한 치료는?",
+   "options": [
+    "Amoxicillin",
+    "Azithromycin",
+    "Doxycycline",
+    "Levofloxacin",
+    "Ceftriaxone"
+   ],
+   "answer": 2,
+   "distractor_for": [
+    "폐렴구균이 흔한 전형적 세균성 폐렴의 외래 치료",
+    null,
+    "macrolide를 48–72시간 써도 열이 지속되는 macrolide 불응 마이코플라스마 폐렴",
+    "macrolide 불응 마이코플라스마 폐렴에서 doxycycline을 먹을 수 없거나 이상반응이 있거나 전신 상태가 나쁠 때",
+    "입원이 필요한 중증 세균성 폐렴"
+   ],
+   "explanation": {
+    "background": "Mycoplasma pneumoniae는 세포벽이 없는 작은 세균이다. 학령기 소아 폐렴의 흔한 원인이고 학교·가족 안에서 퍼진다. 마른기침이 오래가고 청진·X선 소견에 비해 아이가 덜 아파 보이며 백혈구는 대개 정상이다. 세포벽이 없으므로 세포벽을 공격하는 β-lactam(amoxicillin, ceftriaxone)은 듣지 않는다. 리보솜에 붙어 단백질 합성을 막는 macrolide가 1차 약이다. 국내는 macrolide 내성균이 많다. 그래서 국내 지침은 macrolide를 먼저 쓰고, 48–72시간 뒤에도 열이 지속되면 macrolide 불응으로 보고 doxycycline 같은 tetracycline계나 levofloxacin 같은 quinolone계로 바꾸도록 한다. 두 약은 소아에서 부작용 우려가 있어 이득과 위해를 따져 쓴다.",
+    "options_analysis": [
+     "① 폐렴구균 폐렴의 1차 약이다. 세포벽이 없는 마이코플라스마에는 듣지 않는다.",
+     "② 정답. 항생제를 쓰지 않은 마이코플라스마 폐렴의 1차 치료는 macrolide다.",
+     "③ macrolide를 써도 열이 지속되는 불응 폐렴의 2차 약이다. 처음부터 쓰지 않는다.",
+     "④ macrolide 불응 폐렴에서 doxycycline을 쓸 수 없을 때 고르는 2차 약이다. 소아에서는 관절·힘줄 부작용 우려가 있어 처음부터 쓰지 않는다.",
+     "⑤ β-lactam이라 마이코플라스마에 듣지 않는다. 입원이 필요한 중증 세균성 폐렴에 쓴다."
+    ],
+    "case_application": "학령기 아이의 오래가는 마른기침, 집단 발생, 정상 백혈구와 낮은 CRP, PCR 양성이 마이코플라스마 폐렴을 가리킨다. 산소포화도가 유지되어 중증이 아니고 아직 항생제를 쓰지 않았다. 1차 치료는 macrolide인 azithromycin이다. 48–72시간 뒤 열이 지속되면 2차 약을 고려한다."
+   },
+   "source": "질병관리청·대한소아알레르기호흡기학회·대한소아감염학회·한국병원약사회. 소아 마크로라이드 불응성 마이코플라스마 폐렴 치료지침 (2024. 1.); Bradley JS et al. IDSA/PIDS Clinical Practice Guideline for Community-Acquired Pneumonia in Infants and Children (Clin Infect Dis 2011)",
+   "confidence": "high",
+   "tags": [
+    "소아",
+    "폐렴",
+    "마이코플라스마"
+   ]
+  },
+  {
+   "id": "2026-12-30-09",
+   "area": "의학각론",
+   "subject": "산부인과",
+   "subsubject": "부인종양",
+   "concept_key": "complete_hydatidiform_mole.diagnosis_ultrasound",
+   "type": "diagnosis",
+   "level": "basic",
+   "format": "case",
+   "stem": "29세 여자가 무월경 11주에 질출혈로 왔다. 입덧이 심해 자주 토한다. 자궁은 16주 크기로 커져 있다. 혈압 148/94 mmHg, 소변 단백 1+. 혈청 β-hCG 280,000 mIU/mL. 질식 초음파 사진은 다음과 같다(그림 1). 태아나 태아 심박은 보이지 않는다. 가장 가능성이 높은 진단은?",
+   "options": [
+    "불완전유산",
+    "계류유산",
+    "자궁근종 동반 임신",
+    "부분포상기태",
+    "완전포상기태"
+   ],
+   "answer": 5,
+   "distractor_for": [
+    "출혈과 함께 조직 일부가 배출되고 자궁경부가 열려 있는 유산",
+    "심박이 없는 태낭·태아가 자궁 안에 남아 있고 hCG가 기대보다 낮은 경우",
+    "자궁이 임신 주수보다 크지만 초음파에서 정상 태아와 별도의 근종 덩어리가 보이는 경우",
+    "태아 조직이나 기형 태아가 함께 보이고 태반 일부에만 낭성 변화가 있으며 hCG 상승이 덜한 경우",
+    null
+   ],
+   "explanation": {
+    "background": "포상기태(hydatidiform mole)는 수정이 잘못되어 태반의 영양막세포가 지나치게 자라는 임신이다. 완전포상기태는 핵이 없는 난자에 정자가 들어가 부계 염색체만 가진 46,XX(드물게 46,XY) 배아가 된다. 태아는 생기지 않고 융모 전체가 물집처럼 붓는다. 영양막이 hCG를 많이 만들어 hCG가 매우 높다. 높은 hCG는 심한 입덧, 갑상선 자극, 20주 이전의 임신중독증을 일으킨다. 자궁은 주수보다 크다. 초음파에서는 자궁 안이 크고 작은 낭포로 가득 찬 벌집·포도송이 모양을 보인다. 부분포상기태는 정자 두 개가 정상 난자에 들어간 삼배체(69,XXY 등)로 태아 조직이 함께 있다. 치료는 흡입 소파술이고, 뒤이어 hCG가 정상이 될 때까지 추적해 임신성 영양막 종양을 감시한다.",
+    "options_analysis": [
+     "① 조직 일부가 나오고 자궁경부가 열린다. hCG가 이렇게 높지 않고 낭포성 덩어리가 자궁을 채우지 않는다.",
+     "② 죽은 태아나 빈 태낭이 남아 있다. hCG는 오히려 기대보다 낮다.",
+     "③ 근종이 있으면 자궁이 클 수 있다. 하지만 정상 태아가 보이고 hCG가 정상 범위다.",
+     "④ 태아 조직이나 기형 태아가 함께 보이고 낭성 변화가 태반 일부에만 있다. hCG 상승과 임상 증상이 완전포상기태보다 덜하다.",
+     "⑤ 정답. 태아 없이 자궁 안을 낭포가 가득 채우고, hCG가 매우 높으며, 자궁이 주수보다 크고, 20주 전에 고혈압·단백뇨가 생겼다."
+    ],
+    "case_application": "그림에서 자궁 안을 크고 작은 무에코 낭포가 벌집·포도송이 모양으로 채우고 태아 구조물이 없다. 11주에 hCG 280,000 mIU/mL, 주수보다 큰 자궁, 심한 입덧, 20주 이전에 생긴 고혈압·단백뇨가 모두 높은 hCG와 과도한 영양막 증식을 가리킨다. 태아 조직이 없으므로 완전포상기태다."
+   },
+   "source": "Williams Obstetrics 26th ed (2022), Gestational Trophoblastic Disease; Ngan HYS et al. FIGO Cancer Report 2021: Gestational trophoblastic disease (Int J Gynaecol Obstet 2021)",
+   "confidence": "high",
+   "tags": [
+    "부인과",
+    "영양막질환",
+    "초음파"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-30-09-1.jpg",
+     "finding": "자궁 안을 크고 작은 무에코 낭포가 벌집·포도송이 모양으로 가득 채우고 있고 태아 구조물은 보이지 않는다.",
+     "credit": "Mikael Häggström (Wikimedia Commons)",
+     "license": "CC0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Molar_pregnancy.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-10",
+   "area": "의학각론",
+   "subject": "정신건강의학과",
+   "subsubject": "주산기 정신의학",
+   "concept_key": "postpartum_psychosis.emergency_hospitalization",
+   "type": "red_flag",
+   "level": "basic",
+   "format": "case",
+   "stem": "31세 여자가 첫 아이를 낳고 6일째 남편과 함께 왔다. 사흘 전부터 거의 잠을 자지 않고 말이 빨라졌다. \"아기가 악마로 바뀌었다\"고 말하며 자신이 아기를 해칠까 두렵다고 한다. 어머니가 양극성장애로 치료받았다. 체온 36.8°C, 혈압 118/76 mmHg. 의식은 명료하다. 혈액검사와 갑상선 기능은 정상이다. 가장 적절한 조치는?",
+   "options": [
+    "안심시키고 2주 뒤 외래에서 재평가한다",
+    "즉시 sertraline을 시작하고 4주 뒤 외래에서 본다",
+    "즉시 입원시켜 아기의 안전을 확보하고 치료한다",
+    "외래 인지행동치료에 의뢰하고 경과를 본다",
+    "산후우울증 선별검사(EPDS) 점수로 결정한다"
+   ],
+   "answer": 3,
+   "distractor_for": [
+    "출산 후 2주 안에 눈물·기분 변화만 있고 기능이 유지되는 산후우울감",
+    "자살·영아 위해 생각과 정신병 증상이 없는 중등도 산후우울증",
+    null,
+    "정신병 증상이 없는 경도 산후우울증",
+    "증상이 없는 산모의 산후 정기 우울증 선별"
+   ],
+   "explanation": {
+    "background": "산후정신병(postpartum psychosis)은 출산 1,000명 중 1–2명에게 생긴다. 대개 출산 뒤 2주 안에 갑자기 시작한다. 잠을 못 자고 들뜨거나 혼란스러워하며 망상·환각이 빠르게 나타난다. 아기에 대한 망상(\"아기가 바뀌었다\", \"악마다\")이 있으면 영아살해와 자살 위험이 크다. 많은 경우 양극성장애의 첫 발현이라 양극성장애 가족력이나 과거력이 가장 큰 위험인자다. 그래서 산후정신병은 정신과 응급이다. 즉시 입원해 산모와 아기를 안전하게 하고, 기질적 원인(감염, 갑상선, 전해질, 약물)을 배제하며, 항정신병약·기분안정제로 치료한다. 대부분 산후 1–2주에 생기는 산후우울감과는 정도가 완전히 다르다.",
+    "options_analysis": [
+     "① 산후우울감은 출산 뒤 며칠 안에 생겨 2주 안에 저절로 좋아진다. 망상과 영아 위해 위험이 있는 환자를 집에 보내면 안 된다.",
+     "② 정신병 증상이 없는 중등도 산후우울증의 치료다. 효과가 나기까지 수 주가 걸려 지금의 위험을 막지 못한다.",
+     "③ 정답. 망상, 수면 소실, 영아 위해 두려움, 양극성장애 가족력은 산후정신병의 위험 신호다. 즉시 입원한다.",
+     "④ 경도 산후우울증의 1차 비약물 치료다. 정신병 증상이 있는 응급 상황에는 맞지 않는다.",
+     "⑤ 선별 도구는 증상이 드러나지 않은 산모를 찾을 때 쓴다. 이미 정신병 증상이 뚜렷한 환자의 결정을 미루면 안 된다."
+    ],
+    "case_application": "출산 6일째 갑자기 잠을 못 자고 말이 빨라졌다. 아기에 대한 망상이 있고 아기를 해칠까 두려워한다. 의식이 명료하고 활력징후와 혈액검사가 정상이라 섬망·갑상선 질환 같은 기질적 원인은 가능성이 낮다. 어머니의 양극성장애 가족력이 있다. 산후정신병이다. 영아살해·자살 위험 때문에 즉시 입원시킨다."
+   },
+   "source": "Bergink V et al. Postpartum Psychosis: Madness, Mania, and Melancholia in Motherhood (Am J Psychiatry 2016); ACOG Clinical Practice Guideline No. 5: Treatment and Management of Mental Health Conditions During Pregnancy and Postpartum (2023)",
+   "confidence": "high",
+   "tags": [
+    "정신과",
+    "산후",
+    "정신병"
+   ]
+  },
+  {
+   "id": "2026-12-30-11",
+   "area": "의학총론",
+   "subject": "의료윤리",
+   "subsubject": "비밀유지",
+   "concept_key": "duty_to_warn.specific_threat_third_party",
+   "type": "next_step",
+   "level": "intermediate",
+   "format": "case",
+   "stem": "정신건강의학과 외래에서 치료 중인 35세 남자가 진료 중 \"나를 해고한 팀장을 이번 주말에 찾아가 죽이겠다. 칼도 사 두었다\"고 말한다. 팀장의 이름과 사는 곳을 구체적으로 말한다. 입원을 권했으나 거부하고 진료실을 나갔다. 의사가 할 조치로 가장 적절한 것은?",
+   "options": [
+    "위협받는 사람과 경찰에 위험을 알린다",
+    "비밀유지 의무에 따라 다음 진료 때 다시 상담한다",
+    "환자 가족에게만 알리고 집에서 지켜보게 한다",
+    "환자의 동의를 받은 뒤에 팀장에게 알린다",
+    "법원 명령이 있을 때까지 정보를 공개하지 않는다"
+   ],
+   "answer": 1,
+   "distractor_for": [
+    null,
+    "특정 대상이나 계획 없이 막연한 분노만 표현하는 환자",
+    "즉각적 위험은 낮은 자살 사고 환자에서 가족과 안전계획을 세울 때",
+    "급박한 위험이 없는 상황에서 제3자에게 진료 정보를 알려야 할 때",
+    "급박한 위험이 없는데 수사기관이 진료기록 제출을 요구할 때"
+   ],
+   "explanation": {
+    "background": "의사는 진료 중 알게 된 환자의 비밀을 지켜야 한다. 비밀유지는 환자가 솔직하게 말하게 만드는 신뢰의 바탕이다. 그러나 비밀유지는 절대 원칙이 아니다. 환자가 특정한 사람에게 심각하고 임박한 위해를 가하겠다고 구체적으로 말하면, 그 사람의 생명을 지키는 것이 비밀유지보다 앞선다. 이를 경고 의무(duty to warn)라고 한다. 미국 Tarasoff 판결(1976)에서 시작된 원칙으로, 보호할 의무(duty to protect)로 넓게 이해된다. 판단 기준은 대상이 특정되는가, 계획과 수단이 구체적인가, 시간이 임박했는가다. 이때 의사는 위협받는 사람에게 알리고 경찰에 신고하며, 가능하면 입원 같은 보호 조치를 함께 한다. 국내에서도 다른 사람의 생명을 지키기 위한 공개는 정당행위·긴급피난으로 위법성이 조각될 수 있다.",
+    "options_analysis": [
+     "① 정답. 대상(팀장), 수단(칼), 시점(이번 주말)이 구체적이고 환자는 입원을 거부했다. 위협받는 사람과 경찰에 알려 생명을 보호한다.",
+     "② 막연한 분노 표현이라면 비밀을 지키며 치료를 이어 간다. 이 환자처럼 구체적이고 임박한 위협이면 다음 진료까지 기다릴 수 없다.",
+     "③ 가족은 위협받는 사람을 보호하지 못한다. 자살 위험이 낮은 환자의 안전계획에는 가족 참여가 도움이 된다.",
+     "④ 급박하지 않은 정보 공개는 동의가 원칙이다. 이 환자는 동의할 가능성이 낮고, 동의를 기다리는 동안 피해가 생길 수 있다.",
+     "⑤ 급박하지 않은 상황에서 수사기관에 기록을 낼 때는 영장 같은 법적 근거가 필요하다. 생명이 걸린 임박한 위험에는 명령을 기다리지 않는다."
+    ],
+    "case_application": "환자는 이름과 사는 곳으로 대상을 특정했고, 칼을 사 두었으며, 이번 주말이라는 시점을 말했다. 입원 권유도 거부했다. 구체적이고 임박한 제3자 위해다. 비밀유지의 예외에 해당하므로 위협받는 사람과 경찰에 위험을 알린다."
+   },
+   "source": "Tarasoff v. Regents of the University of California (Cal. Supreme Court 1976); Beauchamp TL, Childress JF. Principles of Biomedical Ethics 8th ed (2019); 대한의사협회 한국의사윤리지침 및 강령 (2017)",
+   "confidence": "high",
+   "tags": [
+    "의료윤리",
+    "비밀유지",
+    "경고의무"
+   ]
+  },
+  {
+   "id": "2026-12-30-12",
+   "area": "의학총론",
+   "subject": "예방의학",
+   "subsubject": "의료관리",
+   "concept_key": "cost_effectiveness_analysis.icer_calculation",
+   "type": "lab_interpretation",
+   "level": "intermediate",
+   "format": "knowledge",
+   "stem": "신약 B와 기존 치료 A를 비교한 경제성 평가 결과이다. A는 1인당 총비용 2,000만 원, 기대 질보정수명(QALY) 4.0이다. B는 1인당 총비용 5,000만 원, 기대 QALY 4.5이다. 기존 치료 A와 비교한 신약 B의 점증적 비용-효과비(ICER)는?",
+   "options": [
+    "QALY당 500만 원",
+    "QALY당 약 1,111만 원",
+    "QALY당 3,000만 원",
+    "QALY당 6,000만 원",
+    "QALY당 1억 원"
+   ],
+   "answer": 4,
+   "distractor_for": [
+    "A의 평균 비용-효과비(총비용÷총 QALY)를 물을 때",
+    "B의 평균 비용-효과비(총비용÷총 QALY)를 물을 때",
+    "두 치료의 QALY 차이가 1.0일 때의 ICER(비용 차이 3,000만 원÷1 QALY)",
+    null,
+    "비교 대상이 비용 0원·QALY 4.0인 무치료 전략일 때의 ICER(5,000만 원÷0.5 QALY)"
+   ],
+   "explanation": {
+    "background": "경제성 평가는 새 치료가 돈을 더 쓸 만큼 건강을 더 주는지 본다. 효과를 질보정수명(QALY)으로 재면 비용-효용 분석이다. QALY는 생존 연수에 그 기간의 삶의 질(0=사망, 1=완전 건강)을 곱한 값이다. 핵심 지표는 점증적 비용-효과비(incremental cost-effectiveness ratio, ICER)다. ICER = (새 치료 비용 − 기존 치료 비용) ÷ (새 치료 효과 − 기존 치료 효과). 즉 QALY 하나를 더 얻는 데 드는 추가 비용이다. 이 값을 사회가 낼 의향이 있는 금액(지불의사 임계값)과 비교해 채택 여부를 정한다. 각 치료의 총비용을 자기 효과로 나눈 평균 비용-효과비는 \"추가로 얼마를 더 내고 얼마를 더 얻는가\"를 보여 주지 못한다.",
+    "options_analysis": [
+     "① A의 평균 비용-효과비(2,000만÷4.0)다. 두 치료의 차이를 보지 않는다.",
+     "② B의 평균 비용-효과비(5,000만÷4.5)다. 마찬가지로 추가 비용과 추가 효과를 비교하지 않는다.",
+     "③ 비용 차이 3,000만 원만 본 값이다. 효과 차이가 1 QALY일 때만 이 값이 된다. 이 문제의 효과 차이는 0.5 QALY다.",
+     "④ 정답. 비용 차이 5,000만 − 2,000만 = 3,000만 원, 효과 차이 4.5 − 4.0 = 0.5 QALY. 3,000만 ÷ 0.5 = QALY당 6,000만 원.",
+     "⑤ B의 총비용을 효과 차이로 나눈 값이다. 비교 대상의 비용이 0원(무치료)일 때만 맞다."
+    ],
+    "case_application": "비교 대상이 기존 치료 A이므로 차이로 계산한다. 추가 비용은 3,000만 원, 추가 효과는 0.5 QALY다. 3,000만 원을 0.5로 나누면 QALY 하나를 더 얻는 데 6,000만 원이 든다."
+   },
+   "source": "Drummond MF et al. Methods for the Economic Evaluation of Health Care Programmes 4th ed (2015); 대한예방의학회. 예방의학과 공중보건학 제4판 (2021), 보건경제",
+   "confidence": "high",
+   "tags": [
+    "의료관리",
+    "경제성평가",
+    "ICER"
+   ]
+  },
+  {
+   "id": "2026-12-30-13",
+   "area": "의학각론",
+   "subject": "내과",
+   "subsubject": "혈액종양",
+   "concept_key": "chronic_lymphocytic_leukemia.peripheral_flow_cytometry",
+   "type": "next_step",
+   "level": "intermediate",
+   "format": "case",
+   "stem": "68세 남자가 건강검진에서 백혈구 증가로 왔다. 증상은 없다. 목과 겨드랑이에 1–2 cm 크기의 통증 없는 림프절이 여러 개 만져진다. 간·비장은 만져지지 않는다. 혈색소 13.5 g/dL, 백혈구 28,000/µL(림프구 82%), 혈소판 185,000/µL. 3개월 전 검진에서도 림프구가 비슷하게 많았다. 말초혈액 도말은 다음과 같다(그림 1, 그림 2). 진단을 위해 다음으로 할 검사는?",
+   "options": [
+    "골수 흡인 및 생검",
+    "말초혈액 유세포분석",
+    "BCR-ABL1 RT-PCR",
+    "JAK2 V617F 돌연변이 검사",
+    "경부 림프절 절제 생검"
+   ],
+   "answer": 2,
+   "distractor_for": [
+    "말초혈액에 모세포가 보이는 급성백혈병 의심이나 원인 모를 혈구감소",
+    null,
+    "호중구 계열이 늘고 호염기구 증가·비장비대가 있는 만성골수백혈병 의심",
+    "적혈구나 혈소판이 늘어난 골수증식종양(진성적혈구증가증·본태혈소판증가증) 의심",
+    "말초혈액 클론 B세포가 5,000/µL 미만이면서 림프절이 커져 소림프구림프종을 확인해야 할 때"
+   ],
+   "explanation": {
+    "background": "만성림프구백혈병(chronic lymphocytic leukemia, CLL)은 성숙해 보이는 작은 B림프구가 한 클론으로 늘어나는 병이다. 서양 노인 백혈병 중 가장 흔하고, 국내에서는 드물지만 늘고 있다. 대부분 증상 없이 검진의 림프구 증가로 발견된다. 도말에서는 세포질이 적고 염색질이 덩어리진 작은 림프구가 많고, 슬라이드를 밀 때 깨진 세포(smudge cell)가 보인다. 진단 기준(iwCLL 2018)은 말초혈액 클론 B림프구가 5,000/µL 이상 3개월 넘게 지속되는 것이다. 클론성은 말초혈액 유세포분석으로 확인한다. CLL 세포는 B세포 표지(CD19, CD20 약함)와 함께 T세포 표지인 CD5와 CD23을 내고, 표면 면역글로불린이 약하며 κ나 λ 한쪽만 낸다. 말초혈액으로 진단되므로 골수검사는 진단에 필요하지 않다.",
+    "options_analysis": [
+     "① 모세포가 보이는 급성백혈병이나 원인 모를 혈구감소를 평가할 때 한다. CLL 진단에는 필요하지 않다.",
+     "② 정답. 말초혈액 유세포분석으로 CD5+, CD19+, CD23+, 약한 표면 면역글로불린과 단일 경쇄를 확인하면 CLL로 진단한다.",
+     "③ 필라델피아 염색체 융합 유전자를 찾는다. 호중구 계열 증가, 호염기구 증가, 비장비대가 있는 만성골수백혈병에서 한다.",
+     "④ 진성적혈구증가증 같은 골수증식종양에서 한다. 이 환자는 적혈구·혈소판이 정상이다.",
+     "⑤ 말초혈액 클론 B세포가 5,000/µL 미만이고 림프절만 커진 소림프구림프종을 확인할 때 한다. 이 환자는 말초혈액에서 진단할 수 있다."
+    ],
+    "case_application": "그림 1에서 세포질이 적고 염색질이 덩어리진 작은 성숙 림프구가 여러 개 보이고, 그림 2에서 핵이 뭉개진 smudge cell이 보인다. 림프구는 약 23,000/µL로 3개월 넘게 많다. 노인의 무증상 림프구 증가와 작은 림프절 비대는 CLL을 시사한다. 진단은 말초혈액 유세포분석으로 클론성 B세포와 CD5·CD23 동시 발현을 확인한다."
+   },
+   "source": "Hallek M et al. iwCLL guidelines for diagnosis, indications for treatment, response assessment, and supportive management of CLL (Blood 2018); Eichhorst B et al. Chronic lymphocytic leukaemia: ESMO Clinical Practice Guidelines (Ann Oncol 2021)",
+   "confidence": "high",
+   "tags": [
+    "혈액",
+    "백혈병",
+    "도말"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-30-13-1.jpg",
+     "finding": "세포질이 적고 염색질이 덩어리진 작은 성숙 림프구가 여러 개 보인다.",
+     "credit": "Mary Ann Thompson (Wikimedia Commons)",
+     "license": "CC BY-SA 3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Chronic_lymphocytic_leukemia.jpg"
+    },
+    {
+     "file": "img/2026-12-30-13-2.jpg",
+     "finding": "세포막이 깨져 핵 염색질이 뭉개져 퍼진 smudge cell이다.",
+     "credit": "Mikael Häggström (Wikimedia Commons)",
+     "license": "CC0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Smudge_cell_in_a_peripheral_blood_smear.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-14",
+   "area": "의학각론",
+   "subject": "내과",
+   "subsubject": "혈액종양",
+   "concept_key": "metastatic_spinal_cord_compression.dexamethasone_urgent_mri",
+   "type": "next_step",
+   "level": "intermediate",
+   "format": "case",
+   "stem": "64세 남자가 전립선암 골전이로 호르몬 치료 중이다. 2주 전부터 등 가운데가 아파 밤에 깨고, 이틀 전부터 양 다리에 힘이 빠지고 감각이 둔해졌다. 하지 근력은 4/5이고 배꼽 아래로 감각이 떨어져 있다. 소변은 아직 볼 수 있다. 가장 먼저 할 조치는?",
+   "options": [
+    "Opioid 증량과 1주 뒤 외래 재평가",
+    "흉추 단순 X선과 뼈 스캔 촬영",
+    "Zoledronic acid 투여와 외래 경과 관찰",
+    "응급 요추천자와 뇌척수액 세포검사",
+    "Dexamethasone 투여와 응급 전척추 MRI"
+   ],
+   "answer": 5,
+   "distractor_for": [
+    "신경학적 이상이 없는 안정된 골전이 통증",
+    "신경 증상 없이 새로운 뼈 통증이 생긴 암 환자의 골전이 평가",
+    "골전이 환자의 병적 골절 같은 골격계 합병증 예방",
+    "여러 뇌신경 마비나 다발 신경근 증상으로 연수막 전이가 의심될 때",
+    null
+   ],
+   "explanation": {
+    "background": "척추는 폐암·유방암·전립선암이 잘 전이하는 뼈다. 척추뼈의 전이 종양이 커지거나 뼈가 주저앉으면 척수를 누른다. 이를 전이성 척수압박(metastatic spinal cord compression)이라 한다. 첫 증상은 대개 몇 주 동안 이어지는 등 통증이고, 누우면 더 아파 밤에 깬다. 이어서 다리 힘 빠짐, 감각 저하, 배뇨·배변 장애가 생긴다. 치료 뒤 걸을 수 있는지는 치료 시작 때의 신경 상태로 거의 정해진다. 그래서 의심되면 바로 dexamethasone을 주어 척수 부종을 줄이고, 24시간 안에 전척추 MRI를 찍는다. 전척추를 찍는 이유는 다른 높이에도 압박이 있을 수 있기 때문이다. 그 뒤 방사선치료나 감압 수술을 결정한다.",
+    "options_analysis": [
+     "① 신경 이상이 없는 골전이 통증이라면 통증 조절로 충분하다. 이미 근력 저하와 감각 소실이 생긴 환자를 1주 기다리면 마비가 굳는다.",
+     "② 신경 증상이 없는 골전이 평가에 쓴다. 단순 X선과 뼈 스캔은 척수가 눌렸는지를 보여 주지 못한다.",
+     "③ 골전이 환자의 골격계 합병증을 줄이는 약이다. 이미 생긴 척수압박을 풀지 못한다.",
+     "④ 연수막 전이가 의심될 때 한다. 척수압박이 있으면 요추천자로 압력 차가 생겨 신경 악화를 부를 수 있다.",
+     "⑤ 정답. 척수압박이 의심되면 바로 dexamethasone을 주고 응급 전척추 MRI로 압박 부위를 확인한 뒤 방사선치료나 수술을 정한다."
+    ],
+    "case_application": "골전이가 있는 암 환자에게 밤에 심해지는 등 통증이 생기고, 이어서 양 다리 근력 저하와 배꼽 높이 아래의 감각 소실(흉수 10번 부근)이 나타났다. 전이성 척수압박이다. 아직 걸을 수 있고 배뇨도 가능하다. 지금 치료하면 기능을 지킬 수 있으므로 dexamethasone을 주고 응급 전척추 MRI를 찍는다."
+   },
+   "source": "NICE Guideline NG234: Spinal metastases and metastatic spinal cord compression (2023); Lawton AJ et al. Assessment and Management of Patients With Metastatic Spinal Cord Compression: A Multidisciplinary Review (J Clin Oncol 2019)",
+   "confidence": "high",
+   "tags": [
+    "종양",
+    "종양응급",
+    "척수압박"
+   ]
+  },
+  {
+   "id": "2026-12-30-15",
+   "area": "의학각론",
+   "subject": "내과",
+   "subsubject": "알레르기",
+   "concept_key": "allopurinol_hypersensitivity.hla_b5801_screening",
+   "type": "next_step",
+   "level": "intermediate",
+   "format": "case",
+   "stem": "72세 한국인 남자가 통풍 발작이 1년에 3번 있어 요산강하치료를 시작하려 한다. 만성신장병이 있어 eGFR 45 mL/min/1.73m²이다. 혈청 요산 9.4 mg/dL이다. 이전에 약물 알레르기는 없었다. Allopurinol을 쓰기로 했다. 투약 전에 시행할 검사로 가장 적절한 것은?",
+   "options": [
+    "HLA-B*15:02 유전형 검사",
+    "TPMT 유전형 검사",
+    "HLA-B*58:01 유전형 검사",
+    "G6PD 효소 활성 검사",
+    "24시간 소변 요산 배설량 측정"
+   ],
+   "answer": 3,
+   "distractor_for": [
+    "한족·태국인 등 동남아시아계 환자에게 carbamazepine을 시작하기 전",
+    "Azathioprine이나 6-mercaptopurine을 시작하기 전 골수억제 위험 평가",
+    null,
+    "Rasburicase, primaquine, dapsone처럼 산화 스트레스로 용혈을 일으키는 약을 쓰기 전",
+    "요산 과다생성형과 배설저하형을 구분하거나 요산 결석 위험을 평가할 때"
+   ],
+   "explanation": {
+    "background": "Allopurinol은 요산을 만드는 xanthine oxidase를 막아 요산을 낮추는 통풍 1차 약이다. 드물지만 치명적인 중증 피부 이상반응(SJS/TEN, DRESS)을 일으킬 수 있다. 이 반응은 특정 HLA 유전형을 가진 사람의 T세포가 약물 대사체(oxypurinol)가 붙은 HLA 분자를 이물로 보고 공격해서 생긴다. Allopurinol에서는 HLA-B*58:01이 가장 강한 위험인자다. 이 유전형은 한국인, 한족, 태국인과 아프리카계에서 흔하다. 신기능이 떨어지면 oxypurinol이 쌓여 위험이 더 커진다. 그래서 2020 ACR 통풍 지침은 이들 집단에서 allopurinol을 시작하기 전에 HLA-B*58:01 검사를 권한다. 양성이면 allopurinol 대신 febuxostat 같은 다른 약을 쓴다. 저용량으로 시작해 천천히 올리는 것도 위험을 줄인다.",
+    "options_analysis": [
+     "① Carbamazepine의 SJS/TEN 위험 유전형이다. 한족·동남아시아계에서 흔하고, allopurinol 위험과는 관련이 없다.",
+     "② Thiopurine(azathioprine, 6-MP)을 분해하는 효소의 유전형이다. 활성이 낮으면 골수억제가 심하다.",
+     "③ 정답. 한국인이고 만성신장병이 있어 allopurinol 중증 피부 이상반응 위험이 크다. 시작 전 HLA-B*58:01을 확인한다.",
+     "④ 산화 스트레스에 약한 적혈구를 찾는 검사다. Rasburicase, primaquine 같은 약 전에 한다. 같은 요산 관련 약이지만 allopurinol은 해당하지 않는다.",
+     "⑤ 요산을 많이 만드는지 덜 버리는지 구분하는 검사다. 약을 정한 뒤 피부 이상반응을 예방하는 데는 도움이 되지 않는다."
+    ],
+    "case_application": "한국인이라는 민족 배경과 eGFR 45의 만성신장병은 allopurinol 중증 피부 이상반응 위험을 키우는 두 조건이다. 이 반응은 HLA-B*58:01과 강하게 연관된다. 투약 전 이 유전형을 검사하고, 양성이면 다른 요산강하제를 쓴다."
+   },
+   "source": "FitzGerald JD et al. 2020 American College of Rheumatology Guideline for the Management of Gout (Arthritis Care Res 2020); Saito Y et al. CPIC Guidelines for HLA-B Genotype and Allopurinol Dosing: 2015 Update (Clin Pharmacol Ther 2016)",
+   "confidence": "high",
+   "tags": [
+    "알레르기",
+    "약물이상반응",
+    "약물유전체"
+   ]
+  },
+  {
+   "id": "2026-12-30-16",
+   "area": "의학각론",
+   "subject": "내과",
+   "subsubject": "순환기",
+   "concept_key": "vasospastic_angina.calcium_channel_blocker",
+   "type": "first_line_tx",
+   "level": "intermediate",
+   "format": "case",
+   "stem": "45세 남자가 3개월 전부터 새벽 5시쯤 가슴을 조이는 통증으로 잠에서 깬다. 통증은 10분쯤 가다 저절로 사라진다. 낮에 운동할 때는 아프지 않다. 하루 1갑씩 담배를 피운다. 통증이 있을 때 찍은 심전도에서 II·III·aVF ST분절이 올라갔다가 통증이 사라지면서 정상으로 돌아왔다. Troponin은 정상이다. 관상동맥조영술에서 유의한 협착은 없고 ergonovine 유발검사에서 우관상동맥이 심하게 수축하며 같은 통증이 재현되었다. 금연과 함께 시작할 약으로 가장 적절한 것은?",
+   "options": [
+    "Metoprolol",
+    "Diltiazem",
+    "Ticagrelor",
+    "Ivabradine",
+    "Ranolazine"
+   ],
+   "answer": 2,
+   "distractor_for": [
+    "운동할 때 생기는 안정형 협심증의 1차 항협심증제",
+    null,
+    "급성관상동맥증후군으로 스텐트를 넣은 뒤 aspirin과 함께 쓰는 이중항혈소판요법",
+    "β차단제를 쓸 수 없고 심박수가 빠른 동율동 안정형 협심증",
+    "1차 항협심증제로 조절되지 않는 안정형 협심증의 추가 약제"
+   ],
+   "explanation": {
+    "background": "혈관연축성 협심증(vasospastic angina)은 관상동맥이 좁아져 있지 않은데 동맥이 순간적으로 심하게 수축해 혈류가 끊기는 병이다. 혈관 내피 기능 이상과 평활근 과민성이 원인이고 흡연이 가장 큰 위험인자다. 국내와 일본에서 흔하다. 부교감신경이 우세한 새벽·밤에 쉬는 동안 잘 생기고 운동과는 관계가 적다. 연축이 동맥을 완전히 막으면 그 시간 동안 ST분절이 올라가고, 풀리면 정상으로 돌아온다. 치료의 중심은 혈관 평활근을 이완시키는 calcium channel blocker다. 효과가 부족하면 장시간 작용 nitrate를 더한다. β차단제는 β2 매개 혈관 이완을 줄이고 α수용체 매개 수축을 상대적으로 우세하게 만들어 연축을 악화시킬 수 있어 피한다. 비선택적 β차단제에서 특히 그렇다.",
+    "options_analysis": [
+     "① 심박수와 수축력을 줄여 산소 요구를 낮춘다. 운동성 안정형 협심증에 쓴다. 연축성 협심증에서는 α수용체 매개 수축이 우세해져 연축을 악화시킬 수 있다.",
+     "② 정답. 관상동맥 평활근의 칼슘 유입을 막아 연축을 예방한다. 혈관연축성 협심증의 1차 약이다.",
+     "③ 혈소판 응집을 막는다. 동맥경화반이 터진 급성관상동맥증후군이나 스텐트 뒤에 쓴다. 연축 자체를 막지 못한다.",
+     "④ 동결절의 If 전류를 막아 심박수만 줄인다. 동율동이고 β차단제를 쓸 수 없는 안정형 협심증에 쓴다.",
+     "⑤ 후기 나트륨 전류를 막아 심근 이완을 돕는다. 1차 약으로 조절되지 않는 안정형 협심증에 더한다."
+    ],
+    "case_application": "쉬는 새벽에 생기는 흉통, 통증 중 일시적 ST분절 상승과 회복, 정상 troponin, 유의한 협착 없는 관상동맥과 ergonovine 유발검사 양성, 흡연이 혈관연축성 협심증을 가리킨다. 1차 약은 calcium channel blocker인 diltiazem이고 금연을 함께 한다."
+   },
+   "source": "Vrints C et al. 2024 ESC Guidelines for the management of chronic coronary syndromes (Eur Heart J 2024); Hokimoto S et al. JCS/CVIT/JCC 2023 Guideline Focused Update on Diagnosis and Treatment of Vasospastic Angina and Coronary Microvascular Dysfunction (Circ J 2023)",
+   "confidence": "high",
+   "tags": [
+    "순환기",
+    "협심증",
+    "혈관연축"
+   ]
+  },
+  {
+   "id": "2026-12-30-17",
+   "area": "의학각론",
+   "subject": "외과",
+   "subsubject": "간담췌",
+   "concept_key": "pyogenic_liver_abscess.percutaneous_drainage_antibiotics",
+   "type": "next_step",
+   "level": "intermediate",
+   "format": "case",
+   "stem": "61세 남자가 5일 전부터 39°C의 열과 오른쪽 윗배 통증이 있어 왔다. 10년째 당뇨병을 앓고 있다. 해외여행력은 없다. 혈압 112/70 mmHg, 맥박 104회/분. 백혈구 17,800/µL, CRP 18 mg/dL, ALP 210 IU/L, 총빌리루빈 1.1 mg/dL. 혈액배양에서 Klebsiella pneumoniae가 자랐다. 복부 CT는 다음과 같다(그림 1). 병변의 가장 긴 지름은 약 6 cm이고 담관 확장이나 담석은 없다. 가장 적절한 치료는?",
+   "options": [
+    "항생제와 경피적 카테터 배액",
+    "항생제와 ERCP 담관 배액",
+    "항생제와 간 부분절제술",
+    "Metronidazole 단독 투여",
+    "항생제와 복강경 담낭절제술"
+   ],
+   "answer": 1,
+   "distractor_for": [
+    null,
+    "담관 결석으로 담관이 늘어나고 황달이 있는 급성 담관염",
+    "경피 배액에 실패한 큰 다방성 농양이나 간 종양이 함께 의심될 때",
+    "여행력이나 Entamoeba 혈청검사 양성으로 아메바 간농양이 의심될 때",
+    "담낭벽이 두꺼워지고 Murphy 징후가 있는 급성 담석 담낭염"
+   ],
+   "explanation": {
+    "background": "간농양은 세균이 간에 들어가 고름 주머니를 만든 것이다. 서양에서는 담도 질환이 흔한 원인이다. 국내와 동아시아에서는 Klebsiella pneumoniae가 가장 흔한 원인균이고 담도 질환 없이 생기는 경우가 많으며 당뇨병 환자에서 잘 생긴다. 이 균은 피를 타고 눈(내인성 안내염)이나 뇌·폐로 퍼질 수 있다. 치료는 두 가지다. 항생제는 균을 죽이지만 고름 주머니 안까지는 잘 들어가지 못한다. 그래서 대략 5 cm보다 큰 농양은 초음파나 CT를 보며 바늘이나 카테터를 넣어 고름을 빼낸다. 작은 농양은 항생제만으로도 좋아질 수 있다. 수술은 배액에 실패하거나 종양이 함께 의심될 때 한다. Klebsiella 간농양 환자는 시야가 흐려지면 바로 안과 검진을 받게 한다.",
+    "options_analysis": [
+     "① 정답. 약 6 cm 농양이므로 정맥 항생제와 함께 경피적 카테터 배액을 한다.",
+     "② 담관 결석으로 생긴 담관염의 치료다. 이 환자는 담관 확장·황달이 없다.",
+     "③ 배액에 실패하거나 간 종양이 의심될 때 한다. 처음부터 간을 잘라내지 않는다.",
+     "④ 아메바 간농양은 배액 없이 metronidazole로 대개 낫는다. 이 환자는 여행력이 없고 혈액배양에서 Klebsiella가 자랐다.",
+     "⑤ 급성 담낭염의 치료다. 이 환자는 담석이 없고 병변이 간 실질에 있다."
+    ],
+    "case_application": "당뇨병 환자의 고열, 오른쪽 윗배 통증, 백혈구·CRP 증가와 Klebsiella 균혈증이 있다. 그림에서 간 우엽에 내부 격벽이 있는 저음영 병변이 보인다. 화농성 간농양이다. 크기가 5 cm를 넘으므로 항생제만으로는 부족하고 경피적 카테터 배액을 함께 한다."
+   },
+   "source": "Sabiston Textbook of Surgery 21st ed (2021), The Liver; Lardière-Deguelte S et al. Hepatic abscess: Diagnosis and management (J Visc Surg 2015)",
+   "confidence": "high",
+   "tags": [
+    "외과",
+    "간",
+    "농양"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-30-17-1.jpg",
+     "finding": "간 우엽 뒤쪽에 경계가 불규칙하고 내부에 격벽이 있는 저음영 병변이 축상·관상·시상면에서 보인다. 주변 간 실질보다 조영 증강이 약하다.",
+     "credit": "Hellerhoff (Wikimedia Commons)",
+     "license": "CC BY-SA 4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Leberabszess_79M_-_CT_-_001.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-18",
+   "area": "의학각론",
+   "subject": "소아청소년과",
+   "subsubject": "유전",
+   "concept_key": "turner_syndrome.bicuspid_aortic_valve_most_common",
+   "type": "complication",
+   "level": "intermediate",
+   "format": "case",
+   "stem": "13세 여아가 키가 작아서 왔다. 키는 3백분위수 미만이고 부모 키는 평균이다. 목 옆 피부가 날개처럼 늘어져 있고 가슴이 넓으며 유두 사이가 멀다. 팔꿈치 운반각이 크다. 유방은 Tanner 1단계이다. 혈청 FSH 78 IU/L, LH 24 IU/L이다. 진단을 확인한 뒤 심장 평가를 할 때 이 질환에서 가장 흔히 발견되는 심장 이상은?",
+   "options": [
+    "심실중격결손",
+    "대동맥축착",
+    "폐동맥판 협착",
+    "심방중격결손",
+    "이첨 대동맥판막"
+   ],
+   "answer": 5,
+   "distractor_for": [
+    "일반 소아에서 가장 흔한 선천심장병을 물을 때",
+    "같은 환아에서 하지 맥박이 약하고 상하지 혈압 차이가 있을 때 찾아야 할 이상",
+    "정상 핵형의 남녀에서 비슷한 외모(날개 목, 저신장)를 보이는 Noonan 증후군",
+    "엄지·팔 기형이 함께 있는 Holt-Oram 증후군",
+    null
+   ],
+   "explanation": {
+    "background": "Turner 증후군은 X 염색체 하나가 없거나(45,X) 일부가 빠진 여성이다. 여아 2,000–2,500명 중 1명꼴이다. X 염색체의 SHOX 유전자가 하나뿐이라 키가 작고, 난소가 일찍 섬유화되어 사춘기가 오지 않으며 FSH·LH가 높다(고생식샘자극호르몬 생식샘저하증). 태아 때 림프 순환 이상으로 날개 목, 넓은 가슴, 손발 부종이 생긴다. 확진은 염색체 검사(핵형분석)다. 심장과 대동맥은 왼쪽 심장 구조 이상이 많다. 가장 흔한 것은 이첨 대동맥판막(약 15–30%)이고, 그다음이 대동맥축착(약 7–18%)이다. 대동맥 확장과 박리 위험도 커서 진단 때 심장초음파(가능하면 심장 MRI)를 하고 평생 추적한다.",
+    "options_analysis": [
+     "① 일반 소아의 선천심장병 중 가장 흔하다. Turner 증후군에 특징적인 이상은 아니다.",
+     "② Turner 증후군에서 두 번째로 흔하고 특징적인 이상이다. 하지 맥박이 약하거나 상하지 혈압 차가 있으면 의심한다. 빈도는 이첨 대동맥판막보다 낮다.",
+     "③ Noonan 증후군의 가장 흔한 심장 이상이다. Noonan은 겉모습이 비슷하지만 핵형이 정상이고 남아에게도 생긴다.",
+     "④ Holt-Oram 증후군의 대표 심장 이상이다. 엄지·팔 기형이 함께 있다.",
+     "⑤ 정답. Turner 증후군에서 가장 흔한 심장 이상이다. 대동맥 확장·박리 위험과 연결되므로 진단 때 꼭 확인한다."
+    ],
+    "case_application": "저신장, 날개 목, 넓은 가슴, 큰 운반각, 13세에 사춘기 징후가 없고 FSH·LH가 높은 여아다. Turner 증후군을 시사하고 핵형분석으로 확진한다. 이 질환의 심장 평가에서 가장 흔히 보이는 이상은 이첨 대동맥판막이다."
+   },
+   "source": "Gravholt CH et al. Clinical practice guidelines for the care of girls and women with Turner syndrome (Eur J Endocrinol 2024); Nelson Textbook of Pediatrics 22nd ed (2024), Turner Syndrome",
+   "confidence": "high",
+   "tags": [
+    "소아",
+    "유전",
+    "선천심장병"
+   ]
+  },
+  {
+   "id": "2026-12-30-19",
+   "area": "의학각론",
+   "subject": "산부인과",
+   "subsubject": "부인과",
+   "concept_key": "uterine_leiomyoma.submucosal_hysteroscopic_myomectomy",
+   "type": "first_line_tx",
+   "level": "intermediate",
+   "format": "case",
+   "stem": "33세 여자가 1년 전부터 월경량이 많아져 왔다. 월경 때 대형 패드를 1–2시간마다 갈고, 2년째 임신을 시도하고 있으나 되지 않는다. 혈색소 9.8 g/dL. 질식 초음파와 식염수 주입 초음파에서 자궁 내강 안으로 완전히 튀어나온 2.5 cm 근종 하나가 보인다(FIGO 0형). 다른 근종은 없다. 남편의 정액검사와 자궁난관조영술은 정상이다. 가장 적절한 치료는?",
+   "options": [
+    "복강경 근종절제술",
+    "자궁동맥색전술",
+    "GnRH agonist 6개월 투여",
+    "자궁경 근종절제술",
+    "Levonorgestrel 자궁내장치"
+   ],
+   "answer": 4,
+   "distractor_for": [
+    "임신을 원하는 여성의 큰 장막하·근층내 근종",
+    "임신을 원하지 않고 수술을 피하고 싶은 증상성 근종",
+    "수술 전 근종 크기를 줄이고 빈혈을 교정하거나 폐경이 가까운 여성의 증상을 일시 조절할 때",
+    null,
+    "자궁 내강이 변형되지 않은 과다월경 여성(임신 계획 없음)"
+   ],
+   "explanation": {
+    "background": "자궁근종(uterine leiomyoma)은 자궁 평활근에서 생기는 양성 종양이다. 위치에 따라 증상이 다르다. 내강 쪽으로 튀어나온 점막하 근종은 작아도 내막 면적을 넓히고 수축을 방해해 월경량을 크게 늘린다. 수정란이 착상할 자리도 망가뜨려 불임과 유산을 부른다. FIGO 분류에서 0형은 내강 안에 완전히 있는 것, 1형은 절반 넘게, 2형은 절반 미만이 내강에 있는 것이다. 0형과 1형, 크기가 작은 2형은 배를 열지 않고 자궁경으로 내강 안에서 깎아 낸다. 자궁을 보존하고 회복이 빠르며 임신율을 높인다. 장막하·근층내 근종처럼 바깥쪽 근종은 복강경이나 개복으로 뗀다.",
+    "options_analysis": [
+     "① 임신을 원하는 여성의 장막하·근층내 근종에 쓴다. 내강 안의 근종에 배 쪽에서 접근하면 자궁벽을 불필요하게 절개하게 된다.",
+     "② 근종으로 가는 피를 끊어 줄인다. 임신에 미치는 영향이 불확실해 임신을 원하는 여성에게는 권하지 않는다.",
+     "③ 에스트로겐을 낮춰 근종을 일시적으로 줄인다. 끊으면 다시 커진다. 수술 전 보조나 폐경 직전의 일시 조절에 쓴다.",
+     "④ 정답. 임신을 원하는 여성의 FIGO 0형 점막하 근종은 자궁경 근종절제술로 뗀다. 출혈과 불임 원인을 함께 없앤다.",
+     "⑤ 내강 변형이 없는 과다월경에 효과적이다. 0형 근종이 있으면 장치가 빠지기 쉽고 임신을 막으므로 맞지 않는다."
+    ],
+    "case_application": "월경과다로 빈혈이 생겼고 2년째 임신이 안 된다. 남편과 난관 검사는 정상이다. 원인은 내강 안으로 완전히 튀어나온 2.5 cm FIGO 0형 근종 하나다. 임신을 원하므로 자궁을 보존하면서 근종을 없애야 한다. 자궁경 근종절제술이 가장 적절하다."
+   },
+   "source": "ACOG Practice Bulletin No. 228: Management of Symptomatic Uterine Leiomyomas (Obstet Gynecol 2021); Munro MG et al. FIGO classification system (PALM-COEIN) for causes of abnormal uterine bleeding (Int J Gynaecol Obstet 2018)",
+   "confidence": "high",
+   "tags": [
+    "부인과",
+    "자궁근종",
+    "불임"
+   ]
+  },
+  {
+   "id": "2026-12-30-20",
+   "area": "의학각론",
+   "subject": "이비인후과",
+   "subsubject": "이과",
+   "concept_key": "sudden_sensorineural_hearing_loss.systemic_corticosteroid",
+   "type": "next_step",
+   "level": "intermediate",
+   "format": "case",
+   "stem": "47세 남자가 이틀 전 아침에 일어나니 오른쪽 귀가 먹먹하고 잘 들리지 않아 왔다. 이명이 있고 어지럼은 없다. 외상이나 큰 소음 노출은 없었다. 이경 검사에서 양쪽 고막은 정상이다. Weber 검사에서 소리가 왼쪽으로 치우치고, Rinne 검사는 양쪽 모두 양성(기도>골도)이다. 순음청력검사에서 오른쪽 귀에 연속된 3개 주파수에서 35 dB 이상의 감각신경성 청력손실이 있다. 당뇨병, 위궤양, 결핵 병력은 없다. 가장 적절한 치료는?",
+   "options": [
+    "Amoxicillin 경구 10일 투여",
+    "고막절개 및 환기관 삽입술",
+    "경구 prednisolone 단기 투여",
+    "고실 내 dexamethasone 주입",
+    "Epley 이석 정복술"
+   ],
+   "answer": 3,
+   "distractor_for": [
+    "고막이 붓고 붉은 급성중이염",
+    "3개월 넘게 지속되는 삼출성중이염과 전음성 난청",
+    null,
+    "조절 안 되는 당뇨병 등으로 전신 스테로이드를 쓰기 어렵거나, 2–6주 뒤 회복이 불완전할 때의 구제 치료",
+    "누울 때나 돌아누울 때 수십 초 회전성 어지럼이 생기는 후반고리관 양성돌발두위현훈"
+   ],
+   "explanation": {
+    "background": "돌발성 감각신경성 난청(sudden sensorineural hearing loss)은 72시간 안에 생긴 감각신경성 난청이다. 기준은 연속된 3개 주파수에서 30 dB 이상 떨어진 것이다. 대부분 원인을 찾지 못한다(특발성). 바이러스 감염, 내이 혈류 장애, 면역 반응이 가설이다. 소리굽쇠 검사로 전음성과 구분한다. 감각신경성이면 Weber에서 소리가 건강한 귀로 치우치고 Rinne는 양쪽 모두 양성이다. 치료는 증상 2주 안에 전신 corticosteroid를 고용량으로 짧게 쓰는 것이 기본이다. 내이의 염증과 부종을 줄이는 것으로 생각된다. 전신 스테로이드를 못 쓰면 고실 안에 직접 주입할 수 있고, 2–6주 뒤 회복이 불완전하면 고실 내 주입을 구제 치료로 쓴다. 한쪽 난청이므로 이후 MRI로 청신경초종을 확인한다.",
+    "options_analysis": [
+     "① 급성중이염의 치료다. 고막이 정상이고 감각신경성 난청이라 맞지 않는다.",
+     "② 오래가는 삼출성중이염의 전음성 난청 치료다. 이 환자는 Rinne가 양성이고 고막이 정상이다.",
+     "③ 정답. 2주 안에 진단된 특발성 돌발성 감각신경성 난청이고 스테로이드 금기가 없다. 전신 corticosteroid가 1차 치료다.",
+     "④ 지침상 초기 고실 내 투여도 선택지이나, 금기가 없으면 보통 전신 투여부터 쓴다. 고실 내 주입은 전신 스테로이드를 쓰기 어려운 환자의 초기 치료나 2–6주 뒤 회복이 불완전할 때의 구제 치료로 주로 쓴다.",
+     "⑤ 후반고리관 양성돌발두위현훈의 치료다. 이 환자는 어지럼이 없고 난청이 주 증상이다."
+    ],
+    "case_application": "이틀 사이 생긴 한쪽 난청이고 고막이 정상이다. Weber가 건강한 왼쪽으로 치우치고 Rinne가 양쪽 양성이라 오른쪽 감각신경성 난청이다. 청력검사가 진단 기준을 만족한다. 당뇨병·위궤양 같은 스테로이드 금기가 없으므로 경구 corticosteroid를 고용량으로 짧게 쓴다."
+   },
+   "source": "Chandrasekhar SS et al. Clinical Practice Guideline: Sudden Hearing Loss (Update) (Otolaryngol Head Neck Surg 2019); Cummings Otolaryngology Head and Neck Surgery 7th ed (2020)",
+   "confidence": "high",
+   "tags": [
+    "이비인후과",
+    "난청",
+    "스테로이드"
+   ]
+  },
+  {
+   "id": "2026-12-30-21",
+   "area": "의료법규",
+   "subject": "보건의약관계법규",
+   "subsubject": "의료법",
+   "concept_key": "medical_license_disqualification.suspended_sentence_revocation_3y",
+   "type": "prevention_law",
+   "level": "hard",
+   "format": "case",
+   "stem": "의사 A는 진료와 관계없는 사기죄로 징역 1년, 집행유예 2년의 형이 확정되었다. 의료행위 중에 일어난 사건이 아니다. 의료법상 A의 면허에 대한 처분으로 옳은 것은?",
+   "options": [
+    "면허 취소, 취소된 날부터 1년 이내 재교부 불가",
+    "면허 취소, 취소된 날부터 2년 이내 재교부 불가",
+    "면허 취소, 취소된 날부터 3년 이내 재교부 불가",
+    "면허 취소, 취소된 날부터 10년 이내 재교부 불가",
+    "면허 취소 사유가 아니므로 면허를 유지한다"
+   ],
+   "answer": 3,
+   "distractor_for": [
+    "면허 조건(특정 지역·업무 종사)을 이행하지 않아 면허가 취소된 경우(제65조 제1항 제3호)",
+    "자격정지 기간 중 의료행위를 하거나 3회 이상 자격정지를 받아 면허가 취소된 경우(제65조 제1항 제2호)",
+    null,
+    "금고 이상 실형으로 면허가 취소된 사람이 다시 금고 이상 실형으로 면허가 취소된 경우",
+    "의료행위 중 업무상과실치사상죄(형법 제268조)로 금고 이상 형의 집행유예를 받은 경우(제65조 제1항 제1호 단서)"
+   ],
+   "explanation": {
+    "background": "의료법 제8조는 의료인이 될 수 없는 결격사유를 정한다. 2023년 개정(2023. 5. 19.) 전에는 의료 관련 법령을 어겨 금고 이상의 형을 받은 경우만 결격이었다. 개정 뒤에는 범죄의 종류와 관계없이 금고 이상의 형이면 결격이다. 실형은 집행이 끝난 뒤 5년(제4호), 집행유예는 유예기간이 지난 뒤 2년(제5호), 선고유예는 유예기간 동안(제6호) 결격이다. 이미 의료인인 사람이 결격사유에 해당하게 되면 제65조 제1항 제1호에 따라 면허를 반드시 취소해야 한다. 다만 의료행위 중 형법 제268조(업무상과실·중과실 치사상)의 죄로 결격이 된 경우는 취소하지 않는다. 진료 중 불가피하게 생기는 사고까지 면허를 빼앗으면 위험한 진료를 피하게 되기 때문이다. 취소된 면허의 재교부는 제65조 제2항이 기간을 정한다. 제8조 제4호부터 제6호 사유로 취소되면 3년 이내에는 재교부하지 못한다. 재교부를 받으려면 결격사유가 없어지고 정해진 교육프로그램도 이수해야 한다.",
+    "options_analysis": [
+     "① 면허 조건을 이행하지 않아 취소된 경우의 재교부 제한 기간이다.",
+     "② 자격정지 기간 중 의료행위를 했거나 3회 이상 자격정지를 받아 취소된 경우의 기간이다.",
+     "③ 정답. 금고 이상 형의 집행유예(제8조 제5호)로 결격이 되었으므로 면허를 반드시 취소하고, 취소된 날부터 3년 이내에는 재교부하지 못한다.",
+     "④ 실형(제8조 제4호)으로 취소된 사람이 재교부 뒤 다시 실형으로 취소된 경우다. A는 처음이고 실형이 아니라 집행유예다.",
+     "⑤ 의료행위 중 업무상과실치사상죄로 결격이 된 경우에만 취소하지 않는다. A의 범죄는 진료와 무관한 사기죄다."
+    ],
+    "case_application": "징역은 금고 이상의 형이다. 집행유예가 확정되었으므로 제8조 제5호(유예기간이 지난 뒤 2년까지) 결격에 해당한다. 개정 의료법은 범죄 종류를 묻지 않는다. 의료행위 중 업무상과실치사상이 아니므로 예외도 아니다. 제65조 제1항 제1호에 따라 면허를 반드시 취소하고, 제2항에 따라 3년 이내에는 재교부할 수 없다. 재교부는 결격사유가 없어지는 것도 조건이므로 집행유예면 실제로는 유예기간 + 2년이 지나야 가능하다."
+   },
+   "source": "의료법 제8조, 제65조 (국가법령정보센터 현행, 2026-12 확인)",
+   "confidence": "high",
+   "tags": [
+    "의료법",
+    "면허",
+    "결격사유"
+   ]
+  },
+  {
+   "id": "2026-12-30-22",
+   "area": "의학총론",
+   "subject": "예방의학",
+   "subsubject": "역학",
+   "concept_key": "length_time_bias.screening_interval_cancer",
+   "type": "lab_interpretation",
+   "level": "hard",
+   "format": "knowledge",
+   "stem": "어떤 암에 대해 2년마다 영상 선별검사를 하는 무작위 배정 연구를 했다. 검사군과 대조군의 암 사망률은 차이가 없었다. 그러나 검사군 안에서만 비교하면, 선별검사로 발견된 암 환자가 두 번의 검사 사이에 증상이 생겨 발견된 암(간격암) 환자보다 5년 생존율이 훨씬 높았다. 생존 기간을 무작위 배정 시점부터 다시 계산해도 이 차이는 남았다. 선별검사로 발견된 암은 종양 배가시간이 길고 조직학적으로 덜 공격적인 경우가 많았다. 생존율 차이를 가장 잘 설명하는 비뚤림은?",
+   "options": [
+    "자원자 비뚤림(volunteer bias)",
+    "조기발견 비뚤림(lead-time bias)",
+    "회상 비뚤림(recall bias)",
+    "건강근로자 효과(healthy worker effect)",
+    "길이 비뚤림(length-time bias)"
+   ],
+   "answer": 5,
+   "distractor_for": [
+    "검진에 스스로 참여한 사람과 참여하지 않은 사람을 비교할 때(참여자가 원래 더 건강함)",
+    "진단 시점만 앞당겨지고 사망 시점은 같은데 진단 후 생존기간이 늘어 보일 때",
+    "환자-대조군 연구에서 과거 노출을 환자가 더 잘 기억해 낼 때",
+    "직업 코호트의 사망률을 일반 인구와 비교할 때",
+    null
+   ],
+   "explanation": {
+    "background": "선별검사로 찾은 환자의 생존율이 높다고 검사가 효과 있다고 할 수는 없다. 세 가지 비뚤림이 생존율을 부풀린다. 자원자 비뚤림은 검진에 스스로 오는 사람이 원래 건강하고 생활 습관이 좋아서 생긴다. 조기발견 비뚤림(lead-time bias)은 사망 시점은 그대로인데 진단만 앞당겨져 \"진단 뒤 생존기간\"이 길어 보이는 것이다. 길이 비뚤림(length-time bias)은 천천히 자라는 암일수록 증상 없이 지내는 기간이 길어 정기 검사에 걸릴 확률이 높아서 생긴다. 빨리 자라는 공격적인 암은 두 검사 사이에 증상으로 나타나 간격암이 된다. 그래서 검사로 발견된 암은 원래 예후가 좋은 암에 치우친다. 이런 비뚤림을 피하려면 무작위 배정 연구에서 전체 군의 사망률을 비교해야 한다.",
+    "options_analysis": [
+     "① 검진 참여자와 비참여자를 비교할 때 생긴다. 이 비교는 같은 검사군 안에서 이루어졌다.",
+     "② 진단 시점이 앞당겨진 만큼 생존기간이 길어 보이는 것이다. 생존을 무작위 배정 시점부터 세어도 차이가 남았으므로 이것만으로는 설명되지 않는다.",
+     "③ 노출을 기억에 의존하는 환자-대조군 연구의 비뚤림이다. 생존율 비교와 관계없다.",
+     "④ 일하는 사람은 원래 건강해서 일반 인구보다 사망률이 낮게 나오는 직업역학의 비뚤림이다.",
+     "⑤ 정답. 천천히 자라는 암이 검사에 더 잘 걸리고 공격적인 암은 간격암으로 나타난다. 검사로 찾은 암이 원래 예후가 좋은 쪽으로 치우쳐 생존율이 높아 보인다."
+    ],
+    "case_application": "전체 사망률이 같으므로 검사는 사망을 줄이지 못했다. 같은 검사군 안의 비교라 자원자 비뚤림은 아니다. 무작위 배정 시점부터 생존을 세어도 차이가 남아 조기발견 비뚤림만으로는 설명되지 않는다. 결정적 단서는 검사로 찾은 암의 배가시간이 길고 덜 공격적이라는 점이다. 천천히 자라는 암이 검사에 걸리기 쉬운 길이 비뚤림이다."
+   },
+   "source": "Gordis Epidemiology 6th ed (2019), Evaluation of screening programs; 대한예방의학회. 예방의학과 공중보건학 제4판 (2021), 선별검사",
+   "confidence": "high",
+   "tags": [
+    "역학",
+    "선별검사",
+    "비뚤림"
+   ]
+  },
+  {
+   "id": "2026-12-30-23",
+   "area": "의학총론",
+   "subject": "예방의학",
+   "subsubject": "산업보건",
+   "concept_key": "dichloromethane.metabolic_carbon_monoxide",
+   "type": "mechanism",
+   "level": "hard",
+   "format": "case",
+   "stem": "38세 남자가 환기가 잘 안 되는 작업장에서 오래된 가구의 페인트를 벗기는 박리제를 하루 종일 쓴 뒤 두통, 어지럼, 가슴 답답함으로 왔다. 담배를 피우지 않는다. 작업장에 연소 기구나 엔진은 없었다. 동맥혈 carboxyhemoglobin(COHb)은 14%이다. 작업을 멈추고 산소를 주었는데도 COHb가 일산화탄소를 직접 들이마셨을 때보다 천천히 떨어졌다. 이 소견을 가장 잘 설명하는 기전은?",
+   "options": [
+    "흡수된 용제가 간에서 일산화탄소로 대사된다",
+    "흡수된 물질이 헤모글로빈 철을 3가로 산화시킨다",
+    "흡수된 물질이 시토크롬 산화효소를 억제한다",
+    "흡수된 용제가 말초신경 축삭을 변성시킨다",
+    "흡수된 물질이 아세틸콜린에스터분해효소를 억제한다"
+   ],
+   "answer": 1,
+   "distractor_for": [
+    null,
+    "Aniline·nitrobenzene 노출 뒤 청색증이 있고 산소포화도가 낮게 나오는 메트헤모글로빈혈증",
+    "시안화물이나 황화수소 노출 뒤 의식 소실과 젖산 산증",
+    "n-hexane 노출 뒤 생기는 대칭성 말초신경병증",
+    "유기인계 농약 노출 뒤 축동·분비 과다·서맥"
+   ],
+   "explanation": {
+    "background": "페인트 박리제에 흔히 들어 있던 dichloromethane(염화메틸렌, methylene chloride)은 휘발성이 강한 용제다. 숨으로 들어와 지방 조직에 녹아 쌓인다. 간의 CYP2E1이 이를 대사하면 일산화탄소가 만들어진다. 일산화탄소는 산소보다 200배 넘게 헤모글로빈에 잘 붙어 COHb를 만들고, 조직에 산소가 가지 못하게 한다. 그래서 불이나 엔진이 없는 곳에서도 일산화탄소 중독이 생긴다. 노출을 멈춰도 몸에 쌓인 용제가 계속 대사되어 일산화탄소가 새로 생긴다. 그래서 COHb가 일산화탄소를 직접 마셨을 때보다 늦게 오르고 늦게 떨어진다. 용제 자체도 중추신경을 억제한다. 치료는 노출 중단과 고농도 산소이고, 심하면 고압산소를 고려한다.",
+    "options_analysis": [
+     "① 정답. Dichloromethane이 간 CYP2E1에서 일산화탄소로 대사된다. 몸에 쌓인 용제가 계속 대사되어 COHb가 천천히 떨어진다.",
+     "② 메트헤모글로빈혈증의 기전이다. 이때 오르는 것은 COHb가 아니라 메트헤모글로빈이다.",
+     "③ 시안화물·황화수소의 기전이다. 세포가 산소를 쓰지 못하지만 COHb는 오르지 않는다.",
+     "④ n-hexane(대사체 2,5-hexanedione)의 기전이다. 수주–수개월에 걸친 말초신경병증을 만들고 COHb와는 관계없다.",
+     "⑤ 유기인계 농약의 기전이다. 콜린성 증상(축동, 침·땀 과다, 서맥)이 나타난다."
+    ],
+    "case_application": "담배를 피우지 않고 연소원이 없는데 COHb가 14%다. 외부 일산화탄소가 아니라 몸 안에서 일산화탄소가 만들어졌다는 뜻이다. 페인트 박리제와 노출 중단 뒤에도 천천히 떨어지는 COHb가 dichloromethane의 간 대사로 이어진다."
+   },
+   "source": "Goldfrank's Toxicologic Emergencies 11th ed (2019), Hydrocarbons and Carbon Monoxide; 대한예방의학회. 예방의학과 공중보건학 제4판 (2021), 산업보건",
+   "confidence": "high",
+   "tags": [
+    "산업보건",
+    "유기용제",
+    "일산화탄소"
+   ]
+  },
+  {
+   "id": "2026-12-30-24",
+   "area": "의학각론",
+   "subject": "내과",
+   "subsubject": "혈액종양",
+   "concept_key": "acquired_hemophilia_a.bypassing_agent_rfviia",
+   "type": "first_line_tx",
+   "level": "hard",
+   "format": "case",
+   "stem": "76세 남자가 2주 전부터 팔과 허벅지에 넓은 멍이 생기고, 어제 넘어진 뒤 오른쪽 허벅지가 붓고 아파서 왔다. 과거 출혈 병력이나 가족력은 없다. 항응고제나 항혈소판제는 먹지 않는다. 혈압 102/64 mmHg, 맥박 108회/분. 혈색소 7.1 g/dL(1주 전 11.8), 혈소판 245,000/µL. PT 12.1초(정상), aPTT 78초(정상 25–35). 정상 혈장과 1:1로 섞은 직후 aPTT는 거의 교정되었으나 37°C에서 2시간 배양한 뒤에는 다시 길어졌다. 제8인자 활성 2%, 제8인자 억제인자 24 BU/mL이고 lupus anticoagulant는 음성이다. CT에서 대퇴부 근육 안에 큰 혈종이 있다. 적혈구 수혈과 함께 지혈을 위해 투여할 것으로 가장 적절한 것은?",
+   "options": [
+    "인간 제8인자 농축제",
+    "재조합 활성 제7인자",
+    "Desmopressin",
+    "Vitamin K",
+    "Protamine"
+   ],
+   "answer": 2,
+   "distractor_for": [
+    "억제인자가 없는 선천성 혈우병 A의 출혈",
+    null,
+    "경증 혈우병 A나 1형 von Willebrand병의 가벼운 출혈",
+    "Vitamin K 결핍이나 warfarin으로 PT가 연장된 출혈",
+    "Heparin 과량으로 aPTT가 연장된 출혈"
+   ],
+   "explanation": {
+    "background": "후천성 혈우병 A(acquired hemophilia A)는 출혈 병력이 없던 사람이 자기 제8인자에 대한 자가항체(억제인자)를 만들어 생기는 병이다. 노인과 산후 여성에게 많고 절반쯤은 원인을 찾지 못한다. 나머지는 자가면역질환, 암, 약물과 관련된다. 선천성 혈우병과 달리 관절보다 피부·근육·점막에 크게 출혈한다. 검사에서는 PT는 정상이고 aPTT만 길다. 정상 혈장을 섞으면 처음에는 교정되다가 37°C에서 배양하면 다시 길어진다. 제8인자 억제 항체가 시간과 온도에 따라 천천히 작용하기 때문이다. 치료는 두 가지를 동시에 한다. 첫째, 지혈은 제8인자를 건너뛰어 응고를 진행시키는 우회 약제(재조합 활성 제7인자, 활성 프로트롬빈 복합체 농축제)나 재조합 돼지 제8인자로 한다. 인간 제8인자를 넣으면 억제인자에 바로 중화된다. 둘째, 항체를 없애기 위해 corticosteroid를 단독 또는 cyclophosphamide·rituximab과 함께 쓴다.",
+    "options_analysis": [
+     "① 억제인자가 없는 선천성 혈우병 A의 치료다. 억제인자가 24 BU/mL로 높아 넣은 제8인자가 바로 중화된다.",
+     "② 정답. 제8인자를 거치지 않고 조직인자 경로로 트롬빈을 만든다. 억제인자가 있는 혈우병의 대표적 우회 약제다.",
+     "③ 혈관내피에 저장된 von Willebrand 인자와 제8인자를 내보낸다. 경증 혈우병 A나 1형 von Willebrand병에 쓴다. 억제인자가 있으면 나온 제8인자도 중화되어 큰 출혈을 멈추지 못한다.",
+     "④ 간에서 제2·7·9·10인자를 만들게 돕는다. PT가 정상인 이 환자에게는 효과가 없다.",
+     "⑤ Heparin을 중화한다. 이 환자는 heparin을 쓰지 않았고 혼합검사 양상이 억제인자를 가리킨다."
+    ],
+    "case_application": "출혈 병력이 없던 노인에게 넓은 피부·근육 출혈이 새로 생겼다. PT는 정상이고 aPTT만 길며, 혼합검사는 배양 뒤 다시 길어지는 시간 의존 억제 양상이다. 제8인자 2%에 억제인자 24 BU/mL, lupus anticoagulant 음성이다. 후천성 혈우병 A다. 큰 근육 출혈로 혈색소가 떨어졌으므로 우회 약제인 재조합 활성 제7인자로 지혈하고, 면역억제 치료를 함께 시작한다."
+   },
+   "source": "Tiede A et al. International recommendations on the diagnosis and treatment of acquired hemophilia A (Haematologica 2020); Kruse-Jarres R et al. Acquired hemophilia A: updated review of evidence and treatment guidance (Am J Hematol 2017)",
+   "confidence": "high",
+   "tags": [
+    "혈액",
+    "응고",
+    "혼합검사"
+   ]
+  },
+  {
+   "id": "2026-12-30-25",
+   "area": "의학각론",
+   "subject": "내과",
+   "subsubject": "알레르기",
+   "concept_key": "egpa.diagnosis_asthma_mononeuritis_eosinophilia",
+   "type": "diagnosis",
+   "level": "hard",
+   "format": "case",
+   "stem": "48세 여자가 3주 전부터 오른발이 처지고 왼손 새끼손가락 쪽 감각이 둔해져 왔다. 5년 전 성인에서 천식을 처음 진단받아 흡입 corticosteroid를 쓰고 있고, 2년 전 비용종 수술을 받았다. 최근 열과 체중 감소가 있다. 다리에 만지면 도드라지는 자색반이 있다. 백혈구 13,500/µL(호산구 28%), 혈청 IgE가 높다. 소변검사에서 적혈구 5–10/HPF, 단백 1+. MPO-ANCA가 양성이다. 흉부 CT에서 위치가 바뀌는 간유리음영이 보인다. 신경전도검사는 다발홑신경병증 양상이다. 가장 가능성이 높은 진단은?",
+   "options": [
+    "알레르기기관지폐아스페르길루스증",
+    "만성 호산구폐렴",
+    "호산구육아종증다발혈관염",
+    "육아종증다발혈관염",
+    "특발성 과호산구증후군"
+   ],
+   "answer": 3,
+   "distractor_for": [
+    "천식 환자에서 중심성 기관지확장증과 Aspergillus 특이 IgE·총 IgE 상승이 있을 때",
+    "폐 바깥쪽 침윤과 말초혈액 호산구 증가가 있고 혈관염 증상이 없을 때",
+    null,
+    "PR3-ANCA 양성이고 상기도 괴사성 육아종, 폐 공동, 사구체신염이 있을 때",
+    "천식·혈관염 없이 호산구 1,500/µL 이상이 지속되고 장기 침범이 있을 때"
+   ],
+   "explanation": {
+    "background": "호산구육아종증다발혈관염(eosinophilic granulomatosis with polyangiitis, EGPA)은 천식·알레르기 바탕 위에 호산구 증가와 소혈관 혈관염이 생기는 병이다. 예전 이름은 Churg-Strauss 증후군이다. 대개 세 단계로 진행한다. 먼저 성인 발병 천식과 비부비동염·비용종이 생기고, 이어 혈액·조직 호산구가 늘며, 마지막으로 혈관염이 나타난다. 혈관염은 말초신경을 먹여 살리는 작은 혈관을 막아 신경이 하나씩 떨어져 나가는 다발홑신경병증(발 처짐, 손 감각 저하)을 만든다. 피부의 촉지되는 자반, 사구체신염, 심근 침범도 생긴다. ANCA는 약 40%에서 양성이고 대부분 MPO-ANCA다. 2022 ACR/EULAR 분류기준은 폐쇄성 기도질환, 비용종, 다발홑신경염, 호산구 1,000/µL 이상에 점수를 주고, PR3-ANCA 양성과 혈뇨에는 점수를 뺀다. 심장 침범이 예후를 가장 크게 좌우하므로 진단하면 심장 평가를 한다.",
+    "options_analysis": [
+     "① 천식 환자에게 호산구 증가와 IgE 상승을 만든다. 하지만 중심성 기관지확장증이 특징이고 다발홑신경병증이나 촉지되는 자반 같은 혈관염 증상은 없다.",
+     "② 호산구가 폐에 침윤하는 병이다. 천식이 동반될 수 있으나 신경·피부·신장의 혈관염은 생기지 않는다.",
+     "③ 정답. 성인 발병 천식, 비용종, 호산구 28%(약 3,800/µL), 다발홑신경병증, 촉지되는 자반, 혈뇨·단백뇨, 이동성 폐 침윤, MPO-ANCA 양성이 모두 맞는다.",
+     "④ 괴사성 육아종성 혈관염이지만 천식과 호산구 증가가 없다. 주로 PR3-ANCA(c-ANCA)가 양성이다.",
+     "⑤ 호산구가 1,500/µL 넘게 지속되며 장기를 침범한다. 천식·비용종 같은 알레르기 배경이 없고 ANCA 양성 혈관염도 없다."
+    ],
+    "case_application": "성인 발병 천식과 비용종이라는 알레르기 바탕 위에 호산구가 크게 늘었다. 여기에 다발홑신경병증, 촉지되는 자반, 혈뇨·단백뇨처럼 소혈관 혈관염의 증거가 더해졌고 MPO-ANCA가 양성이다. 세 단계가 모두 갖춰진 EGPA다."
+   },
+   "source": "Grayson PC et al. 2022 American College of Rheumatology/European Alliance of Associations for Rheumatology classification criteria for eosinophilic granulomatosis with polyangiitis (Ann Rheum Dis 2022); Hellmich B et al. EULAR recommendations for the management of ANCA-associated vasculitis: 2022 update (Ann Rheum Dis 2024)",
+   "confidence": "high",
+   "tags": [
+    "알레르기",
+    "혈관염",
+    "호산구"
+   ]
+  },
+  {
+   "id": "2026-12-30-26",
+   "area": "의학각론",
+   "subject": "내과",
+   "subsubject": "순환기",
+   "concept_key": "brugada_syndrome.arrhythmic_syncope_icd",
+   "type": "next_step",
+   "level": "hard",
+   "format": "case",
+   "stem": "34세 남자가 밤에 자다가 숨을 헐떡이며 의식을 잃었다가 1분쯤 뒤 깨어났다는 아내의 말을 듣고 왔다. 전구 증상이나 소변 실금은 없었다. 형이 40세에 자던 중 갑자기 사망했다. 진찰과 심장초음파는 정상이고 전해질과 troponin도 정상이다. 열은 없고 복용 중인 약은 없다. 표준 위치에서 찍은 12유도 심전도는 다음과 같다(그림 1). 가장 적절한 치료는?",
+   "options": [
+    "β차단제 복용",
+    "부전도로 고주파 도자절제술",
+    "Flecainide 복용",
+    "영구 심박조율기 삽입",
+    "삽입형 제세동기 삽입"
+   ],
+   "answer": 5,
+   "distractor_for": [
+    "운동이나 감정 흥분 중 실신하는 선천성 QT연장증후군 1형",
+    "델타파가 있고 빈맥 발작이 반복되는 WPW 증후군",
+    "구조적 심질환이 없는 발작성 심방세동의 리듬 조절",
+    "증상이 있는 고도 방실차단이나 동기능부전",
+    null
+   ],
+   "explanation": {
+    "background": "Brugada 증후군은 심근의 나트륨 통로 기능이 떨어지는 유전 질환이다. 가장 흔한 원인 유전자는 SCN5A이고, 동아시아 젊은 남성에게 많다. 우심실 유출로 바깥층에서 활동전위가 일찍 꺼지면서 층 사이에 전압 차가 생긴다. 이것이 심전도에서 V1–V2의 아래로 둥글게 내려오는 coved형 ST 상승과 음성 T파(제1형)로 나타난다. 이 전압 차가 재진입을 일으켜 다형 심실빈맥·심실세동이 생긴다. 미주신경 긴장이 높은 밤이나 잠잘 때, 열이 날 때 잘 생긴다. 자연 발생 제1형 심전도에 부정맥성 실신이 있으면 돌연사 위험이 높아 삽입형 제세동기(ICD)를 넣는다. 나트륨 통로 차단제(flecainide 등), 열, 과음은 부정맥을 유발하므로 피한다.",
+    "options_analysis": [
+     "① 교감신경 자극으로 부정맥이 생기는 QT연장증후군 1형의 1차 치료다. Brugada 증후군의 돌연사는 막지 못한다.",
+     "② 부전도로를 끊어 WPW 증후군을 완치한다. 이 심전도에는 짧은 PR과 델타파가 없다.",
+     "③ 나트륨 통로 차단제다. Brugada 양상을 악화시키고 심실세동을 유발할 수 있어 금기다. 구조적 심질환 없는 심방세동에는 쓴다.",
+     "④ 서맥성 부정맥의 치료다. 이 환자의 위험은 빠른 심실성 부정맥이라 심박조율기로 막을 수 없다.",
+     "⑤ 정답. 자연 발생 제1형 Brugada 심전도와 부정맥성 실신, 돌연사 가족력이 있다. 심실세동을 전기충격으로 끝낼 수 있는 ICD를 넣는다."
+    ],
+    "case_application": "그림에서 V1·V2에 J점이 2 mm 이상 올라가고 아래로 둥글게 내려오는 coved형 ST 상승과 음성 T파가 보인다. 표준 위치에서 약물 유발 없이 보인 제1형 Brugada 양상이다. 전구 증상 없이 잠자다 생긴 실신은 부정맥성 실신을 시사하고, 형의 수면 중 돌연사가 있다. 심장 구조와 전해질은 정상이고 열과 약물 유발 요인도 없다. 돌연사를 막기 위해 ICD를 넣는다."
+   },
+   "source": "Zeppenfeld K et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death (Eur Heart J 2022)",
+   "confidence": "high",
+   "tags": [
+    "순환기",
+    "돌연사",
+    "심전도"
+   ],
+   "images": [
+    {
+     "file": "img/2026-12-30-26-1.jpg",
+     "finding": "V1·V2에서 J점이 올라가고 아래로 둥글게 내려오는 coved형 ST 상승과 이어지는 음성 T파가 보인다(제1형 Brugada 양상). PR 간격이 약간 길고 하벽·측벽 유도의 S파가 넓다.",
+     "credit": "P.G. Postema, CardioNetworks ECGpedia (Wikimedia Commons)",
+     "license": "CC BY-SA 3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Brugada_syndrome_type1_example3_(CardioNetworks_ECGpedia).png"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-27",
+   "area": "의학각론",
+   "subject": "외과",
+   "subsubject": "상부위장관",
+   "concept_key": "gastrointestinal_stromal_tumor.high_risk_adjuvant_imatinib_3y",
+   "type": "first_line_tx",
+   "level": "hard",
+   "format": "case",
+   "stem": "59세 남자가 위 체부에 생긴 12 cm 종양을 개복 쐐기절제술로 완전히 절제했다(R0, 종양 파열 없음). 병리검사에서 방추세포종양이고 KIT(CD117)와 DOG1이 양성이며 유사분열은 12개/5 mm²이다. 유전자 검사에서 KIT exon 11 결손 돌연변이가 나왔다. 수술 뒤 CT에서 남은 병변이나 전이는 없다. 가장 적절한 다음 치료는?",
+   "options": [
+    "Imatinib 3년 보조요법",
+    "Imatinib 진행 시까지 지속 투여",
+    "Sunitinib 투여",
+    "6개월마다 CT 추적 관찰",
+    "Avapritinib 투여"
+   ],
+   "answer": 1,
+   "distractor_for": [
+    null,
+    "절제할 수 없거나 전이된 GIST",
+    "Imatinib 치료 중 진행한 전이성 GIST의 2차 치료",
+    "완전 절제된 초저위험·저위험 GIST",
+    "PDGFRA exon 18 D842V 변이가 있는 절제 불가능·전이성 GIST"
+   ],
+   "explanation": {
+    "background": "위장관기질종양(gastrointestinal stromal tumor, GIST)은 장의 움직임을 조절하는 Cajal 사이질세포에서 생기는 육종이다. 대부분 KIT나 PDGFRA 유전자의 활성 돌연변이로 신호가 계속 켜져 자란다. 그래서 면역염색에서 KIT(CD117)와 DOG1이 양성이다. 국소 GIST는 수술로 완전 절제하고, 재발 위험을 크기, 유사분열 수, 위치, 종양 파열로 나눈다. 크기 10 cm 초과나 유사분열 5/5 mm² 초과는 고위험이다. 고위험이면 KIT 신호를 막는 imatinib을 보조요법으로 3년 쓴다. 1년보다 3년이 재발과 사망을 줄였다(SSG XVIII 연구). 돌연변이 종류도 본다. KIT exon 11 변이는 imatinib에 잘 반응하고, PDGFRA D842V 변이는 imatinib에 듣지 않아 보조요법을 하지 않는다.",
+    "options_analysis": [
+     "① 정답. 12 cm, 유사분열 12개/5 mm²인 고위험 GIST이고 imatinib에 잘 듣는 KIT exon 11 변이다. 완전 절제 뒤 imatinib 보조요법을 3년 한다.",
+     "② 절제할 수 없거나 전이된 GIST는 imatinib을 끊으면 진행하므로 진행할 때까지 계속 쓴다. 완전 절제된 이 환자에게는 기간이 정해진 보조요법을 쓴다.",
+     "③ Imatinib에 진행한 전이성 GIST의 2차 약이다.",
+     "④ 재발 위험이 낮은 초저위험·저위험 GIST는 절제 뒤 추적만 한다. 이 환자는 고위험이다.",
+     "⑤ Imatinib에 듣지 않는 PDGFRA D842V 변이의 절제 불가능·전이성 GIST에 쓴다. 이 환자는 KIT exon 11 변이다."
+    ],
+    "case_application": "종양이 10 cm보다 크고 유사분열이 5개/5 mm²를 넘어 고위험이다. 완전 절제되었고 전이가 없다. KIT exon 11 결손 변이는 imatinib에 잘 반응한다. 따라서 imatinib 보조요법을 3년 쓴다."
+   },
+   "source": "Casali PG et al. Gastrointestinal stromal tumours: ESMO–EURACAN–GENTURIS Clinical Practice Guidelines for diagnosis, treatment and follow-up (Ann Oncol 2022); Joensuu H et al. One vs three years of adjuvant imatinib for operable GIST (JAMA 2012)",
+   "confidence": "high",
+   "tags": [
+    "외과",
+    "GIST",
+    "보조요법"
+   ]
+  },
+  {
+   "id": "2026-12-30-28",
+   "area": "의학각론",
+   "subject": "소아청소년과",
+   "subsubject": "신생아",
+   "concept_key": "classic_galactosemia.neonatal_e_coli_sepsis_cataract",
+   "type": "diagnosis",
+   "level": "hard",
+   "format": "case",
+   "stem": "생후 8일 된 여아가 먹은 뒤 토하고 처지며 노래져서 왔다. 모유만 먹이고 있다. 체중은 출생 때보다 12% 줄었다. 간이 늑골 아래 4 cm 만져진다. 총빌리루빈 16 mg/dL(직접 4.2), AST 180 IU/L, ALT 150 IU/L, PT가 길고 혈당은 48 mg/dL이다. 혈액배양에서 Escherichia coli가 자랐다. 세극등 검사에서 양쪽 수정체에 기름방울 모양의 혼탁이 있다. 소변의 환원당 검사는 양성이지만 포도당 산화효소 검사는 음성이다. 가장 가능성이 높은 진단은?",
+   "options": [
+    "모유수유 황달",
+    "선천성 거대세포바이러스 감염",
+    "티로신혈증 1형",
+    "고전적 갈락토스혈증",
+    "유전성 과당불내성"
+   ],
+   "answer": 4,
+   "distractor_for": [
+    "생후 1주 이후 간접빌리루빈만 오르고 아기가 잘 먹고 잘 크는 경우",
+    "소두증, 뇌실주위 석회화, 점상출혈, 감각신경성 난청이 있는 신생아",
+    "간부전과 신세뇨관 기능장애가 있고 혈액·소변 succinylacetone이 증가한 영아",
+    null,
+    "이유식으로 과일이나 설탕을 먹기 시작한 뒤 구토·저혈당이 생긴 영아"
+   ],
+   "explanation": {
+    "background": "젖당(lactose)은 포도당과 갈락토스로 나뉜다. 갈락토스는 세 효소를 거쳐 포도당으로 바뀐다. 고전적 갈락토스혈증(classic galactosemia)은 두 번째 효소인 galactose-1-phosphate uridyltransferase(GALT)가 없는 상염색체 열성 질환이다. 모유나 분유를 먹기 시작하면 galactose-1-phosphate가 간·신장·뇌에 쌓여 세포를 망가뜨린다. 생후 며칠 안에 구토, 처짐, 황달, 간비대, 응고장애, 저혈당이 생긴다. 남는 갈락토스는 수정체에서 galactitol로 바뀌어 물을 끌어들이고 백내장을 만든다. 쌓인 대사물이 호중구 기능을 떨어뜨려 E. coli 패혈증이 잘 생긴다. 소변에 갈락토스가 나오면 환원당 검사는 양성이지만, 포도당에만 반응하는 포도당 산화효소 검사는 음성이다. 의심되면 확진을 기다리지 않고 젖당이 없는 분유로 바꾼다.",
+    "options_analysis": [
+     "① 잘 먹고 잘 크는 아기에게 간접빌리루빈만 오른다. 간비대, 직접빌리루빈 상승, 응고장애, 백내장, 패혈증은 설명하지 못한다.",
+     "② 간비대와 황달은 생길 수 있다. 하지만 소두증·뇌 석회화·점상출혈이 특징이고 소변 환원당 양성과 E. coli 패혈증과는 연결되지 않는다.",
+     "③ 간부전을 일으키지만 대개 몇 주–몇 달 뒤 나타나고 신세뇨관 기능장애가 함께 있다. 진단 표지는 succinylacetone이다.",
+     "④ 정답. 젖당을 먹기 시작한 뒤의 구토, 간기능 장애, 응고장애, 저혈당, E. coli 패혈증, 기름방울 백내장, 포도당 아닌 환원당이 모두 갈락토스 대사 이상을 가리킨다.",
+     "⑤ 과당(과일, 설탕)을 먹기 시작해야 증상이 생긴다. 모유만 먹는 생후 8일 아기는 과당에 노출되지 않는다."
+    ],
+    "case_application": "모유(젖당)를 먹기 시작한 뒤 생후 1주에 간기능 장애, 직접빌리루빈 상승, 응고장애, 저혈당이 생겼다. 여기에 E. coli 패혈증과 기름방울 모양 백내장이 더해졌다. 소변에 포도당이 아닌 환원당이 나온다. 이 조합은 고전적 갈락토스혈증이다. 즉시 젖당이 없는 분유로 바꾸고 GALT 효소 활성으로 확진한다."
+   },
+   "source": "Welling L et al. International clinical guideline for the management of classical galactosemia (J Inherit Metab Dis 2017); Nelson Textbook of Pediatrics 22nd ed (2024), Defects in Galactose Metabolism",
+   "confidence": "high",
+   "tags": [
+    "소아",
+    "대사질환",
+    "신생아황달"
+   ]
+  },
+  {
+   "id": "2026-12-30-29",
+   "area": "의학각론",
+   "subject": "산부인과",
+   "subsubject": "부인종양",
+   "concept_key": "atypical_endometrial_hyperplasia.fertility_sparing_lng_ius",
+   "type": "first_line_tx",
+   "level": "hard",
+   "format": "case",
+   "stem": "31세 여자가 1년 전부터 월경이 불규칙하고 길게 이어져 왔다. 체질량지수 34 kg/m²이다. 출산 경험이 없고 앞으로 임신을 원한다. 자궁내막 생검에서 비정형 자궁내막증식증(자궁내막 상피내종양)이 나왔다. 자궁경 하 소파술로 다시 검사했는데 같은 소견이고 암은 없었다. 골반 MRI에서 근층 침범이나 자궁 밖 병변은 없다. 가장 적절한 치료는?",
+   "options": [
+    "복강경 전자궁절제술, 양측 난소는 보존",
+    "LNG-IUS 삽입, 3–6개월마다 내막 생검",
+    "복합경구피임약 복용, 증상 변화만 추적",
+    "경과 관찰, 3–6개월마다 내막 생검 추적",
+    "자궁·양측 부속기·골반 림프절 절제술"
+   ],
+   "answer": 2,
+   "distractor_for": [
+    "출산을 마쳤거나 임신을 원하지 않는 비정형 자궁내막증식증의 표준 치료",
+    null,
+    "임신 계획이 없는 다낭난소증후군 여성의 월경 조절과 자궁내막 보호",
+    "위험인자를 교정할 수 있는 비정형 없는 자궁내막증식증",
+    "자궁내막양 자궁내막암의 병기 결정 수술"
+   ],
+   "explanation": {
+    "background": "자궁내막은 에스트로겐이 자라게 하고 프로게스테론이 성숙시켜 떨어져 나가게 한다. 비만(지방조직이 에스트로겐을 만듦)이나 무배란이 오래가면 프로게스테론 없이 에스트로겐만 작용해 내막이 계속 자란다. 세포 모양까지 변한 비정형 자궁내막증식증(자궁내막 상피내종양, EIN)은 암 전 단계다. 진단 당시 이미 암이 숨어 있는 경우도 많다. 표준 치료는 전자궁절제술이다. 임신을 원하는 젊은 여성은 암을 최대한 배제한 뒤 프로게스틴으로 내막을 되돌리는 보존 치료를 할 수 있다. 자궁 안에서 levonorgestrel을 직접 내는 자궁내장치(LNG-IUS)가 경구 프로게스틴보다 퇴행률이 높다. 치료 중에는 3–6개월마다 내막 생검으로 반응을 확인하고, 퇴행하면 임신을 시도하며, 출산을 마치면 자궁절제술을 권한다. 체중 감량도 함께 한다.",
+    "options_analysis": [
+     "① 표준 치료지만 임신을 원하는 이 환자에게는 맞지 않는다. 출산을 마쳤거나 임신을 원하지 않을 때 한다.",
+     "② 정답. 암을 배제한 임신 희망 환자의 보존 치료다. 자궁 안 levonorgestrel이 내막을 퇴행시키고, 3–6개월마다 생검으로 반응을 확인한다.",
+     "③ 다낭난소증후군의 월경 조절과 내막 보호에 쓴다. 비정형 증식증을 되돌리는 치료로는 부족하고 생검 추적도 없다.",
+     "④ 비정형이 없고 위험인자를 교정할 수 있는 증식증은 지켜볼 수 있다. 비정형 증식증은 암으로 진행하거나 이미 암이 숨어 있을 수 있어 치료 없이 두지 않는다.",
+     "⑤ 자궁내막암의 병기 결정 수술이다. 이 환자는 암이 없고 임신을 원한다."
+    ],
+    "case_application": "비만과 무배란으로 에스트로겐에 계속 노출된 젊은 여성에게 비정형 자궁내막증식증이 확인되었다. 소파술 재검과 MRI로 암과 근층 침범을 배제했다. 출산 경험이 없고 임신을 원한다. 자궁을 보존하는 치료로 levonorgestrel 자궁내장치(LNG-IUS)를 넣고 3–6개월마다 내막 생검을 한다."
+   },
+   "source": "ACOG Clinical Consensus No. 5: Management of Endometrial Intraepithelial Neoplasia or Atypical Endometrial Hyperplasia (Obstet Gynecol 2023); RCOG/BSGE Green-top Guideline No. 67: Management of Endometrial Hyperplasia (2016)",
+   "confidence": "high",
+   "tags": [
+    "부인종양",
+    "자궁내막",
+    "가임력보존"
+   ]
+  },
+  {
+   "id": "2026-12-30-30",
+   "area": "의학각론",
+   "subject": "정신건강의학과",
+   "subsubject": "신경인지장애",
+   "concept_key": "dementia_with_lewy_bodies.cholinesterase_inhibitor",
+   "type": "first_line_tx",
+   "level": "hard",
+   "format": "case",
+   "stem": "74세 남자가 1년 전부터 기억력과 주의력이 나빠졌는데 하루 중에도 좋았다 나빴다 한다. 방 안에 아이들이 앉아 있는 모습이 생생하게 보인다고 한다. 몇 년 전부터 자면서 소리를 지르고 팔다리를 휘두른다. 진찰에서 가벼운 서동과 경축이 있고 안정 시 떨림은 없다. 2주 전 다른 병원에서 환시 때문에 haloperidol을 처방받은 뒤 몸이 심하게 굳고 넘어졌다. 혈액검사와 뇌 MRI에서 특이 소견은 없다. Haloperidol을 끊은 뒤 인지 저하와 환시에 대해 시작할 약으로 가장 적절한 것은?",
+   "options": [
+    "Risperidone",
+    "Levodopa/carbidopa",
+    "Memantine",
+    "Rivastigmine",
+    "Lorazepam"
+   ],
+   "answer": 4,
+   "distractor_for": [
+    "조현병 같은 일차 정신병의 양성 증상",
+    "안정 시 떨림과 서동이 뚜렷해 일상생활에 지장이 있는 파킨슨병의 운동 증상",
+    "중등도–고도 Alzheimer병, 또는 cholinesterase 억제제를 견디지 못하는 Lewy소체 치매",
+    null,
+    "알코올 금단 섬망이나 긴장증"
+   ],
+   "explanation": {
+    "background": "Lewy소체 치매(dementia with Lewy bodies)는 α-synuclein 덩어리(Lewy소체)가 대뇌 피질과 뇌간에 쌓이는 병이다. 핵심 특징은 네 가지다. 하루에도 오락가락하는 인지 기능, 사람·동물이 생생하게 보이는 환시, 렘수면행동장애(꿈을 행동으로 옮김), 파킨슨증이다. 이 병은 아세틸콜린 신경세포가 Alzheimer병보다 더 많이 망가진다. 그래서 cholinesterase 억제제(donepezil, rivastigmine)가 인지 기능뿐 아니라 환시와 오락가락하는 증상에도 잘 듣는다. 반대로 도파민 신경도 망가져 있어서 haloperidol 같은 도파민 차단제에 매우 예민하다. 심한 경축, 낙상, 신경이완제 악성증후군, 사망까지 생길 수 있다. 이를 항정신병약 과민성이라 하며 진단을 뒷받침하는 소견이기도 하다.",
+    "options_analysis": [
+     "① 도파민 D2 차단제다. Lewy소체 치매에서는 haloperidol처럼 심한 과민 반응(경축, 낙상, 신경이완제 악성증후군)을 일으킬 수 있어 피한다.",
+     "② 파킨슨병의 운동 증상 치료다. 이 환자의 파킨슨증은 가볍고, levodopa는 환시를 악화시킬 수 있다.",
+     "③ NMDA 수용체 길항제다. 중등도–고도 Alzheimer병에 쓰고, Lewy소체 치매에서는 cholinesterase 억제제를 견디지 못할 때 고려한다.",
+     "④ 정답. Cholinesterase 억제제는 Lewy소체 치매의 인지 저하와 환시, 변동성을 함께 개선하는 1차 약이다.",
+     "⑤ 알코올 금단 섬망이나 긴장증에 쓴다. 노인 치매 환자에서는 혼동과 낙상을 늘린다."
+    ],
+    "case_application": "오락가락하는 인지 기능, 생생한 환시, 렘수면행동장애, 가벼운 파킨슨증이 모두 있다. Haloperidol 뒤 심한 경축과 낙상은 항정신병약 과민성이다. 혈액검사와 MRI가 정상이라 다른 원인은 배제된다. Lewy소체 치매이고 인지 저하와 환시에 cholinesterase 억제제인 rivastigmine을 쓴다."
+   },
+   "source": "McKeith IG et al. Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium (Neurology 2017); NICE Guideline NG97: Dementia: assessment, management and support (2018)",
+   "confidence": "high",
+   "tags": [
+    "정신과",
+    "치매",
+    "항정신병약과민성"
+   ]
+  }
+ ]
+}

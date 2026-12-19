@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -1900,6 +1900,156 @@
    "date": "2026-12-29",
    "id": "2026-12-29-30",
    "subject": "안과"
+  },
+  "emergency_transfer.medical_record_copy_without_delay": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-01",
+   "subject": "보건의약관계법규"
+  },
+  "logistic_regression.binary_outcome_adjusted_odds_ratio": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-02",
+   "subject": "예방의학"
+  },
+  "perinatal_hepatitis_b.hbig_vaccine_within_12h": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-03",
+   "subject": "예방의학"
+  },
+  "immune_thrombocytopenia.adult_corticosteroid_first_line": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-04",
+   "subject": "내과"
+  },
+  "allergic_rhinitis.intranasal_corticosteroid_first_line": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-05",
+   "subject": "내과"
+  },
+  "ventricular_fibrillation.immediate_defibrillation": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-06",
+   "subject": "내과"
+  },
+  "pelvic_fracture.unstable_pelvic_binder": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-07",
+   "subject": "외과"
+  },
+  "mycoplasma_pneumonia.child_macrolide_first_line": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-08",
+   "subject": "소아청소년과"
+  },
+  "complete_hydatidiform_mole.diagnosis_ultrasound": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-09",
+   "subject": "산부인과"
+  },
+  "postpartum_psychosis.emergency_hospitalization": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-10",
+   "subject": "정신건강의학과"
+  },
+  "duty_to_warn.specific_threat_third_party": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-11",
+   "subject": "의료윤리"
+  },
+  "cost_effectiveness_analysis.icer_calculation": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-12",
+   "subject": "예방의학"
+  },
+  "chronic_lymphocytic_leukemia.peripheral_flow_cytometry": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-13",
+   "subject": "내과"
+  },
+  "metastatic_spinal_cord_compression.dexamethasone_urgent_mri": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-14",
+   "subject": "내과"
+  },
+  "allopurinol_hypersensitivity.hla_b5801_screening": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-15",
+   "subject": "내과"
+  },
+  "vasospastic_angina.calcium_channel_blocker": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-16",
+   "subject": "내과"
+  },
+  "pyogenic_liver_abscess.percutaneous_drainage_antibiotics": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-17",
+   "subject": "외과"
+  },
+  "turner_syndrome.bicuspid_aortic_valve_most_common": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-18",
+   "subject": "소아청소년과"
+  },
+  "uterine_leiomyoma.submucosal_hysteroscopic_myomectomy": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-19",
+   "subject": "산부인과"
+  },
+  "sudden_sensorineural_hearing_loss.systemic_corticosteroid": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-20",
+   "subject": "이비인후과"
+  },
+  "medical_license_disqualification.suspended_sentence_revocation_3y": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-21",
+   "subject": "보건의약관계법규"
+  },
+  "length_time_bias.screening_interval_cancer": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-22",
+   "subject": "예방의학"
+  },
+  "dichloromethane.metabolic_carbon_monoxide": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-23",
+   "subject": "예방의학"
+  },
+  "acquired_hemophilia_a.bypassing_agent_rfviia": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-24",
+   "subject": "내과"
+  },
+  "egpa.diagnosis_asthma_mononeuritis_eosinophilia": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-25",
+   "subject": "내과"
+  },
+  "brugada_syndrome.arrhythmic_syncope_icd": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-26",
+   "subject": "내과"
+  },
+  "gastrointestinal_stromal_tumor.high_risk_adjuvant_imatinib_3y": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-27",
+   "subject": "외과"
+  },
+  "classic_galactosemia.neonatal_e_coli_sepsis_cataract": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-28",
+   "subject": "소아청소년과"
+  },
+  "atypical_endometrial_hyperplasia.fertility_sparing_lng_ius": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-29",
+   "subject": "산부인과"
+  },
+  "dementia_with_lewy_bodies.cholinesterase_inhibitor": {
+   "date": "2026-12-30",
+   "id": "2026-12-30-30",
+   "subject": "정신건강의학과"
   }
  }
 }
