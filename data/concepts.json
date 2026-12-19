@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -2049,6 +2049,156 @@
   "dementia_with_lewy_bodies.cholinesterase_inhibitor": {
    "date": "2026-12-30",
    "id": "2026-12-30-30",
+   "subject": "정신건강의학과"
+  },
+  "life_sustaining_treatment.basic_care_oxygen_must_continue": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-01",
+   "subject": "보건의약관계법규"
+  },
+  "case_fatality_rate.deaths_among_cases_calculation": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-02",
+   "subject": "예방의학"
+  },
+  "research_participant.withdrawal_anytime_without_penalty": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-03",
+   "subject": "의료윤리"
+  },
+  "lung_abscess.aspiration_ampicillin_sulbactam": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-04",
+   "subject": "내과"
+  },
+  "hepatitis_c.pangenotypic_daa_first_line": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-05",
+   "subject": "내과"
+  },
+  "posterior_urethral_injury.blood_at_meatus_retrograde_urethrogram": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-06",
+   "subject": "외과"
+  },
+  "acute_epiglottitis.secure_airway_in_operating_room": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-07",
+   "subject": "소아청소년과"
+  },
+  "vulvovaginal_candidiasis.pregnancy_topical_azole_7days": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-08",
+   "subject": "산부인과"
+  },
+  "ptsd.trauma_focused_psychotherapy_first_line": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-09",
+   "subject": "정신건강의학과"
+  },
+  "organophosphate_poisoning.atropine_titration": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-10",
+   "subject": "응급의학"
+  },
+  "prescription_inquiry.pharmacist_question_answer_after_emergency": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-11",
+   "subject": "보건의약관계법규"
+  },
+  "hand_arm_vibration_syndrome.vibration_white_finger": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-12",
+   "subject": "예방의학"
+  },
+  "meningococcal_disease.close_contact_chemoprophylaxis": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-13",
+   "subject": "예방의학"
+  },
+  "primary_ciliary_dyskinesia.situs_inversus_kartagener": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-14",
+   "subject": "내과"
+  },
+  "chylothorax.pleural_triglyceride_above_110": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-15",
+   "subject": "내과"
+  },
+  "spontaneous_bacterial_peritonitis.albumin_day1_day3": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-16",
+   "subject": "내과"
+  },
+  "gonococcal_urethritis.ceftriaxone_500mg_single": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-17",
+   "subject": "내과"
+  },
+  "leptospirosis.flooded_paddy_jaundice_pulmonary_hemorrhage": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-18",
+   "subject": "내과"
+  },
+  "hepatic_hemangioma.peripheral_nodular_centripetal_enhancement": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-19",
+   "subject": "외과"
+  },
+  "emergency_contraception.copper_iud_most_effective_day5": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-20",
+   "subject": "산부인과"
+  },
+  "cox_regression.censored_time_to_event_adjusted_hazard_ratio": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-21",
+   "subject": "예방의학"
+  },
+  "moral_hazard.randomized_coinsurance_utilization": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-22",
+   "subject": "의료관리"
+  },
+  "egfr_mutant_nsclc.osimertinib_despite_high_pdl1": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-23",
+   "subject": "내과"
+  },
+  "eosinophilic_esophagitis.ppi_first_line_initial_therapy": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-24",
+   "subject": "내과"
+  },
+  "cryptococcal_meningitis.therapeutic_lumbar_puncture_high_opening_pressure": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-25",
+   "subject": "내과"
+  },
+  "cecal_volvulus.right_colectomy_not_endoscopic": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-26",
+   "subject": "외과"
+  },
+  "constitutional_growth_delay.delayed_bone_age_normal_velocity": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-27",
+   "subject": "소아청소년과"
+  },
+  "iron_poisoning.deferoxamine_shock_acidosis": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-28",
+   "subject": "소아청소년과"
+  },
+  "amniotic_fluid_embolism.sudden_hypoxia_hypotension_dic": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-29",
+   "subject": "산부인과"
+  },
+  "antipsychotic_hyperprolactinemia.switch_to_aripiprazole": {
+   "date": "2026-12-31",
+   "id": "2026-12-31-30",
    "subject": "정신건강의학과"
   }
  }
