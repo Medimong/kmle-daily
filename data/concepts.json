@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "concepts": {
   "anaphylaxis.first_line_tx": {
    "date": "seed",
@@ -1299,6 +1299,156 @@
   "tardive_dyskinesia.vmat2_inhibitor_mechanism": {
    "date": "2026-12-25",
    "id": "2026-12-25-30",
+   "subject": "정신건강의학과"
+  },
+  "patient_information.no_disclosure_without_consent": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-01",
+   "subject": "보건의약관계법규"
+  },
+  "incidence_rate.person_time_denominator": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-02",
+   "subject": "예방의학"
+  },
+  "hand_hygiene.cdiff_spore_soap_water": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-03",
+   "subject": "예방의학"
+  },
+  "complete_av_block.ecg_diagnosis": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-04",
+   "subject": "내과"
+  },
+  "hepatitis_a.igm_anti_hav_diagnosis": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-05",
+   "subject": "내과"
+  },
+  "tetanus.dirty_wound_unknown_vaccine_tig_td": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-06",
+   "subject": "내과"
+  },
+  "necrotizing_fasciitis.emergent_debridement": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-07",
+   "subject": "외과"
+  },
+  "neonatal_resuscitation.apnea_ppv": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-08",
+   "subject": "소아청소년과"
+  },
+  "menopausal_hormone_therapy.unopposed_estrogen_endometrial_cancer": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-09",
+   "subject": "산부인과"
+  },
+  "bipolar_i_disorder.manic_episode_with_psychosis": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-10",
+   "subject": "정신건강의학과"
+  },
+  "paired_t_test.before_after_same_subjects": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-11",
+   "subject": "예방의학"
+  },
+  "occupational_asthma.isocyanate_work_related_pattern": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-12",
+   "subject": "예방의학"
+  },
+  "hfref.sglt2_inhibitor_fourth_pillar": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-13",
+   "subject": "내과"
+  },
+  "dyslipidemia.post_mi_ldl_target_ezetimibe": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-14",
+   "subject": "내과"
+  },
+  "peptic_ulcer_bleeding.endoscopy_within_24h": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-15",
+   "subject": "내과"
+  },
+  "sfts.leukopenia_thrombocytopenia_no_eschar": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-16",
+   "subject": "내과"
+  },
+  "choledocholithiasis.asge_intermediate_risk_mrcp": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-17",
+   "subject": "외과"
+  },
+  "developmental_dysplasia_of_hip.pavlik_harness_infant": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-18",
+   "subject": "소아청소년과"
+  },
+  "lactational_mastitis.continue_breastfeeding_antibiotic": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-19",
+   "subject": "산부인과"
+  },
+  "tinea_corporis.koh_before_steroid": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-20",
+   "subject": "피부과"
+  },
+  "medical_practice_location.outside_institution_exceptions": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-21",
+   "subject": "보건의약관계법규"
+  },
+  "surrogate_decision_making.substituted_judgment_known_values": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-22",
+   "subject": "의료윤리"
+  },
+  "population_attributable_fraction.levin_formula": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-23",
+   "subject": "예방의학"
+  },
+  "pulmonary_arterial_hypertension.vasoreactivity_positive_ccb": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-24",
+   "subject": "내과"
+  },
+  "alcoholic_hepatitis.lille_nonresponse_stop_steroid": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-25",
+   "subject": "내과"
+  },
+  "enterococcal_endocarditis.ampicillin_ceftriaxone": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-26",
+   "subject": "내과"
+  },
+  "post_thyroidectomy_hematoma.bedside_wound_opening": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-27",
+   "subject": "외과"
+  },
+  "infantile_spasms.tsc_vigabatrin_first_line": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-28",
+   "subject": "소아청소년과"
+  },
+  "cervical_cancer.figo_iiic1_concurrent_chemoradiation": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-29",
+   "subject": "산부인과"
+  },
+  "bulimia_nervosa.bupropion_contraindication": {
+   "date": "2026-12-26",
+   "id": "2026-12-26-30",
    "subject": "정신건강의학과"
   }
  }
